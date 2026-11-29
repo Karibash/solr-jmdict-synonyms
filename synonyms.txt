@@ -11854,7 +11854,7 @@
 メッセージソング,メッセージ・ソング,message song
 メッセンジャー,messenger
 メッチェン,girl
-メディア,media
+メディア,media,medium,storage medium,storage media
 メディアクラシー,mediacracy
 メディアポリシー,メディア・ポリシー,media policy
 メディアリサーチ,メディア・リサーチ,media research
@@ -13409,7 +13409,7 @@
 悪球,あっきゅう,hard ball to hit,bad pitch
 悪びれる,悪怯れる,わるびれる,to act timid,to show diffidence,to be hesitant,to appear embarrassed,to look ashamed
 悪玉,あくだま,あくたま,bad character,bad person,villain,baddie
-悪形,悪方,あくがた,あくけい,villain's part,bad shape
+悪形,悪方,あくがた,villain's part
 悪賢い,悪がしこい,わるがしこい,cunning,crafty,wily,sly
 悪言,あくげん,あくごん,uncomplimentary remarks,slander
 悪口雑言,あっこうぞうごん,all kinds of malicious gossip,heaping verbal abuse,cursing and swearing
@@ -99992,7 +99992,7 @@
 付嘱,ふしょく,conferment,act of conferring
 腐植,ふしょく,humus
 肉食動物,にくしょくどうぶつ,carnivore
-こりゃ,hey there,I say,see here
+こりゃ,hey there,I say,see here,oh!,my goodness!
 擬する,ぎする,to imitate,to copy,to mimic,to enter someone as a candidate,to press,to compare,to liken
 視認,しにん,visual confirmation,sighting
 視認性,しにんせい,visibility,noticeability,perceptibility
@@ -110849,7 +110849,7 @@
 水魚,すいぎょ,water and fish
 Ｃカード,シーカード,card carried by divers to prove they are certified
 天気雨,てんきあめ,sun shower,sudden rain from a blue sky
-アホ毛,あほ毛,あほげ,frizz,short tufts springing up from hair surface here and there,kink,idiot hair
+アホ毛,あほ毛,阿呆毛,あほげ,flyaway hairs,frizz,short hairs sticking out from the rest of the hair,antenna-like tuft of hair sticking up from the top of a character's head
 贖い,あがない,atonement,redemption,compensation
 タチ悪い,たち悪い,性質悪い,質悪い,たちわるい,in bad taste,problematic,of poor character
 天狐,てんこ,celestial fox,fox with supernatural powers
@@ -130663,7 +130663,7 @@
 唐鞍,からくら,からぐら,Chinese-style ritual saddle
 大和鞍,倭鞍,和鞍,やまとぐら,わぐら,Japanese-style ritual saddle
 飾り鞍,かざりぐら,decorative saddle
-鞍橋,鞍骨,鞍瓦,くらぼね,あんが,saddle tree
+鞍橋,鞍骨,鞍瓦,くらぼね,あんが,あんこつ,saddle tree
 鬱金香,うっこんこう,うこんこう,tulip
 酔いを覚ます,よいをさます,to sober up
 酔いが覚める,よいがさめる,to sober up
@@ -172994,7 +172994,7 @@
 α-メチルトリプタミン,αメチルトリプタミン,アルファメチルトリプタミン,alpha-methyltryptamine,AMT
 児童婚,じどうこん,child marriage
 イモい,いもい,rustic,unsophisticated,provincial,hick,uncool,unstylish
-ほぼほぼ,almost,nearly
+粗粗,略略,粗々,略々,ほぼほぼ,almost,nearly
 エゴサ,egosearching,egosurfing,self-googling
 物のインターネット,もののインターネット,モノのインターネット,Internet of Things,IoT
 ＩｏＴ,アイ・オー・ティー,アイオーティー,アイオーティ,アイ・オー・ティ,Internet of Things,IoT
@@ -211950,12 +211950,14 @@
 知識蒸留,ちしきじょうりゅう,knowledge distillation
 計算資源,けいさんしげん,computational resources,compute
 スケーリング則,スケーリングそく,scaling law
+ぐうの音,ぐうのね,groan,gasping sound
 暗鬼,あんき,demon imagined in the dark,fear born of suspicion,imagined fear
 度外,どがい,outside the scope of consideration,disregard,leaving out of consideration
 滅尽,めつじん,complete destruction,annihilation,extinction
 側頭,そくとう,side of the head,temporal region,temple
 お呼び立て,お呼びたて,およびたて,requesting someone to come,calling someone over
 両道,りょうどう,two fields,both disciplines,two roads,two routes
+うかと,carelessly,inadvertently,without noticing
 ジンタ,じんた,small street brass band,music played by a street band
 ミルキー,milky
 取らせる,とらせる,to bestow,to give,to do  for
@@ -211965,9 +211967,26 @@
 丁場,町場,ちょうば,construction site,work site,length of a stretch of road
 覗ける,覘ける,のぞける,to let  show,to partially expose,to poke out,to come partly into view,to be partly visible
 気が休まる,気がやすまる,きがやすまる,to start feeling at ease,to get peace of mind
+分水,ぶんすい,splitting of a watercourse,branching of a stream,diversion of water,diverted water,branch flow
+逆進,ぎゃくしん,regressivity,going in the opposite direction
+個我,こが,individual self,individual ego
+中水,ちゅうすい,reclaimed water,grey water,industrial water
+しゃる,to do
 怒髪,どはつ,hair standing on end in anger
+綴じ,とじ,binding,method of binding,dish bound with beaten egg,sewing,stitching
+投光,とうこう,lighting up,floodlighting,projecting light,illumination with a beam of light
 染め上がる,そめあがる,to finish being dyed
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-11-27
+絞り出し,搾り出し,しぼりだし,extraction,squeezing out,extraction,squeeze tube
+曲げて,枉げて,まげて,by all means,please
+早着,そうちゃく,arrival ahead of schedule
+寂する,じゃくする,to pass away
+制汗,せいかん,suppression of perspiration,sweat reduction
+待ち遠,まちどお,anxiously awaited,looking forward impatiently,longed-for
+敵する,てきする,to oppose,to stand against,to match,to be a match for
+幸いする,さいわいする,to have a favourable effect,to work to one's advantage
+悪形,あくけい,bad shape
+眼閃,がんせん,phosphene
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-11-28
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
