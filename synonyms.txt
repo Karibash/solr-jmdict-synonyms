@@ -202,7 +202,7 @@
 お宅,御宅,おたく,your house,your home,your family,your husband,your organization,you
 お誕生日おめでとうございます,御誕生日おめでとうございます,おたんじょうびおめでとうございます,happy birthday
 お知らせ,お報せ,御報せ,御知らせ,おしらせ,notice,notification
-お茶,御茶,おちゃ,tea,tea break,teatime,tea ceremony
+お茶,御茶,おちゃ,tea,tea break,teatime,tea ceremony,having tea or coffee
 お猪口,御猪口,おちょこ,sake cup
 お喋り,御喋り,おしゃべり,chattering,talk,idle talk,chat,chitchat,gossip,chatty,talkative,chatterbox,blabbermouth
 お天気,御天気,おてんき,weather,mood,temper
@@ -356,7 +356,7 @@
 けじめ,ケジメ,distinction,difference,sense of propriety,proper conduct,accountability,taking clear responsibility,boundary,dividing point
 けたたましい,piercing,shrill,noisy,loud,clamorous,wild
 ケツの穴,尻の穴,けつの穴,しりの穴,けつのあな,しりのあな,anus,asshole,arsehole
-けど,けども,but,however,although
+けど,けども,but,however,although,though,but
 けばけば,gaudy,garish,showy
 ケラケラ笑う,けらけら笑う,ケラケラわらう,けらけらわらう,to cackle
 げっそり,ゲッソリ,to be disheartened,to be dejected,to be discouraged,to be disappointed,suddenly,looking emaciated,becoming very thin
@@ -423,7 +423,7 @@
 ゴボゴボ,ごぼごぼ,コポコポ,こぽこぽ,ゴポゴポ,ごぽごぽ,gurgling,burbling,bubbling,glugging
 誤魔化し,胡麻化し,ごまかし,cheating,deception,trickery,manipulation,juggling,falsifying,sham,camouflage,smoke and mirrors,cutting corners
 ゴミ入れ,ごみ入れ,塵入れ,ゴミ入,ごみ入,塵入,ごみいれ,ゴミいれ,trashcan,rubbish bin,dustbin,ashcan
-ゴミ箱,ごみ箱,護美箱,塵箱,芥箱,ごみばこ,trash can,garbage can,rubbish bin,dustbin
+ゴミ箱,ごみ箱,護美箱,塵箱,芥箱,ごみばこ,trash can,garbage can,rubbish bin,dustbin,recycle bin,trash
 ゴロゴロ,ごろごろ,ゴロンゴロン,ごろんごろん,rumbling,grumbling,growling,purring,rolling,tumbling,all over the place,everywhere,commonly,in great numbers,idly,lazily,slothfully,having a foreign substance in one's eye, stomach, etc.,thunder
 ご苦労様,ご苦労さま,御苦労様,御苦労さま,ごくろうさま,ごくろーさま,thank you,I appreciate your efforts
 ご苦労さん,御苦労さん,ごくろうさん,I appreciate your efforts
@@ -498,7 +498,7 @@
 凝と,凝乎と,じっと,じーっと,じーと,じいっと,motionlessly,still,fixedly,intently,patiently,stoically,firmly,restrained
 じっと見る,じっとみる,to watch steadily,to stare
 じめじめ,ジメジメ,damp,humid,wet,clammy,muggy,soggy,gloomy,melancholy,depressing
-じゃあ,じゃ,then,well,so,well then,bye then,see you
+じゃ,じゃあ,then,well,so,well then,bye then,see you
 じゃあじゃあ,noisily
 また明日,またあした,see you tomorrow
 じゃが芋,ジャガ芋,ジャガ薯,じゃが薯,じゃがいも,ジャガイモ,potato
@@ -1741,12 +1741,12 @@
 アンクレット,anklet
 アングラ,underground,unconventional,alternative,experimental,radical,underground,unofficial,illegal,black,shady,of unknown origin
 アングラマネー,アングラ・マネー,underground money
-アングル,angle
+アングル,angle,viewpoint,perspective,angle iron,angle bar
 アングロアメリカ,アングロ・アメリカ,Anglo-America
 アングロアラブ,Anglo-Arab
 アングロサクソン,アングロ・サクソン,Anglo-Saxon
 アンケート,questionnaire,survey,poll
-アンコール,encore
+アンコール,encore,repeat performance,rerun,repeat broadcast
 アンコールアワー,アンコール・アワー,time slot for reruns of popular TV shows
 アンサーフォン,アンサーホン,アンサホン,answerphone,answering machine
 アンサンブル,ensemble,harmony,coordination,ensemble,outfit,suit
@@ -2339,7 +2339,7 @@
 エーデルワイス,エーデルヴァイス,エーデルバイス,edelweiss
 エイプリルフール,エープリルフール,エイプリル・フール,エープリル・フール,April Fools' Day,April fool
 エール,yell,cheering
-エア,エアー,エヤー,air
+エア,エアー,エヤー,エヤ,air,compressed air,air,aviation,aerial maneuver,pretend,imaginary,mimed
 エアウェイ,エアウエイ,airway
 エアカーゴ,エア・カーゴ,air cargo
 エアカーテン,エア・カーテン,air curtain
@@ -3073,7 +3073,7 @@
 オペラハウス,オペラ・ハウス,opera house
 オペランド,operand
 オペレーショナル,operational
-オペレーション,operation
+オペレーション,operation,running,surgery,surgical operation,open market operation,military operation,mathematical operation
 オペレーションズ,operations
 オペレーションズリサーチ,オペレーションズ・リサーチ,operations research,OR
 オペレーションセンター,オペレーション・センター,operation center,operation centre
@@ -3578,7 +3578,7 @@
 キーホール,keyhole
 キーホールジャーナリズム,キーホール・ジャーナリズム,keyhole journalism
 キーホルダー,キー・ホルダー,keychain,key chain,key ring
-キーボード,keyboard
+キーボード,keyboard,keyboard,keyboard instrument
 キーポイント,キー・ポイント,key point,the key
 キーマーケット,キー・マーケット,key market
 キーマップ,key-map
@@ -3857,7 +3857,7 @@
 クラシックライフ,クラシック・ライフ,classic life
 クラシックレース,クラシック・レース,classic races
 クラシファイア,classifier
-クラス,class
+クラス,class,class,category,type,rank,grade,level,class,class,class
 クラスアクション,クラス・アクション,class action
 クラスター,クラスタ,cluster,cluster,cluster,cluster,clique,faction,fan group
 クラスタリング,clustering,clustering,cluster analysis
@@ -4239,7 +4239,7 @@
 剣橋,ケンブリッジ,Cambridge
 ゲージ,gauge,measuring instrument,track gauge,knitting gauge,gauge,on-screen meter,bar,pin spacing
 ゲーセン,ゲイセン,game arcade,video arcade
-ゲート,gate,gate,logic element
+ゲート,gate,gate,logic element,starting gate
 ゲートアレイ,ゲート・アレイ,ゲートアレー,gate array
 ゲートイン,ゲート・イン,entering the starting gate
 ゲートウェイ,ゲートウエイ,ゲートウエー,ゲートウェー,gateway
@@ -4480,7 +4480,7 @@
 コミカル,comical
 コミック,comic,comics,comic book,manga,comic opera,comic,comical
 コミックオペラ,コミック・オペラ,comic opera
-コミックス,comics,comic book
+コミックス,comics,comic book,manga volume
 コミックブック,コミック・ブック,comic book
 コミッショナー,commissioner
 コミッション,コンミッション,commission
@@ -5116,7 +5116,7 @@
 サラブレッド,サラブレット,thoroughbred,person of lineage,blue-blood
 サラミ,salami
 サラリー,salary
-サラリーマン,サラーリーマン,サラリマン,サラーリマン,サラリー・マン,office worker,company employee,company man,salaryman
+サラリーマン,サラーリーマン,サラリマン,サラーリマン,サラリー・マン,office worker,company employee,company man,salaried worker,salaryman
 サランラップ,サラン・ラップ,Saran Wrap,plastic wrap,cling wrap,cling film
 サリー,sari,saree
 サリチル,salicyl,salicylic
@@ -5244,7 +5244,7 @@
 ＣＴＣ,シー・ティー・シー,シーティーシー,centralized traffic control,CTC
 ＣＤ,シー・ディー,シーディー,compact disk,CD,cash dispenser,certificate of deposit
 ＣＤ-ＲＯＭ,ＣＤＲＯＭ,シー・ディー・ロム,シーディーロム,compact disk read-only memory,CD-ROM
-シート,seat
+シート,seat,defensive position,fielding position
 シートウォーマー,シート・ウォーマー,シートウオーマー,seat warmer
 シートカバー,シート・カバー,seat cover
 シートノック,シート・ノック,fielding practice
@@ -5399,7 +5399,7 @@
 シビライゼーション,シビリゼーション,civilization,civilisation
 シビルミニマム,シビル・ミニマム,civil minimum
 シフォン,chiffon
-シフト,shift,move,shift,work schedule,gearshift,changing gears
+シフト,shift,move,shift,work schedule,gearshift,changing gears,defensive shift,shift
 シフトＪＩＳ,シフトジス,シフト・ジス,Shift JIS,SJIS
 シフトアウト,シフト・アウト,shift out,SO
 シフトイン,シフト・イン,shift in,SI
@@ -6395,7 +6395,7 @@
 スパン,span
 スパンオブコントロール,スパン・オブ・コントロール,span of control
 スパンコール,スパングル,spangle,sequin
-スピーカー,スピーカ,speaker
+スピーカー,スピーカ,loudspeaker,speaker,speaker,presenter,gossip,rumormonger
 スピーカーユニット,スピーカー・ユニット,speaker unit
 スピーチ,speech
 スピーチセラピー,スピーチ・セラピー,speech therapy
@@ -6710,7 +6710,7 @@
 ターバン,turban
 タービン,turbine
 ターボ,turbo
-ターミナル,terminal
+ターミナル,terminal,terminus,terminal,computer terminal
 ターミナルビル,ターミナル・ビル,terminal building,station,terminal
 ターミネータ,ターミネイタ,ターミネーター,terminator
 ターム,term
@@ -6901,7 +6901,7 @@
 チャック,zip fastener,zipper,zip
 チャット,chat
 チャネリング,channelling,channeling
-チャネル,チャンネル,channel
+チャンネル,チャネル,broadcast channel,channel selector,channel,route,channel,channel,waterway,strait,membrane channel,channel
 チャプター,チャプタ,chapter
 チャペル,chapel
 チャリティー,チャリティ,チャリテイ,charity
@@ -9296,7 +9296,7 @@
 ビジネスローン,ビジネス・ローン,business loan
 ビジュアライズ,visualize,visualise
 ビジュアライゼーション,ビジュアリゼーション,ヴィジュアライゼーション,ヴィジュアリゼーション,ビジュアライゼイション,ヴィジュアライゼイション,visualization,visualisation
-ビジュアル,ヴィジュアル,visual
+ビジュアル,ヴィジュアル,visual,looks,physical appearance
 ビジュアルコミュニケーション,ビジュアル・コミュニケーション,visual communication
 ビジュアルディスプレー,ビジュアル・ディスプレー,visual display
 ビジュアルデザイン,ビジュアル・デザイン,visual design
@@ -9781,7 +9781,7 @@
 フォーマルドレス,フォーマル・ドレス,formal dress
 フォーミュラカー,フォーミュラ・カー,formula car
 フォーミュラプラン,フォーミュラ・プラン,formula plan
-フォーム,form
+フォーム,form,shape,format,form,posture,form
 フォームフィード,フォーム・フィード,form-feed,FF
 フォームラバー,フォーム・ラバー,foam rubber
 フォーメーション,formation
@@ -10837,7 +10837,7 @@
 ホームラン,ホーム・ラン,home run
 ホームランダービー,ホーム・ラン・ダービー,race to become home run champion
 ホームリザベーション,ホーム・リザベーション,home reservation
-ホームルーム,homeroom,form room,form class
+ホームルーム,homeroom,form room,form class,homeroom period,form time
 ホームワーク,homework
 ホール,hall,dining area of a restaurant
 ホールアウト,ホール・アウト,hole out
@@ -11233,7 +11233,7 @@
 マージナルコスト,マージナル・コスト,marginal cost
 マージナルマン,マージナル・マン,marginal man
 マージョラム,マジョラム,marjoram
-マージン,margin
+マージン,profit margin,commission,fee,margin,margin,margin for error,leeway
 マーチ,march,March
 マーチャンダイザー,merchandiser
 マーチャンダイジング,merchandising
@@ -11344,7 +11344,7 @@
 マシュマロ,マシマロ,marshmallow
 マシンビジョン,machine-vision
 マシンルーム,machine-room
-まじ,マジ,まぢ,マヂ,serious,not joking,straight
+マジ,まじ,まぢ,マヂ,serious,not joking,straight,really?,seriously?,for real?,really,seriously,genuinely
 マジシャン,magician,illusionist
 マジック,magic,Magic Marker,felt-tip pen,permanent marker,magic number
 マジックインキ,マジック・インキ,Magic Marker,felt-tip pen,permanent marker
@@ -12470,7 +12470,7 @@
 リーボック,grey rhebok,rhebok,reebok,rhebuck
 リーマー,リーマ,reamer
 リーマン,office worker,company employee,company man,salaryman
-リール,reel
+リール,reel,spool,reel,fishing reel
 リア,リヤ,rear
 リアウインドー,リア・ウインドー,rear window
 リアエンジン,リア・エンジン,rear engine
@@ -13368,7 +13368,7 @@
 茜色,あかね色,あかねいろ,madder red,dark red,crimson
 悪,惡,あく,evil,wickedness,,the bad guy
 悪,わる,ワル,wicked person,evil person,scoundrel,bad guy,bad child,naughty child,brat,bad thing,mischief,excessive,unrestrained,overindulgent
-悪い,惡い,わるい,bad,poor,undesirable,poor,inferior,insufficient,evil,sinful,ugly,not beautiful,at fault,to blame,in the wrong,bad,unprofitable,unbeneficial,sorry,bad,unforgivable
+悪い,惡い,わるい,bad,poor,undesirable,poor,inferior,insufficient,evil,sinful,ugly,not beautiful,at fault,to blame,in the wrong,bad,unprofitable,unbeneficial,sorry,bad,unforgivable,unwell,ailing,out of order,faulty,spoiled,rotten,gone bad,harmful,bad
 悪く言う,わるくいう,to speak badly,to speak ill,to bad-mouth
 悪さ,わるさ,badness,mean mischief
 悪し,あし,bad,evil
@@ -13635,7 +13635,7 @@
 安全保障,あんぜんほしょう,security
 安全保障条約,あんぜんほしょうじょうやく,security treaty,security pact,US-Japan Security Treaty
 安息,あんそく,rest,repose
-安打,あんだ,safe hit
+安打,あんだ,hit,base hit
 安泰,あんたい,security,stability,safety,peace
 安値,やすね,low price
 安置,あんち,enshrinement,installation
@@ -15800,7 +15800,7 @@
 演ずる,えんずる,to act,to play,to perform,to put on,to commit,to pretend,to disgrace oneself
 演歌,艶歌,えんか,enka,traditional-style Japanese popular ballad,troubadour
 演戯,えんぎ,drama,play
-演技,えんぎ,acting,performance
+演技,えんぎ,acting,performance,routine,performing a routine,putting on an act,pretense
 演義,えんぎ,popularization,simplification,explaining in simple language,adaptation of history for popular reading,historical novel writing
 演曲,えんきょく,musical program,musical programme
 演芸,えんげい,entertainment,performance
@@ -16577,7 +16577,7 @@
 下坂,しもさか,downhill,decline,waning
 下阪,げはん,proceeding from Tokyo to Osaka
 下策,げさく,poor plan
-下山,げざん,げさん,descending a mountain,descent
+下山,げざん,げさん,descending a mountain,descent,leaving a temple after completing one's training
 下仕事,したしごと,spade work,subcontract
 下種張る,下衆張る,下種ばる,下司ばる,げすばる,to be churlish,to be crude,to be boorish,to be vulgar,to conduct oneself in an unseemly manner
 下四半期,しもしはんき,last quarter
@@ -16844,7 +16844,7 @@
 仮想空間,かそうくうかん,virtual space
 仮相,かそう,appearance,phenomenon
 仮葬,かそう,かりそう,temporary burial,preliminary funeral
-仮装,かそう,costume,fancy dress,masquerade,disguise,converted
+仮装,かそう,costume,fancy dress,masquerade,disguise,temporary conversion,sham declaration of intent,simulation
 仮装巡洋艦,かそうじゅんようかん,merchant raider,auxiliary cruiser
 仮装舞踏会,かそうぶとうかい,fancy dress ball,costume ball,masquerade ball
 仮宅,かりたく,temporary dwelling
@@ -18600,7 +18600,7 @@
 確率密度関数,かくりつみつどかんすう,probability density function
 確率論,かくりつろん,probability theory
 確立,かくりつ,establishment,settlement
-覚え,おぼえ,memory,sense,experience,confidence in one's skill or ability,favour,trust,confidence
+覚え,おぼえ,memory,sense,experience,confidence in one's skill or ability,favour,trust,confidence,learning,acquisition,memo,note
 覚える,憶える,おぼえる,to memorize,to memorise,to commit to memory,to learn by heart,to bear in mind,to remember,to learn,to pick up,to acquire,to feel,to think,to regard
 覚ます,醒ます,さます,to awaken,to arouse from sleep,to bring to one's senses,to disabuse,to sober up,to dampen,to throw a damper on,to spoil
 覚める,醒める,さめる,to wake,to wake up,to wear off,to regain consciousness,to sober up,to come to one's senses,to be disillusioned
@@ -18847,7 +18847,7 @@
 滑らす,すべらす,to let slip,to slide,to glide
 滑りやすい,滑り易い,すべり易い,すべりやすい,greasy,slimy,slippery
 滑り寄る,すべりよる,to slide up to
-滑り込む,滑りこむ,すべりこむ,to slide into,to slip into
+滑り込む,滑りこむ,すべりこむ,to slide into,to slip into,to arrive just in time,to make it at the last minute,slide,sliding
 滑り尺,すべりじゃく,slide rule
 滑り入る,すべりいる,to slide into
 滑り落ちる,すべりおちる,to slip off
@@ -20047,7 +20047,7 @@
 機雷,きらい,mine
 機雷原,きらいげん,minefield
 機略,きりゃく,resources,maneuver,manoeuvre
-帰す,還す,かえす,to send  back,to send  home
+帰す,還す,かえす,to send  back,to send  home,to drive in,to make  reach home plate
 帰り,還り,かえり,return,coming back
 帰り道,帰り路,かえりみち,the way back,the way home,return trip
 帰る,還る,歸る,復る,かえる,to return,to come home,to go home,to go back,to leave,to get home,to get to home plate
@@ -20364,7 +20364,7 @@
 偽作,ぎさく,apocryphal work,forgery,spurious article
 偽史,ぎし,falsified history
 疑似症,ぎじしょう,suspected case
-偽者,贋者,偽もの,にせもの,impostor,imposter,pretender,liar
+偽者,贋者,偽もの,にせもの,impostor,imposter,pretender,charlatan,fraud
 偽書,ぎしょ,spurious letter,apocryphal book,forgery
 偽称,ぎしょう,assuming a false name
 偽証,ぎしょう,false evidence,perjury,false testimony
@@ -24443,7 +24443,7 @@
 孤立主義,こりつしゅぎ,isolationism
 己,己れ,おのれ,oneself,I,me,you,by oneself,interjection expressing anger or chagrin
 庫裏,庫裡,くり,temple kitchen,monastery kitchen,quarters of a head priest
-弧を描く,こをえがく,to draw an arc,to describe an arc,to form an arc
+弧を描く,孤を描く,弧をえがく,こをえがく,to draw an arc,to describe an arc,to form an arc
 弧光,ここう,arc light
 弧状,こじょう,arc shape,crescent shape
 弧線,こせん,arc
@@ -24473,7 +24473,7 @@
 故人,こじん,the deceased,the departed,old friend,longtime acquaintance
 故買,こばい,buying stolen goods,receiving
 枯らす,からす,to let dry,to kill,to season
-枯れる,かれる,to wither,to be blasted,to die,to mature
+枯れる,かれる,to wither,to dry up,to die,to mature,to become seasoned,to become refined,to mature,to become stable and reliable
 枯れ枝,枯枝,かれえだ,dead branch,withered branch
 枯れ野,枯野,かれの,desolate field,withered field
 枯死,こし,withering,dying
@@ -26829,7 +26829,7 @@
 座席表,ざせきひょう,seating chart
 座禅,坐禅,ざぜん,zazen
 座談会,ざだんかい,symposium,round-table discussion
-座長,ざちょう,chairman,leader of a troupe,proprietor of a theatrical company
+座長,ざちょう,chairperson,moderator,leader of a troupe,proprietor of a theatrical company
 座標系,ざひょうけい,coordinate system
 座標軸,ざひょうじく,coordinate axis
 座標変換,ざひょうへんかん,coordinate transformation
@@ -31065,7 +31065,7 @@
 縦覧,じゅうらん,inspection,unrestricted viewing,reading
 重,え,-fold,-ply
 重い,おもい,heavy,weighty,heavy,depressed,gloomy,blue,uneasy,slow,sluggish,lumbering,ponderous,clumsy,important,serious,grave,serious,severe,critical,solid,established,dignified,sensible,heavy,solid stones that must be defended rather than sacrificed, despite the high cost of doing so,rich,heavy,slow,sluggish,slow to respond
-重さ,おもさ,weight
+重さ,おもさ,weight,seriousness,gravity,importance
 重し石,おもしいし,stone weights on pickle-tub covers
 重たい,おもたい,heavy,weighty,heavy,serious,gloomy,depressing
 重なり合う,重なりあう,かさなりあう,to lie on top of each other,to overlap,to pile up
@@ -31279,7 +31279,7 @@
 出し殻,だしがら,grounds
 出し合う,だしあう,to contribute jointly
 出し手,だして,one who furnishes the money
-だし汁,出し汁,だしじる,broth,stock,sauce
+だし汁,出し汁,だしじる,stock,broth,dashi
 出し渋る,だししぶる,to grudge,to be stingy,to be unwilling to pay
 出し惜しみ,だしおしみ,being reluctant to give out,giving out grudgingly
 出し惜しむ,だしおしむ,to grudge,to begrudge,to be stingy,to be unwilling to pay
@@ -32850,7 +32850,7 @@
 上包み,上包,うわづつみ,cover,wrapper,envelope
 上方贅六,かみがたぜいろく,かみがたぜえろく,people from Kansai
 上面,うわつら,surface,appearances,exterior
-上目,うわめ,upward glance,upturned eyes
+上目,うわめ,upward glance,upturned eyes,gross weight,tare-inclusive weighing,exceeding,excess quantity,surplus
 上役,うわやく,one's superior,higher-up,boss,senior
 上諭,じょうゆ,imperial edict
 上翼,じょうよく,upper wing of a plane
@@ -33510,7 +33510,7 @@
 振りほどく,振り解く,ふりほどく,to shake and untangle,to shake free from
 振り回す,振りまわす,振回す,ふりまわす,to wield,to brandish,to flourish,to wave,to swing,to display,to show off,to abuse,to manipulate someone
 振りかける,振り掛ける,ふりかける,to sprinkle over
-振り向く,振向く,ふりむく,to turn one's face,to turn around,to look over one's shoulder
+振り向く,振向く,ふりむく,to turn one's face,to turn around,to look over one's shoulder,to pay attention,to take an interest,to heed
 振り向ける,振向ける,ふりむける,to turn,to appropriate,to set aside,to allocate,to assign
 振り込む,振込む,ふりこむ,to make a payment via bank deposit transfer,to discard another player's winning tile
 振りまく,振り撒く,ふりまく,to scatter,to sprinkle,to spray,to strew,to lavish
@@ -33800,7 +33800,7 @@
 真帆,まほ,まぼ,spread-out sail,full sail,downwind
 真否,しんぴ,true or false
 真美,しんび,true beauty
-真筆,しんぴつ,autograph,one's own handwriting,personal note
+真筆,しんぴつ,one's own handwriting,genuine sample of somebody's handwriting,autograph
 真部分集合,しんぶぶんしゅうごう,proper subset
 真物,しんぶつ,まもの,genuine article
 真北,まきた,due north
@@ -34029,7 +34029,7 @@
 人海戦術,じんかいせんじゅつ,human wave attack,human wave tactics,throwing people at a problem
 人外,じんがい,にんがい,uninhabited area,acting inhumanly,inhuman person,nonhuman life
 人垣,ひとがき,wall of people,crowd of people lined up,throng of people
-人格,じんかく,personality,character,individuality,personhood
+人格,じんかく,personality,character,individuality,personhood,legal personality,capacity to hold rights and duties,legal subject,subject of rights and duties,personality
 人格化,じんかくか,impersonation,personification
 人格権,じんかくけん,personal rights
 人格者,じんかくしゃ,person of character
@@ -35393,7 +35393,7 @@
 製法,せいほう,manufacturing method,recipe,formula
 製本,せいほん,bookbinding,binding
 製薬,せいやく,medicine manufacture,drug manufacture
-西,にし,west
+西,にし,west,west side of the ring,west side of the rankings
 西アフリカ,にしアフリカ,West Africa
 西ドイツ,にしドイツ,West Germany,Federal Republic of Germany
 西ヨーロッパ,にしヨーロッパ,Western Europe
@@ -36596,7 +36596,7 @@
 前節,ぜんせつ,preceding paragraph, section, or verse
 前説,ぜんせつ,former opinion
 前線,ぜんせん,front,front line,the front,battlefront,forward area
-前奏,ぜんそう,prelude,overture
+前奏,ぜんそう,prelude,overture,precursor,harbinger
 前奏曲,ぜんそうきょく,prelude,overture
 前装,ぜんそう,muzzle loading
 前装砲,ぜんそうほう,muzzle loader
@@ -38467,7 +38467,7 @@
 台湾人,たいわんじん,Taiwanese person,Taiwanese people
 大々的,大大的,だいだいてき,great,grand,extensive,large-scale
 大いに,多いに,おおいに,very,very much,greatly,considerably,highly,exceedingly,a great deal,a lot,to one's heart's content
-大きな,おおきな,big,large,great
+大きな,巨きな,おおきな,big,large,great
 大きさ,おおきさ,size,dimensions,volume
 大きなお世話,大きな御世話,おおきなおせわ,none of your business!,don't bother me!,keep out of it!
 大きに,おおきに,greatly,very much,thanks a lot
@@ -38566,7 +38566,7 @@
 大赦,たいしゃ,amnesty,general pardon
 大社,たいしゃ,おおやしろ,grand shrine,famous shrine,Izumo Grand Shrine
 大主教,だいしゅきょう,archbishop
-大手,おおて,major company,big company,front castle gate,force attacking the front of a castle
+大手,おおて,major company,big company,front castle gate,force attacking the front of a castle,large-scale trader,major market participant
 大樹,たいじゅ,large tree,big tree,huge tree
 大修道院,だいしゅうどういん,abbey
 大修道院長,だいしゅうどういんちょう,abbot,archimandrite
@@ -40011,7 +40011,7 @@
 鰉,ひがい,ヒガイ,Sarcocheilichthys variegatus
 蝶番,丁番,蝶つがい,蝶番い,ちょうつがい,ちょうばん,hinge,joint
 調べ,しらべ,investigation,inspection,examination,tune,note,melody
-調べる,しらべる,to examine,to look up,to investigate,to check up,to sense,to study,to inquire,to search
+調べる,検べる,しらべる,to examine,to look up,to investigate,to check up,to sense,to study,to inquire,to search,to question,to interrogate,to play,to tune
 調べ合わす,しらべあわす,to tune to,to check against
 調印,ちょういん,signature,signing,sealing
 調印式,ちょういんしき,signing ceremony
@@ -42103,8 +42103,8 @@
 頭取,とうどり,leader,head,chief,president,bank director,greenroom manager
 頭上,ずじょう,overhead,above one's head,high in the sky
 頭頂部,とうちょうぶ,top part of the head,crown,parietal region
-頭痛,ずつう,headache
-頭脳,ずのう,head,brains,intellect,understanding
+頭痛,ずつう,headache,worry,source of distress
+頭脳,ずのう,brain,head,intellect,understanding,brains,brilliant mind,
 頭髪,とうはつ,hair
 頭皮,とうひ,scalp
 頭部,とうぶ,head
@@ -42359,7 +42359,7 @@
 同盟条約,どうめいじょうやく,treaty of alliance
 同盟怠業,どうめいたいぎょう,go-slow strike
 同盟罷業,どうめいひぎょう,strike
-同門,どうもん,fellow student
+同門,どうもん,studying under the same teacher,fellow pupil of the same teacher
 同夜,どうや,the same night,that night
 同役,どうやく,colleague
 同様,どうよう,same,similar,like,equal
@@ -42676,7 +42676,7 @@
 突き動かす,衝き動かす,つき動かす,突動かす,つきうごかす,to push,to propel,to shove,to spur,to stimulate,to impel,to spur,to stir up,to arouse
 突き破る,突破る,つきやぶる,to break through,to penetrate,to pierce
 突き抜く,突抜く,つきぬく,to pierce,to shoot through,to penetrate
-突き抜ける,突抜ける,つきぬける,to pierce through,to break through
+突き抜ける,突きぬける,突抜ける,つきぬける,to pierce through,to break through
 突き飛ばす,突きとばす,つき飛ばす,突飛ばす,つきとばす,to thrust away,to send flying
 突きつける,突き付ける,突付ける,つきつける,to thrust at someone,to point  at,to hold up threateningly to,to present forcefully,to confront someone with,to force upon
 突き返す,つき返す,突きかえす,突返す,つきかえす,to deal a blow in return,to hit back,to punch back,to reject,to send back
@@ -44193,7 +44193,7 @@
 背,脊,せい,height,stature
 背が高い,背がたかい,せが高い,せがたかい,tall
 背が低い,せがひくい,short
-背く,叛く,そむく,to run counter to,to go against,to disobey,to infringe
+背く,叛く,そむく,to run counter to,to go against,to disobey,to infringe,to turn one's back on,to abandon
 背ける,そむける,to turn  away,to avert
 背泳ぎ,せおよぎ,backstroke
 背教,はいきょう,apostasy,renunciation,defection
@@ -44963,7 +44963,7 @@
 反転,はんてん,rolling over,turning over,turning around,reversal,inversion,flipping,producing a positive from a negative,producing a negative from a positive,circle inversion,plane inversion
 反吐,嘔吐,へど,ヘド,vomit,vomiting
 反騰,はんとう,reactionary price rise
-反動,はんどう,reaction,recoil,kick,backlash
+反動,はんどう,reaction,recoil,kick,backlash,political reaction,reactionary,opponent of reform
 反動家,はんどうか,reactionary
 反動革命,はんどうかくめい,counterrevolution
 反動思想,はんどうしそう,reactionary ideas
@@ -48116,7 +48116,7 @@
 保健,ほけん,preservation of health,hygiene,sanitation,health education
 保健医,ほけんい,school nurse
 保健婦,ほけんふ,public health nurse
-保険,ほけん,insurance,guarantee,warranty
+保険,ほけん,insurance,guarantee,warranty,insurance payout,insurance proceeds,health insurance
 保険医,ほけんい,doctor who accepts patients covered by health insurance,doctor commissioned to examine an applicant for life insurance
 保険会社,ほけんがいしゃ,insurance company
 保険金,ほけんきん,insurance payout,insurance money
@@ -51488,7 +51488,7 @@
 落ちぶれる,零落れる,落魄れる,おちぶれる,to come down in the world,to fall low,to be ruined,to be reduced to poverty,to fall on hard times
 落ちる,墜ちる,落る,おちる,to fall,to drop,to come down,to crash,to collapse,to cave in,to give way,to set,to sink,to dip,to go down,to decrease,to fall,to drop,to go down,to decline,to deteriorate,to abate,to be inferior,to be not as good,to fall short,to come off,to come out,to fade,to be removed,to disappear,to become thinner,to become leaner,to be left out,to be omitted,to be missing,to fail,to lose,to be unsuccessful,to decline,to become vulgar,to stoop,to sink,to be ruined,to go under,to fall,to fall,to fall,to be accepted,to be won,to be honoured,to fall into,to fall for,to give in,to confess,to own up,to come to,to arrive at,to leave,to  flee,to sink in,to be accepted,to fall,to be defeated,to come in,to fall,to pass out,to fall unconscious,to go down,to crash,to log out,to drop out,to leave,to go offline,to move to deeper water,to die,to strike,to be lying around
 落ち合う,落合う,おちあう,to meet up,to rendezvous,to get together,to join,to flow together
-落ち込む,落込む,落ちこむ,おちこむ,to feel down,to feel sad,to be depressed,to be in low spirits,to be in a slump,to be in an unfavourable condition,to fall into
+落ち込む,落込む,落ちこむ,おちこむ,to feel down,to feel sad,to be depressed,to be in low spirits,to be in a slump,to be in an unfavourable condition,to fall into,to sink in,to become hollow
 落ち着いた,落ちついた,おちついた,calm,composed,cool,settled,fixed,established,unobtrusive,quiet,subdued,low-key
 落ち着き,落着き,落ち付き,落付き,おちつき,calmness,composure,presence of mind,stability,steadiness
 落ち着き払う,落ち着きはらう,おちつきはらう,to stay calm,to keep cool
@@ -51773,7 +51773,7 @@
 立ちすくむ,立ち竦む,たちすくむ,to be petrified,to be unable to move,to be paralyzed,to be stupefied
 立ち込める,立ちこめる,立ち籠める,たち込める,立ち篭める,立込める,立ち罩める,たちこめる,to hang over,to shroud,to enshroud,to envelop,to screen
 立つ鳥跡を濁さず,立つ鳥あとを濁さず,立つ鳥後を濁さず,発つ鳥あとを濁さず,発つ鳥後を濁さず,発つ鳥跡を濁さず,たつとりあとをにごさず,it is simply common courtesy to clean up after yourself,a bird does not foul the nest it is about to leave,on leaving a place, one should see that all is in good order
-立てる,起てる,閉てる,たてる,to stand  up,to put upright,to set up,to erect,to raise,to turn up,to plant,to thrust into,to bury into,to dig into,to make,to let out,to produce,to raise,to kick up,to stir up,to cause,to send up,to give off,to make,to formulate,to lay out,to establish,to develop,to draw up,to set,to spread,to circulate,to put up,to appoint as,to make,to have fulfill,to found,to establish,to set up,to make,to sustain,to live off of,to establish  as,to make a reputation,to open,to start,to do logically,to lay out coherently,to sharpen,to list,to give,to make  for,to treat with respect,to give  their due,to speak,to make,to declare,to stir up,to work up,to excite,to intensify,to lend one's ears,to listen attentively,to save  face,to make  look good,to avoid embarassing,to prepare,to heat,to make,to perform,to shut,to close,to grow out,to divide by,to send,to make,to perform,to do  vigorously,to do  to the utmost,to do  remarkably
+立てる,起てる,閉てる,たてる,to stand  up,to put upright,to set up,to erect,to raise,to turn up,to plant,to thrust into,to bury into,to dig into,to make,to let out,to produce,to raise,to kick up,to stir up,to cause,to send up,to give off,to make,to formulate,to lay out,to establish,to develop,to draw up,to set,to spread,to circulate,to put up,to appoint as,to make,to have fulfill,to found,to establish,to set up,to make,to sustain,to live off of,to establish  as,to make a reputation,to open,to start,to do logically,to lay out coherently,to sharpen,to list,to give,to make  for,to treat with respect,to give  their due,to speak,to make,to declare,to stir up,to work up,to excite,to intensify,to lend one's ears,to listen attentively,to save  face,to make  look good,to avoid embarrassing,to prepare,to heat,to make,to perform,to shut,to close,to grow out,to divide by,to send,to make,to perform,to do  vigorously,to do  to the utmost,to do  remarkably
 立て掛ける,立てかける,たてかける,to lean against,to set against
 立て替える,立替える,たてかえる,to pay for someone else,to lend someone the money to pay for,to make a temporary payment on someone's behalf
 立て直る,たてなおる,to recover,to rally,to pick up
@@ -52019,7 +52019,7 @@
 両用機,りょうようき,amphibian plane
 両翼,りょうよく,both wings,both flanks
 両立,りょうりつ,compatibility,coexistence,standing together,balancing
-両輪,りょうりん,two wheels
+両輪,りょうりん,two wheels,two complementary parts of a whole,closely-connected people, roles, etc.
 両隣,両隣り,りょうどなり,both sides,both neighbours
 両論,りょうろん,both arguments,both opinions
 両脇,両ワキ,両わき,りょうわき,both sides
@@ -55142,7 +55142,7 @@
 入れ替える,入れ換える,入れ代える,入れかえる,入替える,入換える,いれかえる,to replace,to substitute,to switch,to change,to move,to transfer
 入れ替わる,入れ代わる,入れ替る,入れ代る,入れ換わる,入れかわる,いれかわる,to change places,to be replaced,to be changed,to change,to switch,to exchange
 入れ墨,いれずみ,tattoo,tattooing
-入れ歯,入歯,いれば,false tooth,denture
+入れ歯,入歯,いれば,false tooth,denture,attaching new supports to a geta,replacing the teeth of a geta
 入れ交ぜる,入れ混ぜる,いれまぜる,to mix
 入れ物,容れ物,入物,容物,入れもの,いれもの,container,case,receptacle,coffin,casket
 色々,色色,色いろ,いろいろ,various,a variety of,all sorts of,many,variously,in various ways,in many ways,various things,this and that
@@ -55360,7 +55360,7 @@
 賭け,賭,かけ,bet,wager,stake,gamble
 駆け落ち,駈け落ち,駆落ち,駈落ち,かけ落ち,かけおち,elopement,running away with a lover
 掛け金,掛金,かけきん,installment,instalment,premium,bill
-掛け声,かけ声,掛声,かけごえ,shout,yell
+掛け声,かけ声,掛声,かけごえ,shout,yell,call to action,rallying cry
 掛け算,掛算,かけ算,かけざん,multiplication
 掛け軸,掛軸,かけじく,hanging scroll
 駆け出す,駈け出す,駆けだす,駆出す,駈出す,かけだす,to run out,to rush out,to start running,to begin to run,to break into a run
@@ -55590,7 +55590,7 @@
 曇り,曇,くもり,cloudiness,cloudy weather,fog,cloud,blur,mist,shadow,dimness,gloom,dejection
 悔しい,口惜しい,悔やしい,くやしい,くやしーい,frustrated,annoyed,chagrined,disappointed,bitter,vexed,frustrating,annoying,regrettable
 悔し涙,くやし涙,悔やし涙,悔涙,くやしなみだ,tears of regret,bitter tears,vexation,chagrin
-悔やみ,悔み,くやみ,condolence,condolences
+悔やみ,悔み,くやみ,condolence,condolences,regret,remorse,repentance
 蔵,倉,庫,くら,warehouse,storehouse,cellar,magazine,granary,godown,depository,treasury,elevator
 位負け,くらいまけ,being unable to live up to one's position,being unworthy of one's rank,being overawed by someone's high rank,being intimidated,being outranked,being outclassed
 食らう,喰らう,くらう,to eat,to drink,to wolf,to knock back,to receive,to be on the receiving end,to undergo
@@ -55866,7 +55866,7 @@
 侵攻,侵冦,しんこう,invasion
 心証,しんしょう,impression,strong belief,conviction
 浸食,浸蝕,しんしょく,erosion,corrosion
-真跡,真蹟,真迹,しんせき,true autograph
+真蹟,真跡,真迹,しんせき,genuine specimen of somebody's handwriting,authentic handwriting,autograph
 伸長,伸張,伸暢,しんちょう,expansion,extension,elongation,stretching
 信伏,信服,信腹,しんぷく,being convinced
 侵略,侵掠,しんりゃく,invasion,raid,aggression
@@ -56253,7 +56253,7 @@
 取説,取り説,とりせつ,トリセツ,user's manual,instruction manual
 取次ぎ,取り次ぎ,取次,とりつぎ,agency,agent,intermediation,distributor,answering,ushering in,passing on,conveyance,relaying
 取りなす,取り成す,執り成す,取成す,執成す,執りなす,とりなす,to mediate,to intervene,to smooth
-取引,取り引き,取引き,とりひき,transactions,dealings,business
+取引,取り引き,取引き,とりひき,transactions,dealings,business,negotiation,bargaining,striking a deal
 取引先,取り引き先,とりひきさき,customer,client,client company,business connection,trade partner
 捕り物,捕物,とりもの,capture,arrest
 取り分け,取分け,取りわけ,とりわけ,especially,particularly,above all,portioning out
@@ -56528,7 +56528,7 @@
 引っ越し,引越し,引越,引っこし,ひっ越し,ひっこし,moving,changing residence
 必死,ひっし,frantic,frenetic,desperate,inevitable death,brinkmate
 必至,ひっし,inevitable,unavoidable,certain,brinkmate
-引っ張る,引っぱる,引張る,ひっぱる,to pull,to draw,to pull tight,to string,to run,to stretch,to pull towards oneself,to drag,to haul,to tow,to lead,to take someone somewhere,to tempt into joining,to strongly invite to join,to delay,to prolong,to lengthen the pronunciation,to quote,to cite,to reference,to pull the ball,to wear,to put on
+引っ張る,引っぱる,引張る,ひっぱる,to pull,to draw,to pull tight,to string,to run,to stretch,to pull towards oneself,to drag,to haul,to tow,to lead,to take someone somewhere,to tempt into joining,to strongly invite to join,to delay,to prolong,to lengthen the pronunciation,to quote,to cite,to reference,to wear,to put on,to keep  interested,to hold  attention,to pull
 火付け,火付,火つけ,ひつけ,arson,incendiarism
 一重,単,ひとえ,one layer,single layer,monopetalous,unlined kimono,single-edged eyelid,eyelid with an epicanthic fold,upper eyelid with no fold
 単物,単衣物,ひとえ物,ひとえもの,unlined kimono
@@ -61693,7 +61693,7 @@
 実子,じっし,biological child,one's own child
 実勢,じっせい,actual,real,true
 実生活,じっせいかつ,real life,actual life,everyday life
-実戦,じっせん,combat,battle,action,active service,actual fighting
+実戦,じっせん,combat,battle,action,active service,actual fighting,real match,actual game
 実態調査,じったいちょうさ,fact-finding investigation,investigation into actual conditions,fact-finding survey
 実弟,じってい,biological younger brother
 写真集,しゃしんしゅう,photo book,photobook
@@ -73543,7 +73543,7 @@
 大船,おおぶね,おおふね,たいせん,large boat
 大敗,たいはい,crushing defeat
 大酔,たいすい,dead drunk
-大御所,おおごしょ,leading figure,influential figure,mogul
+大御所,おおごしょ,leading figure,influential figure,mogul,retired shogun,residence of a retired shogun
 大黄,だいおう,ダイオウ,Chinese rhubarb,rhubarb root
 大幅物,おおはばもの,broadcloth
 大葬,たいそう,imperial funeral
@@ -78237,7 +78237,7 @@
 立地,りっち,choosing a site,deciding on a location,standpoint,position
 立地条件,りっちじょうけん,conditions of a location,suitability of a location,convenience of a location
 立て行司,立行司,たてぎょうじ,head referee
-立ち回り,立回り,たちまわり,fight,scuffle,walking about,walking around,conducting oneself,stroll
+立ち回り,立回り,たちまわり,fight,scuffle,walking about,walking around,conducting oneself,stroll,fight scene,stage combat
 立身出世,りっしんしゅっせ,success in life
 立体写真,りったいしゃしん,stereograph
 立体交差,立体交叉,りったいこうさ,multi-level crossing,two-level crossing,cloverleaf interchange,grade separation
@@ -79234,7 +79234,7 @@
 意味づける,意味付ける,いみづける,to give meaning,to assess the significance
 極め尽くす,究め尽くす,極めつくす,極め尽す,窮め尽くす,きわめ尽くす,きわめつくす,to master thoroughly,to explore exhaustively,to push to the absolute limit,to complete to perfection
 絞り上げる,搾り上げる,しぼり上げる,しぼりあげる,to squeeze,to wring out,to squeeze  out of someone,to wring  from,to scold,to criticize severely,to lay into,to train ruthlessly,to give punishing training,to strain,to gather up
-絞り出す,搾り出す,しぼり出す,絞りだす,搾りだす,しぼりだす,to squeeze out,to wring out
+絞り出す,搾り出す,しぼり出す,絞りだす,搾りだす,しぼりだす,to squeeze out,to wring out,to force out,to strain,to rack,to come up with  with difficulty
 覚えこむ,覚え込む,覚込む,おぼえこむ,to memorize,to fix in memory,to master
 冷めやらぬ,覚めやらぬ,醒めやらぬ,冷め遣らぬ,覚め遣らぬ,醒め遣らぬ,さめやらぬ,lingering,continuing,still
 噛み潰す,噛潰す,かみ潰す,かみつぶす,to chew up
@@ -79778,7 +79778,7 @@
 罠にかかる,罠に掛かる,わなにかかる,to be caught in a trap,to fall for
 私ども,私共,私供,わたくしども,わたしども,we,us,I,me,my store
 私する,わたくしする,to use  for personal purposes,to use  for one's own ends,to misappropriate,to appropriate,to embezzle,to act selfishly
-渡し,わたし,ferry,ferry,delivery
+渡し,わたし,handing over,delivery,ferryboat,ferry,ferrying  over,ferry,gangplank,gangboard
 業師,わざし,tricky wrestler,shrewd fellow
 災いする,禍する,わざわいする,to be one's ruin,to do harm,to cause trouble,to have negative consequences,to bring about a bad outcome
 煩い,患い,わずらい,worry,trouble,anxiety,illness,sickness
@@ -94719,7 +94719,7 @@
 台,うてな,tower,stand,pedestal,calyx
 ウハウハ,うはうは,exhilarated,all smiles,tickled pink,pleased as punch
 奪い去る,うばいさる,to take away,to carry off
-うふふ,ウフフ,tee-hee
+うふふ,うふ,ウフフ,ウフ,tee-hee!,hee!
 初,初心,産,生,ウブ,うぶ,inexperienced,unsophisticated,green,wet behind the ears,inexperienced,innocent,naive,simple
 生まれ損い,生まれ損ない,うまれそこない,good-for-nothing
 膿み爛れる,膿みただれる,うみただれる,to fester
@@ -123743,7 +123743,6 @@
 再帰関数,さいきかんすう,recursive function
 再帰呼び出し,再帰呼出し,さいきよびだし,recursive call
 再帰的,さいきてき,recursive,reflexive
-再帰的に呼ぶ,さいきてきによぶ,to call recursively
 再帰的サブルーチン,さいきてきサブルーチン,recursive subroutine
 再帰的定義,さいきてきていぎ,recursive definitions
 再計算,さいけいさん,recalculation,recalculate
@@ -161923,7 +161922,7 @@
 凸凹コンビ,でこぼこコンビ,odd couple,incongruous couple
 サイリウム,サイリューム,サイリュウム,glow stick,light stick,chemical light
 シヴァ,シバ,Shiva,Siva
-当たって砕けろ,あたって砕けろ,当たってくだけろ,あたってくだけろ,take a chance,go for broke,nothing ventured, nothing gained
+当たって砕けろ,あたって砕けろ,当たってくだけろ,当って砕けろ,当ってくだけろ,あたってくだけろ,take a chance,go for broke,nothing ventured, nothing gained
 機上の人となる,きじょうのひととなる,to board an airplane,to get on an airplane
 貧乏くさい,貧乏臭い,びんぼうくさい,shabby,mean,sorry,dingy
 トリークル,treacle
@@ -166750,7 +166749,7 @@
 相互排他,そうごはいた,mutual exclusion
 マスジド,マスジッド,masjid,mosque
 職務明細書,しょくむめいさいしょ,job description,job specification
-いい,good,excellent,fine,nice,pleasant,agreeable,sufficient,enough,ready,prepared,profitable,beneficial,OK,all right,fine,no problem,no thank you,I don't need it,there's no need
+いい,good,excellent,fine,nice,pleasant,agreeable,sufficient,enough,ready,prepared,profitable,beneficial,OK,all right,fine,no problem,no thank you,I don't need it,there's no need,easy to
 義肢装具士,ぎしそうぐし,prosthetist and orthotist
 ガムシロ,gomme syrup,gum syrup
 実に,實に,じつに,really,truly,indeed,very,extremely,terribly
@@ -167343,8 +167342,8 @@
 でしょうか,don't you think?,indicates question
 供試,きょうし,providing  for testing
 自分から,じぶんから,willingly,voluntarily,of one's own accord
-だろうに,but I suppose,it seems,probably,I guess
-だろうか,don't you think?,indicates question
+だろうに,but I suppose,would have,must
+だろうか,don't you think?,I wonder,could it be  ?,I'm not sure
 地図情報,ちずじょうほう,cartographic information,information from a map
 馴れ合い夫婦,なれ合い夫婦,なれあいふうふ,common-law couple,couple in an illicit union
 聖殿,せいでん,sacred shrine,sanctuary
@@ -211989,14 +211988,19 @@
 幸いする,さいわいする,to have a favourable effect,to work to one's advantage
 悪形,あくけい,bad shape
 眼閃,がんせん,phosphene
+眼内閃光,がんないせんこう,phosphene
 大手門,おおてもん,main gate,front gate
+ちりん,チリン,tinkle,ding,chink
+温柔,おんじゅう,mild,gentle,kind,warm and soft
 途轍,とてつ,reason,logic
 仕業,しぎょう,operating machinery,operating a vehicle
 酢締め,すじめ,fish marinated in vinegar
+寮内,りょうない,inside a dormitory
 再来,さらい,the  after the next
 縊れる,くびれる,to hang oneself
 すーはー,スーハー,deeply,heavily
 けほけほ,ケホケホ,lightly and repeatedly
+揚げ立て,あげたて,freshly deep-fried
 浣衣,澣衣,かんい,washing clothes,laundering
 ワイド馬券,ワイドばけん,quinella place ticket
 くしゅん,クシュン,achoo
@@ -212007,6 +212011,7 @@
 でろでろ,デロデロ,gooey,runny,half-melted
 にやけ顔,ニヤケ顔,にやけがお,smirking face,self-satisfied grin,foppish expression
 かつん,カツン,with a tock,with a clack,with a bang
+髪色,かみいろ,hair colour
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
 かちゃん,カチャン,with a clink,with a click
 流れ去る,流れさる,ながれさる,to flow away,to drift away,to pass,to slip away
@@ -212022,7 +212027,17 @@
 さくり,cleanly and easily,with a light crunch
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-11-30
+押し曲げる,おしまげる,to bend by force,to distort,to twist
+愛戯,あいぎ,lovemaking,sexual play
+アンティークショップ,アンティーク・ショップ,antique shop
+堅果油,けんかゆ,nut oil
+中質原油,ちゅうしつげんゆ,medium crude oil
+蓄蔵,ちくぞう,storing up,stockpiling,laying in a store
+渡橋恐怖症,ときょうきょうふしょう,gephyrophobia
+閃光現象,せんこうげんしょう,phosphene
+扼腕,搤腕,やくわん,clenching one's fists,being enraged,being indignant
+衆寡敵せず,しゅうかてきせず,being hopelessly outnumbered,being unable to win against overwhelming odds
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-02
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
