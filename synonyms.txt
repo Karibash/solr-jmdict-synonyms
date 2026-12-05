@@ -15412,7 +15412,7 @@
 運ぶ,はこぶ,to carry,to transport,to move,to convey,to come,to go,to use,to move,to carry out,to proceed with,to arrange,to go,to proceed,to progress
 運良く,運よく,うんよく,luckily
 運悪く,うん悪く,うんわるく,unluckily
-運営,うんえい,management,administration,operation
+運営,うんえい,management,administration,operation,management team,organizers
 運営者,うんえいしゃ,operator,manager,administrator
 運河,うんが,canal,waterway
 運気,うんき,fate,fortune
@@ -17399,7 +17399,7 @@
 河豚,鰒,鮐,魨,鯸,鯺,ふぐ,ふく,ふくべ,かとん,フグ,puffer fish,blow fish,fugu,globefish,swellfish
 河馬,かば,カバ,hippopotamus,hippo
 河畔,かはん,riverside
-火,ひ,fire,flame,blaze
+火,ひ,fire,flame,blaze,heat,burning passion,intense emotion
 火の気,ひのけ,ほのけ,source of fire,sign of fire,warmth of fire,heat
 火の玉,ひのたま,fireball,ball of fire,will-o'-the-wisp,jack-o'-lantern
 火の見,ひのみ,fire tower
@@ -25007,7 +25007,7 @@
 光の速さ,ひかりのはやさ,the speed of light
 光り輝く,光輝く,ひかりかがやく,to shine,to glitter
 光り物,光物,ひかりもの,luminous body,bright metal,fish with a silver-blue sheen,20-point card,bright,light
-光る,ひかる,to shine,to glitter,to be bright
+光る,ひかる,to shine,to glitter,to be bright,to stand out,to be brilliant,to attract notice,to excel
 光ディスク,ひかりディスク,optical disk,digital optical disk
 光ファイバー,光ファイバ,ひかりファイバー,ひかりファイバ,optical fiber,optical fibre
 光陰,こういん,time,Father Time
@@ -33524,7 +33524,7 @@
 振り落とす,振り落す,ふり落とす,ふりおとす,to shake off,to throw off
 振り乱す,ふり乱す,振乱す,振りみだす,ふりみだす,to dishevel
 振り立てる,振りたてる,ふりたてる,to toss,to wave,to stand up energetically,to raise one's voice
-振る,ふる,to wave,to shake,to swing,to sprinkle,to throw,to cast,to allocate,to turn down,to reject,to jilt,to dump,to abandon,to give up,to ruin,to add kana indicating a reading of a word,to slightly change headings,to change directions,to extract by broiling,to prepare an infusion of,to decoct,to carry with great vigor,to bring up a topic,to lead to a topic,to replace,to substitute,to set up a joke for someone else
+振る,ふる,to wave,to shake,to swing,to sprinkle,to throw,to cast,to allocate,to assign,to turn down,to reject,to jilt,to dump,to abandon,to give up,to ruin,to add kana indicating a reading of a word,to add furigana to,to slightly change headings,to change directions,to extract by broiling,to prepare an infusion of,to decoct,to carry with great vigor,to bring up,to lead to,to replace,to substitute,to tell,to conduct
 ふるい落とす,振るい落とす,ふるい落す,振るい落す,ふるいおとす,to shake off
 振れる,震れる,偏れる,ふれる,to swing,to shake,to wave,to veer,to deflect,to lean towards
 振り掛け,振りかけ,振掛け,ふりかけ,rice seasoning
@@ -40072,7 +40072,7 @@
 跳ね返す,はね返す,撥ね返す,はねかえす,to reject,to repulse,to repel,to bounce back,to counterattack,to strike back
 跳ね返る,はね返る,はねかえる,to rebound,to recoil,to spring back up,to bounce back,to splash,to have a repercussion,to have a reciprocal effect
 飛び上がる,跳び上がる,飛びあがる,跳びあがる,飛び上る,とび上がる,とび上る,飛上る,飛上がる,跳上る,跳び上る,とびあがる,to jump up,to leap up,to spring up,to fly up,to soar up,to take off,to jump ahead,to skip ahead
-飛ぶ,跳ぶ,翔ぶ,とぶ,to fly,to soar,to jump,to leap,to spring,to bound,to hop,to spatter,to scatter,to splash,to fly,to hurry,to rush,to flee,to run off,to escape,to disappear,to vanish,to fade,to thin out,to break off,to come off,to fall off,to blow,to be sent out,to fly,to come flying,to be missing,to skip,to jump
+飛ぶ,跳ぶ,翔ぶ,とぶ,to fly,to soar,to jump,to leap,to spring,to bound,to hop,to spatter,to scatter,to splash,to fly,to hurry,to rush,to flee,to run off,to escape,to disappear,to vanish,to fade,to thin out,to break off,to come off,to fall off,to blow,to be sent out,to fly,to come flying,to be missing,to skip,to jump,to be blown out
 跳躍,ちょうやく,jump,leap,skip,bound
 跳梁跋扈,ちょうりょうばっこ,being rampant,domination
 銚子,ちょうし,decanter
@@ -41743,7 +41743,7 @@
 投げる,なげる,to throw,to hurl,to fling,to toss,to cast,to give up,to abandon,to throw away,to cast
 投げかける,投げ掛ける,なげかける,to throw at,to turn,to raise
 投げ込む,投げこむ,なげこむ,to throw into
-投げ捨てる,投げ棄てる,投捨てる,なげすてる,to throw away
+投げ捨てる,投げ棄てる,投捨てる,なげすてる,to throw away,to toss away,to abandon
 投げ出す,なげだす,to throw down,to throw out,to stretch out,to abandon,to resign,to give freely,to give generously,to sacrifice,to start to throw
 投げ上げる,なげあげる,to throw up
 投げ入れる,なげいれる,to throw into,to dump in together
@@ -43985,7 +43985,7 @@
 脳天,脳巓,のうてん,top of the head,crown of the head
 脳波,のうは,brain waves,electroencephalogram,EEG
 脳貧血,のうひんけつ,cerebral anemia,cerebral anaemia
-脳みそ,脳味噌,脳ミソ,のうみそ,brains,brain tissue
+脳みそ,脳味噌,脳ミソ,のうみそ,brains,brain tissue,mental capacity,intelligence,brains
 脳みそを絞る,脳味噌を絞る,のうみそをしぼる,to rack one's brains
 脳裏,脳裡,のうり,one's mind
 膿,膿み,うみ,のう,pus,corruption,rot,evils
@@ -45642,7 +45642,7 @@
 筆者,ひっしゃ,writer,author
 筆順,ひつじゅん,stroke order
 筆跡,筆蹟,筆迹,ひっせき,ふであと,handwriting,calligraphy specimen,example of penmanship,holograph
-筆先,ふでさき,tip of brush
+筆先,ふでさき,tip of brush,brushwork,handling of a writing brush,writing,written words
 筆頭,ひっとう,ふでがしら,brush tip,first on a list,head,chief
 筆箱,ふでばこ,pencil case,pencil box,writing brush case
 筆不精,筆無精,ふでぶしょう,poor correspondent,apparent disdain of  writing,someone who appears to dislike  writing
@@ -47859,7 +47859,7 @@
 変わり者,変り者,変りもの,変わりもん,かわり者,かわりもの,かわりもん,eccentric,oddball,character,weirdo
 変わり模様,かわりもよう,fancy pattern
 変わり目,替わり目,代わり目,変わりめ,変り目,替り目,かわり目,代り目,変目,かわりめ,turning point,change,transition,turn,point of difference
-変わる,変る,かわる,to change,to be transformed,to be altered,to vary,to move to,to be different,to be uncommon,to be unusual
+変わる,変る,かわる,to change,to be transformed,to be altered,to vary,to pass,to move,to be different,to be uncommon,to be unusual,to be strange,to sidestep,to dodge
 変ロ短調,へんロたんちょう,B flat minor
 変圧,へんあつ,transformation
 変圧器,へんあつき,transformer,converter
@@ -48269,7 +48269,7 @@
 暮れる,昏れる,眩れる,暗れる,くれる,to get dark,to grow dark,to end,to come to an end,to close,to be sunk in,to be lost in,to be overcome with
 暮春,ぼしゅん,late spring,third month of the lunar calendar
 暮色,ぼしょく,dusk,twilight scene
-母,はは,mother
+母,はは,mother,mother,dam,source,origin
 母の日,ははのひ,Mother's Day
 母印,ぼいん,thumbprint
 母音,ぼいん,ぼおん,vowel
@@ -53458,7 +53458,7 @@
 まつ毛,睫毛,睫,まつげ,eyelashes
 睾丸,こう丸,こうがん,testicle,testicles,testes
 瞑想,冥想,めい想,めいそう,meditation,contemplation
-瞼,目蓋,眼蓋,まぶた,eyelid
+瞼,目蓋,眼蓋,まぶた,マブタ,eyelid
 瞽者,こしゃ,blind person
 瞽女,ごぜ,blind female beggar who sings or plays shamisen
 矍鑠,かくしゃく,vigorous,hale and hearty
@@ -56145,7 +56145,7 @@
 漬け焼き,つけ焼き,付け焼き,漬焼き,漬焼,付焼き,付焼,つけやき,dish broiled in a mix of soy sauce, mirin, etc.,broiling with soy sauce, mirin, etc.
 突っ張り,突張り,つっぱり,ツッパリ,prop,strut,support,brace,bar,becoming taut,tightness,stiffness,cramp,thrust,slapping attacks,delinquency,delinquent,punk
 津々浦々,津津浦浦,つつうらうら,つづうらうら,all over the country,throughout the land,every nook and cranny of a country,far and wide,every port and harbor
-慎む,謹む,虔む,つつしむ,to be careful,to be discreet,to do in moderation,to refrain,to abstain,to be reverent,to be purified,to be chaste
+慎む,謹む,虔む,慎しむ,つつしむ,to be careful,to be discreet,to do in moderation,to refrain,to abstain,to be reverent,to be purified,to be chaste
 包み金,包金,つつみがね,つつみきん,money tip wrapped in paper
 包み紙,包紙,つつみがみ,wrapping paper
 綴り,綴,つづり,spelling,orthography,file,pad,bundle,binding
@@ -56726,7 +56726,7 @@
 巻物,巻き物,巻きもの,まきもの,makimono,handscroll,rolled book,roll of cloth,scarf,stole,makizushi,rolled sushi
 勝る,優る,まさる,to excel,to surpass,to exceed,to have an edge,to be superior,to outrival,to outweigh,to preponderate
 混ざる,交ざる,雑ざる,まざる,to be mixed,to be blended with,to associate with,to mingle with,to join
-混じる,交じる,雑じる,交る,混る,まじる,to be mixed,to be blended with,to be combined,to associate with,to mingle with,to interest,to join
+混じる,交じる,雑じる,交る,混る,まじる,to be mixed,to be blended with,to be combined,to associate with,to mingle with,to join
 麻酔,痲酔,麻睡,ますい,anaesthesia,anesthesia
 益々,益,増々,増す増す,益益,増増,ますます,increasingly,more and more,decreasingly,less and less
 混ぜ合わせる,混ぜ合せる,交ぜ合わせる,交ぜ合せる,まぜあわせる,to mix,to blend,to combine
@@ -58484,7 +58484,7 @@
 大尽,だいじん,rich person,millionaire,magnate,big spender,debauchee
 大吉,だいきち,excellent luck
 大音声,だいおんじょう,very loud voice
-第三,第３,だいさん,third
+第三,第３,だいさん,third,third,outside,third verse of a linked-verse sequence
 大卒,だいそつ,university graduate,having graduated from university
 大腿骨,だいたいこつ,thighbone,femur
 脱会,だっかい,withdrawal
@@ -65414,7 +65414,7 @@
 手長,てなが,long-armed,kleptomania
 手長猿,てながざる,テナガザル,gibbon
 手巻き,手巻,てまき,rolling by hand,winding by hand,hand-rolled sushi,windup watch,mechanical watch
-手負い,ておい,wounded,injured
+手負い,手おい,ておい,wounded,injured,wounded person,wounded animal
 手前勝手,てまえがって,self-centered,self-centred,selfish
 手洗い鉢,手洗鉢,てあらいばち,washbasin,washbowl
 手持ち品,てもちひん,goods in stock or on hand or in one's possession
@@ -66279,7 +66279,7 @@
 雛菊,ひな菊,ひなぎく,ヒナギク,daisy,English daisy
 雛遊び,ひな遊び,ひなあそび,playing with dolls displayed on the Girl's Festival
 雛鳥,ひな鳥,ひなどり,chick,baby bird
-ひな壇,雛壇,ひな段,雛段,ひなだん,tiered doll stand,tiered platform,tiered gallery
+ひな壇,雛壇,ひな段,雛段,ひなだん,tiered doll stand,tiered platform,tiered gallery,tiered platform for the musicians
 窓明り,まどあかり,light coming in or leaking through a window
 窓掛け,窓掛,まどかけ,curtains
 窓際族,まどぎわぞく,useless employees
@@ -83821,7 +83821,7 @@
 弱まり,よわまり,abatement,weakening
 来由,らいゆ,origin,cause
 楽に暮らす,らくにくらす,to live in comfort
-埒があかない,埒が明かない,らちが明かない,埒があかん,ラチが明かない,埒が明かん,埒があかぬ,埒が明かぬ,らちが明かぬ,らちが明かん,ラチが明かん,ラチが明かぬ,ラチが開かない,らちがあかない,ラチがあかない,ラチがあかん,らちがあかん,らちがあかぬ,ラチがあかぬ,making no progress,getting nowhere,remaining unsettled
+埒があかない,埒が明かない,らちが明かない,埒があかん,ラチが明かない,埒のあかない,埒の明かない,埒が明かん,埒があかぬ,埒が明かぬ,らちが明かぬ,らちが明かん,ラチが明かん,ラチが明かぬ,ラチが開かない,らちがあかない,ラチがあかない,ラチがあかん,らちがあかん,らちのあかない,らちがあかぬ,ラチがあかぬ,making no progress,getting nowhere,remaining unsettled
 羅方位,らほうい,compass bearing
 羅北,らほく,compass north
 嵐気,らんき,mountain mist,mountain air
@@ -86847,7 +86847,7 @@
 燻す,いぶす,to smoke,to fumigate,to oxidize,to oxidise
 浮かす,うかす,to float,to save,to scrimp,to half-rise, e.g. to one's feet
 溺らす,おぼらす,to drown,to cause to be indulged or addicted
-絡める,搦める,からめる,to entwine,to twine around,to mix together,to coordinate,to arrest
+絡める,搦める,からめる,to entwine,to twine around,to mix together,to coordinate  with,to link,to arrest,to coat
 大洋州,たいようしゅう,Oceania
 アジア太平洋,アジアたいへいよう,Asia-Pacific
 地球温暖化防止,ちきゅうおんだんかぼうし,prevention of global warming
@@ -89685,7 +89685,7 @@
 かけ直す,掛け直す,掛けなおす,かけなおす,to call again,to call  back
 気を配る,気をくばる,きをくばる,to pay attention,to be watchful
 ライトビール,ライト・ビール,light beer
-持て持て,もてもて,モテモテ,sexy,popular,well-liked
+持て持て,モテモテ,もてもて,extremely popular,much sought after
 夏日,なつび,hot summer day,day on which the temperature reaches at least 25°C
 シングルマザー,シングル・マザー,single mother
 データマイニング,データ・マイニング,data mining
@@ -92263,7 +92263,7 @@
 慎ましい,虔しい,つつましい,modest,reserved,quiet,humble,frugal,simple,plain
 つまみ上げる,摘み上げる,撮み上げる,摘まみ上げる,つまみあげる,to take a pinch of something,to pick up in one's fingers
 釣られる,つられる,to be lured,to be enticed,to be drawn in,to be caught up in
-てきぱき,テキパキ,てきばき,テキバキ,briskly,quickly,promptly
+てきぱき,テキパキ,てきばき,テキバキ,briskly,efficiently,promptly,quickly
 てんやわんや,confusion,disturbance,commotion,chaos,disorder
 でなければ,でないと,without,but if,otherwise,or else
 と言うのも,というのも,because
@@ -108450,7 +108450,7 @@
 筋を違える,すじをちがえる,to pull a muscle,to strain a muscle
 注意を引く,注意をひく,注意を惹く,ちゅういをひく,to attract attention
 貧乏くじを引く,貧乏籤を引く,びんぼうくじをひく,to get the short end of the stick,to get the bad end of a bargain
-糸を引く,いとをひく,to pull  strings,to direct things from behind the scenes,to stretch out,to linger on,to form sticky threads,to fly in a straight line
+糸を引く,糸をひく,いとをひく,to pull  strings,to direct things from behind the scenes,to stretch out,to linger on,to form sticky threads,to fly in a straight line
 くじを引く,籤を引く,くじをひく,to draw lots
 風邪ひく,風邪引く,かぜひく,to catch a cold
 後を引く,あとをひく,to be moreish,to have a quality that encourages you to eat  more of them after,to have lingering effects
@@ -173843,7 +173843,7 @@
 ぎりぎり,ギリギリ,grinding,grating,gnashing,forcefully,strongly,with effort,tightly
 スカラー場,スカラーば,scalar field
 クラブケーキ,クラブ・ケーキ,crab cake
-その人,其の人,そのひと,the person in question,prominent figure,distinguished person,that person
+その人,其の人,そのひと,the very person,the person himself,prominent figure,distinguished person,that person
 低酸素症,ていさんそしょう,hypoxia
 アドリアマイシン,Adriamycin
 消防自動車,しょうぼうじどうしゃ,fire engine,fire truck
@@ -212004,9 +212004,11 @@
 キュッキュッ,きゅっきゅっ,squeaking repeatedly,vigorously and repeatedly,with a stifled giggle
 縊れる,くびれる,to hang oneself
 すーはー,スーハー,deeply,heavily
+脱ぎ去る,ぬぎさる,to shed,to cast off
 けほけほ,ケホケホ,lightly and repeatedly
 呼び捨てる,よびすてる,to address  without using a suffix such as "-san" or "-chan",to refer to  without a title suffix
 揉み上げる,揉みあげる,もみあげる,to massage with upward strokes,to massage upwards
+歩み出る,あゆみでる,to step forward,to step out,to walk out
 縦筋,たてすじ,vertical line,lengthwise stripe
 不貞る,ふてる,to become sulky,to turn defiant
 開き直り,開きなおり,ひらきなおり,turning defiant,defiance
@@ -212025,7 +212027,7 @@
 突き上がる,つきあがる,to shoot up,to thrust upwards
 ぎい,ギイ,with a low creak
 笑いさざめく,わらいさざめく,to laugh merrily together
-御供,ごくう,ごく,offering to a deity or Buddha,votive offering
+御供,ごくう,ごく,offering,votive offering
 でろでろ,デロデロ,gooey,runny,half-melted
 にやけ顔,ニヤケ顔,にやけがお,smirking face,self-satisfied grin,foppish expression
 かつん,カツン,with a tock,with a clack,with a bang
@@ -212046,18 +212048,33 @@
 さくり,cleanly and easily,with a light crunch
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
+場景,じょうけい,scene,sight
 地頭,じがしら,chorus leader,drum pattern used to quicken a dance tempo
+ぼよん,ボヨン,with a springy bounce
 噛み癖,噛みぐせ,かみ癖,かみぐせ,habit of biting,habit of nipping
+誘い合わせる,さそいあわせる,to arrange to go together with,to arrange to do something with
+角い,かくい,square,angular
 決め技,きめわざ,finishing move,winning technique
+煮崩れる,にくずれる,to boil down,to be cooked to a pulp,to fall apart during cooking
 回しかける,回し掛ける,まわしかける,to pour evenly over food in a circular motion
 押し曲げる,おしまげる,to bend by force,to distort,to twist
 くちい,stuffed,full to bursting
 湯温,ゆおん,temperature of hot water
+一投,いっとう,single throw,single pitch,single toss
 愛戯,あいぎ,lovemaking,sexual play
+淡々しい,淡淡しい,あわあわしい,faint,light,frivolous,flighty
+激アツ,激熱,げきあつ,ゲキアツ,extremely exciting,red-hot,having a high chance of hitting the jackpot
+蒸したて,蒸し立て,むしたて,ふかしたて,freshly steamed matter
+驚きあきれる,驚き呆れる,おどろきあきれる,to be dumbfounded,to be stunned with disbelief
 部屋数,へやかず,number of rooms
 犬好き,いぬずき,love of dogs,dog lover
+踏み下ろす,ふみおろす,to stamp down,to press down with one's foot
+塗り替え,塗り変え,塗替え,塗りかえ,ぬりかえ,repainting,recoating,redrawing,breaking
+拉する,らっする,to take  away by force,to drag off
+染め変える,染め替える,染めかえる,そめかえる,to dye a different color,to dye a different colour
 山向こう,やまむこう,far side of a mountain,beyond the mountains
 アンティークショップ,アンティーク・ショップ,antique shop
+駆け入る,駈け入る,かけ入る,かけいる,to run into,to rush into,to charge in on horseback
 桂皮油,けいひゆ,cinnamon oil
 堅果油,けんかゆ,nut oil
 中質原油,ちゅうしつげんゆ,medium crude oil
@@ -212067,7 +212084,11 @@
 扼腕,搤腕,やくわん,clenching one's fists,being enraged,being indignant
 衆寡敵せず,しゅうかてきせず,being hopelessly outnumbered,being unable to win against overwhelming odds
 処,どころ,restaurant,eatery,shop
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-04
+にべ無い,にべない,curt,blunt,point-blank
+膝蓋靭帯,しつがいじんたい,patellar ligament
+下鼻甲介,かびこうがい,inferior nasal concha
+多肢症,たししょう,polymelia
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
