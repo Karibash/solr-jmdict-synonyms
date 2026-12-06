@@ -27748,7 +27748,7 @@
 三拍子,さんびょうし,triple time,triple meter,triple metre,three-four time,three important requisites
 三半規管,さんはんきかん,semicircular canals
 三板,舢板,サンパン,sampan,lighter,ferry
-三番,さんばん,third,no. three
+三番,３番,さんばん,third,no. three,toilet,restroom
 三筆,さんぴつ,the three famous ancient calligraphers
 ３００,三百,３百,三〇〇,さんびゃく,300,three hundred,300 mon,trifling amount,two-bit item,shyster
 三百諸侯,さんびゃくしょこう,all daimyo
@@ -32476,7 +32476,7 @@
 焼き切る,やききる,to burn off
 焼き豆腐,やきどうふ,grilled tofu
 焼き豚,焼豚,やきぶた,roast pork,baseball fan
-焼きつく,焼き付く,焼付く,やきつく,to be scorched into,to be seared into,to make a strong impression,to be etched in
+焼きつく,焼き付く,焼付く,やきつく,to be scorched into,to be seared into,to fuse together,to seize up,to make a strong impression,to be etched in
 焼き払う,焼きはらう,焼払う,やきはらう,to burn down,to clear away by burning,to reduce to ashes,to burn off
 ヤキモチ焼き,やきもち焼き,焼き餅焼き,焼きもち焼き,焼きもちやき,焼餅焼き,焼き餅やき,やきもちやき,ヤキモチやき,jealous person
 焼きたて,焼き立て,やきたて,fresh made,freshly baked,freshly roasted
@@ -42041,7 +42041,7 @@
 踏み破る,ふみやぶる,to break by stepping on,to trample,to stomp on,to stamp through,to walk  across,to traverse,to travel through,to hike across
 踏み抜く,踏み貫く,踏みぬく,踏抜く,ふみぬく,to step on,to run  through one's foot,to put one's foot through
 踏み分ける,ふみわける,to push through
-踏みにじる,踏み躙る,ふみにじる,to trample underfoot,to tread on,to crush with a foot
+踏みにじる,踏み躙る,ふみにじる,to trample underfoot,to tread on,to crush with a foot,to trample on,to trash,to ride roughshod over
 踏む,履む,践む,ふむ,to step on,to tread on,to trample on,to set foot on,to stand on,to visit,to experience,to undergo,to follow,to go through,to complete,to estimate,to guess,to judge,to value,to appraise,to rhyme,to succeed to,to press down
 踏ん張る,踏んばる,ふんばる,to brace one's legs,to stand firm,to plant one's feet,to hold out,to persist,to make an effort,to exert oneself
 ふんぞり返る,踏ん反り返る,ふん反り返る,ふんぞりかえる,to straighten up and stick one's chest out,to throw oneself back,to lean back,to assume a haughty attitude,to behave arrogantly
@@ -69081,7 +69081,7 @@
 雷神,らいじん,god of thunder,Raijin
 雷魚,らいぎょ,ライヒー,ライヒイ,blotched snakehead,northern snakehead
 雷獣,らいじゅう,beast which descends from the sky with a thunderbolt
-擂り餌,すり餌,スリ餌,すりえ,ground food
+すり餌,擂り餌,スリ餌,すりえ,ground food,paste feed
 綸子,綾子,りんず,figured satin
 綸言,りんげん,imperial words
 論弁,ろんべん,argument
@@ -79140,7 +79140,7 @@
 照り込む,照りこむ,てりこむ,to shine into,to shine upon
 照らし合わせる,照らしあわせる,照らし合せる,照し合せる,照し合わせる,てらし合わせる,照しあわせる,てらしあわせる,to check,to compare
 照り映える,てりはえる,to shine,to glow
-焼き上げる,焼きあげる,やきあげる,to burn,to roast,to grill,to bake
+焼き上げる,焼きあげる,やきあげる,to bake through,to roast or grill until done,to fire,to burn up completely
 焼け出される,やけだされる,to be burned out
 焼け失せる,やけうせる,to burn up completely
 焼き直す,焼きなおす,焼直す,やきなおす,to grill again,to rebake,to rehash,to rework,to refurbish
@@ -82268,7 +82268,7 @@
 食べ尽くす,食べつくす,たべつくす,to eat up,to consume
 魂を入れ替える,たましいをいれかえる,to turn over a new leaf,to reform
 賜り物,たまわりもの,boon,gift
-溜め,ため,cesspool,sink,manure sink
+溜め,ため,cesspool,sink,manure sink,place for storing or collecting something,build-up of power before a movement,holding up,deliberate pause
 為銀,ためぎん,exchange bank
 他励,たれい,separate excitation
 誰彼,誰かれ,だれかれ,たれかれ,this or that person,anybody,many people
@@ -86866,7 +86866,7 @@
 保佐人,ほさにん,conservator,curator
 補助人,ほじょにん,limited guardian
 合議体,ごうぎたい,collegiate body,collegial body,judicial panel
-馳せる,はせる,to run,to hurry,to drive  quickly,to ride fast,to win
+馳せる,はせる,to run,to hurry,to drive  quickly,to ride fast,to win,to direct  towards,to turn  to
 訪露,訪ロ,ほうろ,visit to Russia
 テンプ,temporary
 議院運営委員長,ぎいんうんえいいいんちょう,House Steering Committee Chairman
@@ -211912,10 +211912,12 @@
 膳房,ぜんぼう,kitchen
 名前を入れる,なまえをいれる,to enter one's name,to put a name,to have a name engraved
 タイトル画面,タイトルがめん,main menu,title screen
+土木形骸,どぼくけいがい,living in accordance with nature
 犬牙相制,けんがそうせい,two countries keeping each other in check at the border
 眺望絶佳,ちょうぼうぜっか,superb view,magnificent scene before one's eyes
 陶犬瓦鶏,とうけんがけい,looking the part but not playing the part,looking impressive but being entirely useless
 虎渓三笑,こけいさんしょう,being so engrossed one completely forgets something,the three laughs of the Tiger Ravine
+一筆勾消,いっぴつこうしょう,erasing everything up to this point,getting rid of everything thus far
 抑揚頓挫,よくようとんざ,modulating the tone of one's speech,changing the intensity of one's speech
 山窟,さんくつ,mountain cave
 辺隅,へんぐう,remote countryside,frontier
@@ -211979,6 +211981,7 @@
 綴じ,とじ,binding,method of binding,dish bound with beaten egg,sewing,stitching
 投光,とうこう,lighting up,floodlighting,projecting light,illumination with a beam of light
 染め上がる,そめあがる,to finish being dyed
+プレイド,プレード,plaid
 絞り出し,搾り出し,しぼりだし,extraction,squeezing out,extraction,squeeze tube
 曲げて,枉げて,まげて,by all means,please
 早着,そうちゃく,arrival ahead of schedule
@@ -212032,11 +212035,13 @@
 にやけ顔,ニヤケ顔,にやけがお,smirking face,self-satisfied grin,foppish expression
 かつん,カツン,with a tock,with a clack,with a bang
 つじつま合わせ,辻褄合わせ,つじつまあわせ,making things add up,making a story consistent
+ちびり,a little,little by little,bit by bit
 髪色,かみいろ,hair colour
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
 かちゃん,カチャン,with a clink,with a click
 流れ去る,流れさる,ながれさる,to flow away,to drift away,to pass,to slip away
 泳ぎ着く,泳ぎつく,泳ぎ付く,およぎつく,to reach by swimming
+ざりざり,ザリザリ,with a grating sound,rough to the touch,gritty
 逃げ隠れ,逃げかくれ,にげかくれ,fleeing and hiding,going into hiding
 四方山,よもやま,various,all sorts of,the world at large
 埃まみれ,埃塗れ,ほこりまみれ,ホコリまみれ,covered in dust,dust-covered
@@ -212058,10 +212063,13 @@
 煮崩れる,にくずれる,to boil down,to be cooked to a pulp,to fall apart during cooking
 回しかける,回し掛ける,まわしかける,to pour evenly over food in a circular motion
 押し曲げる,おしまげる,to bend by force,to distort,to twist
+ばしゃん,バシャン,with a splash
 くちい,stuffed,full to bursting
 湯温,ゆおん,temperature of hot water
 一投,いっとう,single throw,single pitch,single toss
 愛戯,あいぎ,lovemaking,sexual play
+べたつき,ベタつき,stickiness,tackiness,gooiness,clinging to someone,fawning
+ぷくん,プクン,puffed up,swollen into a small bulge
 淡々しい,淡淡しい,あわあわしい,faint,light,frivolous,flighty
 激アツ,激熱,げきあつ,ゲキアツ,extremely exciting,red-hot,having a high chance of hitting the jackpot
 蒸したて,蒸し立て,むしたて,ふかしたて,freshly steamed matter
@@ -212074,6 +212082,7 @@
 染め変える,染め替える,染めかえる,そめかえる,to dye a different color,to dye a different colour
 山向こう,やまむこう,far side of a mountain,beyond the mountains
 アンティークショップ,アンティーク・ショップ,antique shop
+泥汚れ,どろよごれ,mud stain,dirt stain
 駆け入る,駈け入る,かけ入る,かけいる,to run into,to rush into,to charge in on horseback
 桂皮油,けいひゆ,cinnamon oil
 堅果油,けんかゆ,nut oil
@@ -212084,11 +212093,16 @@
 扼腕,搤腕,やくわん,clenching one's fists,being enraged,being indignant
 衆寡敵せず,しゅうかてきせず,being hopelessly outnumbered,being unable to win against overwhelming odds
 処,どころ,restaurant,eatery,shop
+伊達や酔狂で,だてや酔狂で,だてや酔興で,伊達や酔興で,だてやすいきょうで,just for show,just for fun,as a joke
 にべ無い,にべない,curt,blunt,point-blank
 膝蓋靭帯,しつがいじんたい,patellar ligament
 下鼻甲介,かびこうがい,inferior nasal concha
 多肢症,たししょう,polymelia
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05
+三番叟,さんばそう,traditional prelude
+三番,さんば,traditional prelude
+泣き疲れる,泣きつかれる,なきつかれる,to cry until exhaustion,to get tired from crying
+蛇不登,ヘビノボラズ,へびのぼらず,Siebold's barberry
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
