@@ -19171,7 +19171,7 @@
 干害,旱害,かんがい,drought disaster,drought damage
 干潟,ひがた,tidal flat,tideland
 干乾し,干ぼし,ひぼし,starvation
-干渉,関渉,かんしょう,interference,intervention,meddling
+干渉,関渉,かんしょう,interference,intervention,meddling,interference,interference
 干拓,かんたく,land reclamation
 干天,旱天,かんてん,drought,dry weather
 干物,乾物,ひもの,からもの,dried fish
@@ -19330,7 +19330,7 @@
 監視者,かんししゃ,guardian
 監視塔,かんしとう,watchtower
 監修,かんしゅう,supervision,general editorship,supervising director
-監督,かんとく,supervision,control,superintendence,direction,director,superintendent,supervisor,coach,foreman,manager,overseer,controller,boss
+監督,かんとく,supervision,control,superintendence,direction,director,superintendent,supervisor,coach,foreman,manager,overseer,controller,boss,bishop
 監督者,かんとくしゃ,superintendent,supervisor,warden
 監房,檻房,かんぼう,cell,ward
 監訳,かんやく,supervising a translation
@@ -22267,7 +22267,7 @@
 苦しい,くるしい,painful,difficult,tough,hard,distressing,difficult,stressful,awkward,straitened,tight,needy,struggling,strained,lame,forced,far-fetched,inconvenient,difficult to manage,hard to do,unpleasant
 苦しい時の神頼み,苦しいときの神頼み,くるしいときのかみだのみ,danger past, God forgotten,once on shore, we pray no more,man turns to God only in times of trouble,there are no atheists in foxholes
 苦しみ,くるしみ,pain,anguish,distress,suffering,hardship
-苦しむ,くるしむ,to suffer,to groan,to be worried
+苦しむ,くるしむ,to suffer,to groan,to be worried,to have difficulty,to be at a loss,to struggle,to labour
 苦しめる,くるしめる,to torment,to pain,to inflict  pain,to hurt,to harass,to cause  pain,to afflict,to distress,to bother,to trouble,to stump,to baffle
 苦にする,くにする,to worry
 苦になる,くになる,to be bothered,to suffer
@@ -26674,7 +26674,7 @@
 根負け,こんまけ,being beaten by one's opponent's persistence,being outlasted,running out of patience,giving in,succumbing
 根本的,こんぽんてき,fundamental,basic
 梱包,こん包,こんぽう,packing,crating,packaging
-混ぜる,交ぜる,雑ぜる,まぜる,to mix,to stir,to blend
+混ぜる,交ぜる,雑ぜる,まぜる,to mix,to stir,to blend,to combine,to let  join in,to include
 混ぜ物,混ぜもの,まぜ物,まぜもの,mixture,adulteration
 混血,こんけつ,mixed race,mixed parentage
 混交,混淆,渾淆,こんこう,mixture,intermixture,mixing up,jumbling together,contamination
@@ -35586,7 +35586,7 @@
 積み上げる,積上げる,積みあげる,つみあげる,to pile up,to make a heap,to lay,to acquire,to build
 積立,積み立て,積立て,つみたて,saving,savings,accumulation,putting aside,reserving
 積み立てる,積立てる,つみたてる,to accumulate,to save
-積む,つむ,to pile up,to stack,to load,to pack,to acquire,to accumulate
+積む,つむ,to pile up,to stack,to load,to pack,to acquire,to accumulate,to put up,to offer,to fit,to install,to pile up,to accumulate
 積もり,積り,つもり,intention,plan,purpose,expectation,belief,assumption,thought,conviction,estimate,estimation,calculation
 積もる,積る,つもる,to pile up,to accumulate,to estimate
 積雲,せきうん,cumulus clouds
@@ -38776,7 +38776,7 @@
 達,たち,pluralizing suffix
 達する,たっする,to reach,to get to,to arrive at,to accomplish,to achieve,to attain,to notify,to issue
 達者,たっしゃ,in good health,healthy,well,fit,robust,strong,skilled,proficient,adept,master,expert
-達人,たつじん,master,expert
+達人,たつじん,master,expert,adept,person of great insight,wise person
 達成,たっせい,achievement,attainment,accomplishment,realization
 達成度,たっせいど,level of achievement
 達磨,だるま,ダルマ,daruma,tumbling doll,round, red-painted good-luck doll in the shape of Bodhidharma, with a blank eye to be completed when a person's wish is granted,Bodhidharma,prostitute
@@ -39933,7 +39933,7 @@
 懲罰,ちょうばつ,discipline,punishment,reprimand
 懲役,ちょうえき,penal servitude,imprisonment with hard labor
 挑む,いどむ,to challenge to,to throw down the gauntlet,to contend for,to tackle,to attempt,to go after,to pressure  for sex,to make advances to
-挑戦,ちょうせん,challenge,defiance,dare,attempt,try
+挑戦,ちょうせん,challenge,defiance,dare,attempt,try,trying,having a go
 挑戦者,ちょうせんしゃ,challenger
 挑発,挑撥,ちょうはつ,provocation,stirring up,arousal,excitement,stimulation
 挑発的,ちょうはつてき,provocative,incendiary,inflammatory,suggestive,lascivious,risqué
@@ -49246,7 +49246,7 @@
 抹殺,まっさつ,elimination,killing off,disposal,purging,denial,ignoring,disregard,dismissal,erasure,rubbing out,scrubbing out
 抹消,まっしょう,erasure,striking off,crossing out,cancellation,deletion
 抹消登録証明書,まっしょうとうろくしょうめいしょ,proof of vehicle having been registered as disposed of
-抹茶,まっ茶,末茶,まっちゃ,matcha,powdered green tea
+抹茶,まっ茶,末茶,まっちゃ,matcha,powdered green tea,matcha,tea made with matcha powder
 末,うら,top end,tip
 末,うれ,new shoots,new growth
 末,すえ,end,tip,top,end,close,youngest child,descendants,offspring,posterity,future,after,after,at the end of,trifles,trivialities,degenerate age
@@ -50225,7 +50225,7 @@
 目上,めうえ,superior,superiors,senior
 目尻,目じり,眼尻,めじり,outer canthus,outer corner of the eye
 目新しい,めあたらしい,original,novel,new
-目星,目ぼし,めぼし,objective,aim,mark
+目星,目ぼし,めぼし,target,aim,rough idea,guess,small white spot on the cornea,phlycten
 目先,目前,めさき,before one's eyes,under one's nose,immediate,present,at hand,short-run,foresight,near future,appearance
 目前,もくぜん,before one's very eyes,under one's nose,imminence,close at hand
 目測,もくそく,eye measurement,measure with eye
@@ -51753,7 +51753,7 @@
 立ち寄る,立寄る,立ちよる,たちよる,to drop by,to stop by,to drop in,to visit briefly,to approach,to draw near,to come close
 立ち去る,立去る,たちさる,to leave,to depart,to take one's leave
 立ち交じる,立ち混じる,立ちまじる,立ち交る,たち混じる,たちまじる,to join
-立ち向かう,立ち向う,立ちむかう,立向う,立向かう,たち向かう,たち向う,たちむかう,to fight against,to oppose,to face
+立ち向かう,立ち向う,立ちむかう,立向う,立向かう,たち向かう,たち向う,たちむかう,to fight,to oppose,to stand up,to tackle  head-on,to face,to stand facing,to stand face to face
 立ち行く,立ちゆく,立行く,たちゆく,たちいく,to maintain itself,to last,to make itself pay,to make a living,to keep going
 立ち止まる,立ち止る,立ちどまる,立止る,立ち留まる,立留まる,立留る,たちどまる,たちとまる,to stop,to come to a stop,to halt,to pause,to stand still
 立ち至る,立至る,立ち到る,たちいたる,to come to,to reach
@@ -56920,7 +56920,7 @@
 養護,ようご,nursing,care
 擁護,ようご,protection,defence,support,safeguarding,championship,vindication
 要約,ようやく,summary,digest
-良く,善く,能く,好く,克く,よく,nicely,properly,well,skillfully,skilfully,frequently,often,I'm glad that you,thank you for,quite the nerve to,I don't know how you can
+良く,善く,能く,好く,克く,よく,nicely,properly,well,sufficiently,skillfully,skilfully,frequently,often,I'm glad that you,thank you for,quite the nerve to,I don't know how you can,how dare you,fully,thoroughly,carefully,very much,greatly
 翌々,翌翌,よくよく,the  after next,two  later,two  after
 翌々日,翌翌日,よくよくじつ,two days later,day after next,next day but one
 横丁,横町,よこちょう,bystreet,side street,back street,alley,lane
@@ -76897,7 +76897,7 @@
 免税所得,めんぜいしょとく,tax-free income
 免税点,めんぜいてん,tax exemption limit
 勉強部屋,べんきょうべや,study room
-挽き茶,挽茶,碾茶,碾き茶,ひきちゃ,てんちゃ,powdered green tea
+挽茶,挽き茶,碾き茶,ひき茶,碾茶,ひきちゃ,matcha,powdered green tea
 問い合わせ状,といあわせじょう,letter of inquiry,letter of enquiry
 問わず語り,とわずがたり,unprompted remark,unsolicited statement
 問題外,もんだいがい,out of the question,unthinkable,impossible
@@ -79360,7 +79360,7 @@
 寝違える,ねちがえる,to get a crick in one's neck
 心ゆく,心行く,こころゆく,to be completely satisfied,to be completely contented
 心ある,心有る,こころある,thoughtful,considerate,kind,sensible,prudent,having good taste,discerning,refined
-心置きなく,心おきなく,心置き無く,こころおきなく,freely,frankly,without reserve
+心置きなく,心おきなく,心置き無く,こころおきなく,freely,frankly,without reserve,without anxiety,without worry,at ease
 忌み嫌う,忌嫌う,忌みきらう,いみ嫌う,いみきらう,to detest,to abhor,to loathe
 薬石効無く,薬石効なく,やくせきこうなく,no medical treatment having proved effective
 張り飛ばす,はりとばす,to knock down,to send flying
@@ -92421,7 +92421,7 @@
 語りかける,語り掛ける,かたりかける,to make a speech,to address
 向き直る,向きなおる,むき直る,向直る,むきなおる,to turn round,to face about,to turn about
 行き違う,行違う,ゆきちがう,いきちがう,to cross,to pass,to miss  each other,to pass each other by,to cross,to have a misunderstanding,to go awry,to clash,to be in conflict
-刻み込む,刻みこむ,きざみこむ,to etch,to carve
+刻み込む,刻みこむ,きざみこむ,to etch,to carve,to chop finely and add,to imprint
 根こそぎ,根刮ぎ,ねこそぎ,uprooting,pulling up  by the roots,eradicating,rooting out,all,completely,entirely,thoroughly,root and branch
 細切り,小間切り,こまぎり,chopping finely,slicing up finely,something chopped up finely
 窄む,すぼむ,to get narrower,to contract
@@ -92673,7 +92673,7 @@
 霧状,きりじょう,mist form,atomized form,spray
 ヘアカラー,ヘア・カラー,hair dye,hair coloring,hair colouring
 ぷにぷに,プニプニ,squishy,springy,bouncy
-乗り乗り,のりのり,ノリノリ,in high spirits,excited,energetic
+乗り乗り,ノリノリ,のりのり,in high spirits,excited,energetic,upbeat,rhythmic
 丸一晩,まるひとばん,whole night,all night
 溶存,ようぞん,dissolved,dissolving,dissolution
 溶存酸素,ようぞんさんそ,dissolved oxygen
@@ -100876,7 +100876,7 @@
 がれ,scree
 鵞ペン,がペン,quill pen
 利いた風,聞いた風,きいた風,利いたふう,きいたふう,flippant,saucy,know-all
-聞かせどころ,聞かせ所,きかせどころ,most moving part,compelling part,climax
+聴かせどころ,聞かせどころ,聴かせ所,聞かせ所,きかせどころ,most moving part,best part,climax
 利かぬ,きかぬ,obdurate,adamant
 聞き知る,聞知る,ききしる,to learn something through hearing
 聞きたがる,ききたがる,to be curious,to be inquisitive,to want to hear
@@ -103431,7 +103431,7 @@
 寄ってたかって,寄って集って,よってたかって,in a crowd,ganging up,joining forces
 輿望を担う,輿望をになう,よぼうをになう,to enjoy the trust and confidence of
 四つに組む,よつにくむ,to come to grapples with
-宜しきを得る,よろしきをえる,to be just about right,to be quite appropriate
+よろしきを得る,宜しきを得る,よろしきをえる,to be just about right,to be quite appropriate
 世を渡る,世をわたる,よをわたる,to make one's way in the world,to earn one's living,to live
 夜を日に継いで,夜を日についで,よをひについで,day and night,turning night into day
 利に走る,りにはしる,to be eager to pursue one's own interests,to think only of profit
@@ -111499,7 +111499,7 @@
 ソワレ,soirée,evening party,evening performance,evening dress
 フィルハーモニック,philharmonic
 チャルダッシュ,Csardas,Czardas
-晴れやか,晴やか,はれやか,clear,bright,sunny
+晴れやか,晴やか,はれやか,clear,bright,sunny,cheerful,radiant,splendid,festive,resplendent
 本作,ほんさく,this piece,this work
 話題作,わだいさく,much-discussed work
 四大元素,よんだいげんそ,the four classical chemical elements
@@ -127974,7 +127974,7 @@
 足が棒になる,あしがぼうになる,to get stiff legs
 知ったことではない,知った事ではない,知った事では無い,知ったことでは無い,しったことではない,that's got nothing to do with me,that's none of my business,that doesn't involve me
 地方行政機関,ちほうぎょうせいきかん,local administrative organ,local government
-朝っぱらから,あさっぱらから,very early in the morning,so early in the morning,at this ungodly hour
+朝っぱらから,朝っ腹から,あさっぱらから,very early in the morning,so early in the morning,at this ungodly hour
 超高齢化社会,ちょうこうれいかしゃかい,super-ageing society
 出店,しゅってん,opening a new store,opening a new branch,setting up a stall,setting up a booth,exhibiting
 オペラ歌手,オペラかしゅ,opera singer
@@ -207826,7 +207826,7 @@
 冗談めかす,じょうだんめかす,to treat as a joke,to do jokingly
 教皇選挙,きょうこうせんきょ,papal election
 ＭＴＢ,エム・ティー・ビー,エムティービー,mountain bike,mountain bicycle
-麻辣湯,マーラータン,malatang
+麻辣湯,麻辣燙,マーラータン,malatang
 エステ店,エステてん,beauty salon
 ピスコ,pisco
 マネ碁,真似碁,まねご,mirror go,manego,opening strategy of symmetrically copying every move of the opponent
@@ -211994,14 +211994,20 @@
 眼閃,がんせん,phosphene
 眼内閃光,がんないせんこう,phosphene
 大手門,おおてもん,main gate,front gate
+初伝,しょでん,first level of licensure,elementary instruction
 ちりん,チリン,tinkle,ding,chink
+入行,にゅうこう,joining a bank,starting to work
 温柔,おんじゅう,mild,gentle,kind,warm and soft
+賢しげ,さかしげ,clever-looking,cocky,acting as if one knows better
+売り上げる,売上げる,うりあげる,to sell out,to sell the entire stock off,to take in
 妖星,ようせい,ominous celestial object,ominous star,sinister star,comet
+菜花,なばな,edible rapeseed shoots and flower buds
 途轍,とてつ,reason,logic
 仕業,しぎょう,operating machinery,operating a vehicle
 頭石,かしらいし,cornerstone
 酢締め,すじめ,fish marinated in vinegar
 揺られる,ゆられる,to be rocked,to be jolted,to be tossed
+心置き,心おき,こころおき,reserve,hesitation,lingering concern,anxiety,worry
 寮内,りょうない,inside a dormitory
 再来,さらい,the  after the next
 キュッキュッ,きゅっきゅっ,squeaking repeatedly,vigorously and repeatedly,with a stifled giggle
@@ -212098,11 +212104,21 @@
 膝蓋靭帯,しつがいじんたい,patellar ligament
 下鼻甲介,かびこうがい,inferior nasal concha
 多肢症,たししょう,polymelia
-三番叟,さんばそう,traditional prelude
+三番叟,三番三,さんばそう,traditional prelude
 三番,さんば,traditional prelude
 泣き疲れる,泣きつかれる,なきつかれる,to cry until exhaustion,to get tired from crying
 蛇不登,ヘビノボラズ,へびのぼらず,Siebold's barberry
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06
+ポストオフ,leaving a managerial position
+碾茶,てんちゃ,tencha,steamed and dried green tea leaves, later ground to make matcha
+火恐怖症,ひきょうふしょう,pyrophobia
+放射線恐怖症,ほうしゃせんきょうふしょう,radiophobia
+生き埋め恐怖症,いきうめきょうふしょう,taphephobia,taphophobia
+疼痛恐怖症,とうつうきょうふしょう,algophobia
+ハチ恐怖症,はちきょうふしょう,apiophobia,apiphobia,melissophobia
+失敗恐怖症,しっぱいきょうふしょう,hamartophobia,kakorrhaphiophobia,atychiphobia
+つや姫,つやひめ,Tsuyahime
+伊吹糠穂,イブキヌカボ,いぶきぬかぼ,millet grass
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-07
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
