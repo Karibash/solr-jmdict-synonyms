@@ -340,7 +340,7 @@
 クンクン鳴く,くんくん鳴く,クンクンなく,くんくんなく,to whine
 ぐいぐい,グイグイ,without hesitation,with great optimism,vigorously,with great vigor,positively,strongly,heavily
 ぐうぐう,fast,snoring or grumbling sound
-愚図愚図,ぐずぐず,グズグズ,slowly,tardily,dawdling,lingering,hesitantly,complaining,grumbling,unsettled,loose,slackened
+愚図愚図,ぐずぐず,グズグズ,slowly,tardily,dawdling,lingering,hesitantly,complaining,grumbling,unsettled,loose,slackened,sniffling,snuffling
 ぐちゃぐちゃ,グチャグチャ,ぐっちゃぐちゃ,pulpy,soppy,sloppy,untidy,in a disarray,chaotic
 ぐっすり,グッスリ,soundly,fast
 ぐったり,グッタリ,グタリ,ぐたり,limply,wearily,listlessly,languidly,exhaustedly,unenergetically
@@ -10855,7 +10855,7 @@
 ホスゲン,フォスゲン,phosgene,carbonyl chloride
 ホステス,hostess,hostess,female host
 ホステル,hostel
-ホスト,host,host
+ホスト,host,host,host computer
 ホストカントリー,ホスト・カントリー,host country
 ホストクラブ,ホスト・クラブ,host club,club that provides male company for female customers
 ホストネーム,host-name
@@ -12308,7 +12308,7 @@
 ラスク,rusk
 ラスター,ラスタ,raster,raster
 ラスト,last,final,end,conclusion,last one
-ラストスパート,ラスト・スパート,last spurt,final spurt,home stretch
+ラストスパート,ラスト・スパート,final push,last stretch,home stretch,final spurt
 ラストヘビー,ラスト・ヘビー,final effort before the end
 ラストラップ,ラスト・ラップ,last lap
 ラズベリー,ラズベリ,raspberry
@@ -41123,7 +41123,7 @@
 天籟,てんらい,sound of wind,beautiful poetry
 天誅,てんちゅう,heaven's punishment,divine punishment,well-deserved punishment,just punishment
 天譴,てんけん,divine punishment
-天ぷら,天麩羅,天婦羅,天プラ,天麸羅,てんぷら,テンプラ,tempura,deep-fried fish and vegetables in a light batter
+天ぷら,天麩羅,天婦羅,天プラ,天麸羅,てんぷら,テンプラ,tempura,deep-fried fish and vegetables in a light batter,deep-fried fish cake,gilding,silver plating,fake,sham,skyed tee shot,pop-up
 展開,てんかい,development,evolution,progression,unfolding,twist,expansion,spreading out,extending,deployment,building up,expansion,development,extraction,decompression,unpacking,sharing
 展示,てんじ,exhibition,display
 展示会,てんじかい,exhibition
@@ -48964,7 +48964,7 @@
 本屋,ほんおく,principal residence
 本屋,ほんや,bookstore,bookshop,publisher,main building
 本音,ほんね,real intention,motive,true opinion,what one really thinks
-本家,ほんけ,head house,main family,founder,originator,birthplace
+本家,ほんけ,head house,main family,founder,originator,birthplace,titular proprietor of a shōen estate
 本家本元,ほんけほんもと,original home,birthplace,originator
 本科,ほんか,regular course,regular program,this course,this department
 本会議,ほんかいぎ,plenary session,regular session
@@ -48981,7 +48981,7 @@
 本拠地,ほんきょち,stronghold,inner citadel,base,headquarters
 本業,ほんぎょう,principal occupation,core business
 本局,ほんきょく,main office,this office,this game
-本筋,ほんすじ,main thread
+本筋,ほんすじ,main thread,main point,right course of action,proper way of doing things
 本金庫,ほんきんこ,main depository
 本契約,ほんけいやく,contract,formal agreement,contract at hand
 本結び,ほんむすび,square knot
@@ -49020,7 +49020,7 @@
 本籍地,ほんせきち,permanent domicile
 本節,ほんせつ,this chapter,this passage,this section
 本節,ほんぶし,top-quality dried bonito
-本線,ほんせん,main line,trunk line
+本線,ほんせん,main line,trunk line,main carriageway,through lanes
 本船,ほんせん,mother ship,this ship
 本船渡し,ほんせんわたし,free on board,FOB
 本然,ほんぜん,ほんねん,natural,inborn,inherent,innate
@@ -49333,7 +49333,7 @@
 万寿,ばんじゅ,longevity
 万象,ばんしょう,all creation,all nature,all the universe
 万障,ばんしょう,all hindrances,all obstacles
-万丈,ばんじょう,hurrah!,long life,congratulations,full vent
+万丈,ばんじょう,immense height,immense depth,immense vigour,tremendous fervour,great enthusiasm
 万乗,ばんじょう,sovereignty
 万場,まんじょう,all
 万状,ばんじょう,diversification,multifariousness
@@ -51196,7 +51196,7 @@
 揚げ,あげ,deep-frying,deep-fried food,abura-age,thin deep-fried slices of tofu
 揚げ出し豆腐,揚出し豆腐,あげだしどうふ,lightly deep-fried tofu
 揚げ場,あげば,landing-stage
-揚げ物,揚げもの,あげ物,あげもの,deep-fried food
+揚げ物,揚げもの,あげ物,あげもの,deep-fried food,deep-frying
 揚幕,揚げ幕,あげまく,entrance curtain
 揚子江,ようすこう,Yangtze River
 揚水,ようすい,pumping up water
@@ -67310,7 +67310,7 @@
 皇室典範,こうしつてんぱん,Imperial House Act
 皇室費,こうしつひ,the Imperial Household expenses
 皇祖,こうそ,founder of an empire
-皇宮,こうぐう,the Imperial Palace
+皇宮,こうぐう,こうきゅう,Imperial Palace,imperial residence
 皇統,こうとう,the imperial line
 皇霊殿,こうれいでん,shrine of imperial ancestors
 黄金分割,おうごんぶんかつ,golden section
@@ -92317,7 +92317,7 @@
 ぶつくさ,ブツクサ,grumbling,muttering,complaining,moaning
 ぶらり,dangling,aimlessly,casually,idly,unexpectedly
 ぶんぶん,ブンブン,buzz,hum,vigorously,whoosh,swish
-プーンと,ぷんと,プンと,ぷーんと,ぷうんと,strongly,pungently,reeking,angrily,sulkily,in a huff
+プーンと,ぷんと,プンと,ぷーんと,ぷうんと,strongly,pungently,reeking,angrily,sulkily,in a huff,with a faint buzzing sound
 へっぽこ,hack,untrained,incompetent,useless,quack
 ぺったんこ,ペッタンコ,ぺたんこ,ペタンコ,ぺちゃんこ,ペチャンコ,ぺしゃんこ,ペシャンコ,ぺっちゃんこ,ペッチャンコ,crushed flat,flattened,squashed,flat-topped,flat-chested girl,sound of a sticky rice cake sticking to something
 ぺろっと,ペロッと,ペロっと,quickly,in no time,gobbling up,quickly,licking,licking up,in one go,completely
@@ -142614,7 +142614,7 @@
 ゲームパッド,ゲームパット,gamepad
 コンフィグ,config,configuration
 ぬか床,糠床,ぬかどこ,salted rice-bran paste for pickling
-ラスボス,final boss
+ラスボス,final boss,final hurdle,toughest challenge,biggest obstacle
 ぴょこぴょこ,up and down,lightly,nimbly,moving in small leaps as a frog or rabbit,casually,without a care
 どっぴゅ,sound of something being powerfully ejected
 略本暦,りゃくほんれき,abbreviated Japanese traditional calendar
@@ -170528,7 +170528,7 @@
 烏柄杓,からすびしゃく,カラスビシャク,crow dipper
 半夏,はんげ,ハンゲ,crow dipper,11th day after the summer solstice,last seed-sowing and rice-planting day
 ボスキャラ,ボス・キャラ,boss
-ラストボス,ラスト・ボス,final boss
+ラストボス,ラスト・ボス,final boss,final hurdle,toughest challenge,biggest obstacle
 平坦加群,へいたんかぐん,flat module
 ネーター環,ネーターかん,Noetherian ring
 アルティン環,アルティンかん,Artinian ring,Artin ring
@@ -212031,23 +212031,36 @@
 浣衣,澣衣,かんい,washing clothes,laundering
 ワイド馬券,ワイドばけん,quinella place ticket
 くしゅん,クシュン,achoo
+悩み苦しむ,なやみくるしむ,to agonize,to suffer mental anguish
 火取る,ひどる,to toast  lightly over a flame,to brown
+流し見,ながしみ,cursory viewing,watching  without paying close attention
 べろん,ベロン,hanging down limply
+弾切れ,たまぎれ,running out of ammunition
 突き上がる,つきあがる,to shoot up,to thrust upwards
 ぎい,ギイ,with a low creak
+小荷駄,こにだ,load carried by a packhorse,military baggage train,supplies or packhorses of a baggage train
+溶かし込む,溶かしこむ,とかしこむ,to dissolve  into a liquid
 笑いさざめく,わらいさざめく,to laugh merrily together
 御供,ごくう,ごく,offering,votive offering
 でろでろ,デロデロ,gooey,runny,half-melted
+突き入る,突きいる,つきいる,to rush in,to force one's way into
 にやけ顔,ニヤケ顔,にやけがお,smirking face,self-satisfied grin,foppish expression
 かつん,カツン,with a tock,with a clack,with a bang
 つじつま合わせ,辻褄合わせ,つじつまあわせ,making things add up,making a story consistent
 ちびり,a little,little by little,bit by bit
+名代,なしろ,group of households assigned to support a member of the Imperial family
 髪色,かみいろ,hair colour
+踏み砕く,ふみくだく,to crush underfoot,to trample to pieces
+くるりくるり,,in circles,repeatedly
+無感,むかん,being too weak to be felt,going unfelt,numbness
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
 かちゃん,カチャン,with a clink,with a click
+キャラ作り,キャラづくり,character creation,cultivating a persona
 流れ去る,流れさる,ながれさる,to flow away,to drift away,to pass,to slip away
 泳ぎ着く,泳ぎつく,泳ぎ付く,およぎつく,to reach by swimming
+聞きかじり,聞き齧り,ききかじり,picking up  through hearing,learning a smattering,superficial knowledge,a smattering
 ざりざり,ザリザリ,with a grating sound,rough to the touch,gritty
+ふわりふわり,フワリフワリ,floating gently,drifting gently,shifting restlessly from place to place
 逃げ隠れ,逃げかくれ,にげかくれ,fleeing and hiding,going into hiding
 四方山,よもやま,various,all sorts of,the world at large
 埃まみれ,埃塗れ,ほこりまみれ,ホコリまみれ,covered in dust,dust-covered
@@ -212060,23 +212073,30 @@
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
 場景,じょうけい,scene,sight
+はためかす,to make flutter,to flap
 地頭,じがしら,chorus leader,drum pattern used to quicken a dance tempo
 ぼよん,ボヨン,with a springy bounce
+責め合う,せめあう,to blame each other,to trade accusations
 噛み癖,噛みぐせ,かみ癖,かみぐせ,habit of biting,habit of nipping
 誘い合わせる,さそいあわせる,to arrange to go together with,to arrange to do something with
+後ろ抱き,うしろだき,hugging someone from behind,hug from behind
 角い,かくい,square,angular
 決め技,きめわざ,finishing move,winning technique
+追い上げ,おいあげ,closing the gap,catching up
 煮崩れる,にくずれる,to boil down,to be cooked to a pulp,to fall apart during cooking
 回しかける,回し掛ける,まわしかける,to pour evenly over food in a circular motion
 押し曲げる,おしまげる,to bend by force,to distort,to twist
 ばしゃん,バシャン,with a splash
 くちい,stuffed,full to bursting
+攻め上がる,攻めあがる,せめあがる,to attack uphill,to push upfield,to encroach upon
 湯温,ゆおん,temperature of hot water
 一投,いっとう,single throw,single pitch,single toss
 愛戯,あいぎ,lovemaking,sexual play
 べたつき,ベタつき,stickiness,tackiness,gooiness,clinging to someone,fawning
 ぷくん,プクン,puffed up,swollen into a small bulge
+かんらかんら,カンラカンラ,かんらから,カンラカラ,with a loud, hearty laugh,heartily
 淡々しい,淡淡しい,あわあわしい,faint,light,frivolous,flighty
+書き置く,書きおく,かきおく,to leave  in writing,to leave behind
 激アツ,激熱,げきあつ,ゲキアツ,extremely exciting,red-hot,having a high chance of hitting the jackpot
 蒸したて,蒸し立て,むしたて,ふかしたて,freshly steamed matter
 驚きあきれる,驚き呆れる,おどろきあきれる,to be dumbfounded,to be stunned with disbelief
@@ -212092,6 +212112,7 @@
 駆け入る,駈け入る,かけ入る,かけいる,to run into,to rush into,to charge in on horseback
 桂皮油,けいひゆ,cinnamon oil
 堅果油,けんかゆ,nut oil
+三顧,さんこ,paying repeated visits to ask for someone's services
 中質原油,ちゅうしつげんゆ,medium crude oil
 蓄蔵,ちくぞう,storing up,stockpiling,laying in a store
 渡橋恐怖症,ときょうきょうふしょう,gephyrophobia
@@ -212110,15 +212131,43 @@
 蛇不登,ヘビノボラズ,へびのぼらず,Siebold's barberry
 ポストオフ,leaving a managerial position
 碾茶,てんちゃ,tencha,steamed and dried green tea leaves, later ground to make matcha
+恐眠症,きょうみんしょう,hypnophobia
+死体恐怖症,したいきょうふしょう,necrophobia
 火恐怖症,ひきょうふしょう,pyrophobia
 放射線恐怖症,ほうしゃせんきょうふしょう,radiophobia
 生き埋め恐怖症,いきうめきょうふしょう,taphephobia,taphophobia
+四の字,しのじ,tetraphobia,considering the numeral 4 unlucky
 疼痛恐怖症,とうつうきょうふしょう,algophobia
+花恐怖症,はなきょうふしょう,anthophobia
+無限恐怖症,むげんきょうふしょう,apeirophobia
+アペイロフォビア,apeirophobia
 ハチ恐怖症,はちきょうふしょう,apiophobia,apiphobia,melissophobia
 失敗恐怖症,しっぱいきょうふしょう,hamartophobia,kakorrhaphiophobia,atychiphobia
 つや姫,つやひめ,Tsuyahime
 伊吹糠穂,イブキヌカボ,いぶきぬかぼ,millet grass
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-07
+ブローガン,blowgun,blowpipe
+明けましておめでとう,明けまして御目出度う,明けまして御芽出度う,あけましておめでとう,Happy New Year
+明けまして,あけまして,Happy New Year
+ジンジャーティー,ジンジャー・ティー,ginger tea
+ウォーターパーク,waterpark
+睡眠恐怖症,すいみんきょうふしょう,hypnophobia
+圧痕性浮腫,あっこんせいふしゅ,pitting edema
+ＶＨＳ,ブイ・エイチ・エス,ブイエイチエス,VHS,video home system
+ジフェニルメタンジイソシアネート,ジフェニルメタン・ジイソシアネート,methylene diphenyl diisocyanate,diphenylmethane diisocyanate,MDI
+トルエンジイソシアネート,toluene diisocyanate,TDI
+アスナプレビル,asunaprevir
+ベノミル,benomyl
+ダビガトランエテキシラート,ダビガトラン・エテキシラート,ダビガトランエテキシレート,dabigatran etexilate
+ダクラタスビル,daclatasvir
+ダルナビル,darunavir,DRV
+メベンダゾール,mebendazole
+オムビタスビル,ombitasvir
+レジパスビル,ledipasvir
+意志主義,いししゅぎ,voluntarism
+母指球,ぼしきゅう,thenar eminence,ball of the foot
+小荷駄馬,こにだうま,packhorse
+蹄跡,ていせき,path horses follow in an arena or in horse racing,hoofprints
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-08
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
