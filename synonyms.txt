@@ -12308,7 +12308,7 @@
 ラスク,rusk
 ラスター,ラスタ,raster,raster
 ラスト,last,final,end,conclusion,last one
-ラストスパート,ラスト・スパート,final push,last stretch,home stretch,final spurt
+ラストスパート,ラスト・スパート,last spurt,final push,last stretch,home stretch,final spurt
 ラストヘビー,ラスト・ヘビー,final effort before the end
 ラストラップ,ラスト・ラップ,last lap
 ラズベリー,ラズベリ,raspberry
@@ -19860,7 +19860,7 @@
 奇異,きい,odd,strange,queer,peculiar
 奇怪,奇っ怪,きかい,きっかい,strange,wonderful,weird,outrageous,mysterious
 奇矯,ききょう,eccentric
-奇遇,きぐう,unexpected meeting,coincidence
+奇遇,きぐう,unexpected meeting,meeting by coincidence
 奇形,畸形,畸型,奇型,きけい,deformity,malformation,strange shape,unusual shape
 奇策,きさく,bizarre plan,perplexing strategy,outlandish scheme
 奇習,きしゅう,strange custom
@@ -39896,7 +39896,7 @@
 張り出す,貼り出す,張出す,張りだす,貼りだす,はり出す,はりだす,to project,to overhang,to stick out,to jut out,to overlie,to put up,to post
 張り巡らす,張りめぐらす,はりめぐらす,to stretch around,to lay out,to string up
 張り上げる,張りあげる,はりあげる,to raise
-張り切る,はりきる,to be in high spirits,to be full of vigor,to be enthusiastic,to be eager,to stretch to breaking point
+張り切る,はりきる,to be in high spirits,to be full of vigour,to be enthusiastic,to be eager,to be stretched taut,to feel tense,to be on edge
 張り倒す,撲り倒す,はり倒す,張りたおす,張倒す,はりたおす,to slap down,to knock down,to floor
 張り裂ける,張裂ける,はりさける,to burst,to break,to split
 張る,貼る,はる,to stick,to paste,to affix,to stretch,to spread,to strain,to tighten,to put up,to form,to fill,to swell,to stick out,to push out,to post,to be expensive,to keep a watch on,to be on the lookout,to slap,to become one tile away from completion,to span,to generate
@@ -47326,7 +47326,7 @@
 文化的,ぶんかてき,cultural
 文科,ぶんか,humanities and social sciences,liberal arts,faculty of humanities,school of liberal arts
 文科系,ぶんかけい,humanities, social sciences, and fine arts,liberal arts
-文学,ぶんがく,literature
+文学,ぶんがく,literature,literary studies,humanities,letters
 文学作品,ぶんがくさくひん,literary work
 文学史,ぶんがくし,literary history,history of literature
 文学者,ぶんがくしゃ,scholar of literature,literary person,man of letters,writer
@@ -84974,7 +84974,7 @@
 左のような訳,ひだりのようなわけ,the reason as follows
 使いっ走り,使いっぱしり,使いっパシリ,つかいっぱしり,gofer,dogsbody,person who is made to do things or get things for someone else
 パシリ,ぱしり,gofer,dogsbody,person who is made to do things or get things for someone else
-だろう,だろ,probably,likely,I think,I suppose,I guess,I reckon,right?,isn't it?,didn't I?,how could ?,as if,would  ever ?,how !,what  !,how  would !,even if,whether  or,no matter,I bet,yeah,I'd think so,see?,told you
+だろう,だろ,probably,likely,I think,I suppose,I guess,I reckon,right?,isn't it?,didn't I?,how could ?,as if,would  ever ?,how !,what  !,how  would !,I bet,yeah,I'd think so,see?,told you
 食感,しょっかん,food texture,mouthfeel
 からっきし,からきし,カラッキシ,カラキシ,quite,utterly,at all,completely,wholly,entirely,totally,altogether
 関説,かんせつ,かんぜい,allusion,alluding,related explanation
@@ -135006,7 +135006,7 @@
 バイオセーフティーレベル,バイオセーフティー・レベル,biosafety level
 バイオスフィア,biosphere
 ビオチン,biotin
-ビフェニル,biphenyl
+ビフェニル,ビフェニール,biphenyl
 バイソン,bison
 ブラックティー,ブラック・ティー,black tea
 ブラックボード,blackboard
@@ -158891,7 +158891,7 @@
 集印帖,しゅういんじょう,stamp book,pilgrim's passport,souvenir seal album,book for collecting commemorative seals or stamps
 集印帳,しゅういんちょう,stamp book,pilgrim's passport,souvenir seal album,book for collecting commemorative seals or stamps
 河太郎,川太郎,かわたろう,がわたろう,がたろう,があたろ,がたろ,kappa
-河伯,河郎,かはく,かわろう,kappa,river god
+河伯,かはく,kappa,mythical water-dwelling creature,river god
 河の神,河伯,かわのかみ,river god
 頭の皿,あたまのさら,flat part of the top of the cranium,plate-like depression on the top of a kappa's head
 頭の鉢,あたまのはち,flat part on the top of the cranium
@@ -212063,6 +212063,7 @@
 ふわりふわり,フワリフワリ,floating gently,drifting gently,shifting restlessly from place to place
 逃げ隠れ,逃げかくれ,にげかくれ,fleeing and hiding,going into hiding
 四方山,よもやま,various,all sorts of,the world at large
+落ち掛かる,おちかかる,to be about to fall,to fall onto
 埃まみれ,埃塗れ,ほこりまみれ,ホコリまみれ,covered in dust,dust-covered
 ぽたりぽたり,drip, drip,drop by drop
 駆け出る,かけ出る,かけでる,to run out,to rush out
@@ -212165,9 +212166,15 @@
 レジパスビル,ledipasvir
 意志主義,いししゅぎ,voluntarism
 母指球,ぼしきゅう,thenar eminence,ball of the foot
+ジフェニルメタン,diphenylmethane
+ダビガトラン,dabigatran
+抗血液凝固薬,こうけつえきぎょうこやく,anticoagulant agent,anticoagulant
 小荷駄馬,こにだうま,packhorse
 蹄跡,ていせき,path horses follow in an arena or in horse racing,hoofprints
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-08
+セロガキ,serotonin junkie,
+河郎,河伯,かわろう,kappa,mythical water-dwelling creature
+だろうが,だろうと,だろが,だろと,even if,whether  or,no matter
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
