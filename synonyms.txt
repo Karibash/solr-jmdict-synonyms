@@ -22,7 +22,7 @@
 遇う,配う,あしらう,to treat,to handle,to deal with,to arrange,to decorate,to adorn,to dress,to garnish
 馬酔木,あせび,あしび,あせぼ,あせぶ,アセビ,Japanese andromeda,lily-of-the-valley
 彼処,彼所,あそこ,あすこ,かしこ,アソコ,あしこ,there,over there,that place,yonder,you-know-where,genitals,private parts,nether regions,that far,that much,that point
-あっさり,アッサリ,easily,readily,quickly,flatly,lightly,plainly,simply
+あっさり,アッサリ,easily,readily,quickly,flatly,lightly,plainly,simply,unfussy,not inclined to dwell on things
 あっという間に,あっと言う間に,アッという間に,アッと言う間に,あっとゆう間に,アッとゆう間に,あっというまに,in an instant,in a flash,in the blink of an eye,in no time at all,just like that
 あっぷあっぷ,floundering while nearly drowning,suffering
 あどけない,innocent,cherubic,childlike
@@ -1098,7 +1098,7 @@
 もし可能ならば,もしかのうならば,if possible
 もじもじ,モジモジ,bashfully,hesitantly,fidgety,restlessly,squirming,wriggling,haltingly
 捩り,もじり,parody,pun
-もたもた,モタモタ,slowly,inefficiently,tardily,dawdling
+もたもた,モタモタ,slowly,inefficiently,tardily,dawdling,delay,lack of progress
 もっこり,モッコリ,bulging
 もっと,more,even more,longer,further
 持て成し,持てなし,もてなし,hospitality,reception,treatment,service,entertainment,refreshment,entertaining with food and drink,treat
@@ -12933,7 +12933,7 @@
 レリーズ,remote shutter release,cable release
 レールバス,レール・バス,rail bus
 レングス,length
-レンジ,range,stove,cooker,microwave oven
+レンジ,range,stove,cooker,microwave oven,range,scope,extent
 レンジフード,レンジ・フード,range hood,exhaust hood
 レンジャー,レインジャー,レーンジャー,park ranger,forest ranger,ranger,commando,special forces unit
 レンズ,lens
@@ -26243,7 +26243,7 @@
 刻々,刻刻,こっこく,こくこく,moment by moment,hour by hour
 刻み,きざみ,mincing,cutting,chopping,notch,nick,rapping,beating,shredded tobacco,interval
 刻み出す,きざみだす,to carve out
-刻みつける,刻み付ける,きざみつける,to engrave,to carve out
+刻みつける,刻み付ける,きざみつける,to engrave,to carve out,to fix firmly,to carve  into one's heart
 刻み目,きざみめ,notch,nick,marks on a ruler
 刻む,きざむ,to mince,to cut fine,to chop up,to hash,to shred,to carve,to engrave,to chisel,to notch,to tick away,to beat out,to record the passing moments,to etch,to remember distinctly,to have tattooed,to torment,to lay up,to play a conservative shot
 刻一刻,こくいっこく,moment by moment,hour by hour
@@ -33602,7 +33602,7 @@
 新体,しんたい,new style
 新体制,しんたいせい,new order,new system
 新体操,しんたいそう,rhythmic gymnastics
-新築,しんちく,new building,new construction
+新築,しんちく,building,new construction,new building,newly-built house
 新着,しんちゃく,newly arrived,newly received
 新庁舎,しんちょうしゃ,new government office
 新調,しんちょう,making,having  made,buying new,refurbishing,renovating,new tune,new melody,new composition
@@ -42138,7 +42138,7 @@
 動ずる,どうずる,to be perturbed,to be agitated
 動ともすれば,ややともすれば,being apt to,being liable to,being inclined to
 動もすれば,ややもすれば,being apt to,being liable to,being inclined to
-動員,どういん,mobilization,mobilisation
+動員,どういん,mobilization,mobilisation,rallying,calling together,drawing,attracting
 動員令,どういんれい,mobilization order,mobilisation order
 動因,どういん,drive,motive,agent
 動画,どうが,video,video clip,clip,animation,animated cartoon,in-betweens
@@ -44657,8 +44657,8 @@
 発祥地,はっしょうち,birthplace,cradle,place of origin
 発情,はつじょう,sexual excitement,estrus,oestrus,rut,heat
 発色,はっしょく,coloring,colouring,colour development,production of colour
-発信,はっしん,dispatch,despatch,transmission,submission,informing,sharing,telling
-発信音,はっしんおん,tone,beep
+発信,はっしん,transmitting,sending,dispatching,informing,sharing,telling
+発信音,はっしんおん,dial tone,dialling tone
 発信側,はっしんがわ,sender,transmitter
 発振,はっしん,oscillation
 発疹,発しん,ほっしん,はっしん,rash,eruption
@@ -47341,7 +47341,7 @@
 文芸復興,ぶんげいふっこう,Renaissance
 文月,ふみづき,ふづき,seventh month of the lunar calendar
 文献,ぶんけん,literature,books,document
-文庫,ぶんこ,library,book collection,paperback book
+文庫,ぶんこ,library,book collection,paperback book,stationery box,box for papers and writing implements,book series in a uniform format
 文庫化,ぶんこか,publish in paperback
 文庫本,ぶんこぼん,small-format paperback book,pocket paperback
 文語,ぶんご,written language,literary language,classical  written style based on Heian-period Japanese
@@ -48955,7 +48955,7 @@
 奔流,ほんりゅう,torrent,rapid stream,violently rushing stream
 本,ほん,book,volume,script,this,present,current,in question,at issue,main,head,principal,real,genuine,regular,proper,counter for long, thin objects,counter for films, TV shows, etc.,counter for telephone calls, letters, and emails,counter for goals, home runs, etc.,counter for rounds or points
 本案,ほんあん,this proposal,this plan,this bill,merits
-本位,ほんい,standard,basis,principle
+本位,ほんい,standard,basis,principle,monetary standard,former rank,former position
 本意,ほんい,ほい,real intention,true motive,true will,original intention,original purpose,original hope
 本員,ほんいん,this member
 本院,ほんいん,this institution,the main institution
@@ -202027,7 +202027,7 @@
 展開式,てんかいしき,expansion
 始末をつける,始末を付ける,しまつをつける,to bring to a conclusion,to close out,to put an end to
 人生経験,じんせいけいけん,life experience
-悪口,あっこう,abuse,name-calling,abusive language,insulting remarks
+悪口,惡口,あっこう,abuse,name-calling,abusive language,insulting remarks
 アンコンシャス,unconscious
 弥猛,やたけ,ardent,eager,impatient
 結晶成長,けっしょうせいちょう,crystal growth
@@ -211911,6 +211911,7 @@
 チェック人,チェックじん,Czech
 膳房,ぜんぼう,kitchen
 名前を入れる,なまえをいれる,to enter one's name,to put a name,to have a name engraved
+イエーイ,イエイ,いえーい,いえい,yeah!,yay!,done it!
 タイトル画面,タイトルがめん,main menu,title screen
 土木形骸,どぼくけいがい,living in accordance with nature
 犬牙相制,けんがそうせい,two countries keeping each other in check at the border
@@ -211995,6 +211996,7 @@
 眼内閃光,がんないせんこう,phosphene
 大手門,おおてもん,main gate,front gate
 初伝,しょでん,first level of licensure,elementary instruction
+行内,こうない,within a bank,internal
 ちりん,チリン,tinkle,ding,chink
 入行,にゅうこう,joining a bank,starting to work
 温柔,おんじゅう,mild,gentle,kind,warm and soft
@@ -212006,6 +212008,7 @@
 仕業,しぎょう,operating machinery,operating a vehicle
 頭石,かしらいし,cornerstone
 酢締め,すじめ,fish marinated in vinegar
+触り心地,さわり心地,触りごこち,さわりごこち,feel,texture
 揺られる,ゆられる,to be rocked,to be jolted,to be tossed
 心置き,心おき,こころおき,reserve,hesitation,lingering concern,anxiety,worry
 寮内,りょうない,inside a dormitory
@@ -212025,6 +212028,7 @@
 着姿,きすがた,appearance in a kimono
 作りたて,作り立て,つくりたて,freshly made,freshly prepared
 揚げたて,揚げ立て,あげたて,freshly deep-fried
+蹴り倒す,けりたおす,to knock down with a kick
 あむあむ,アムアム,munching,nibbling
 茶飯,さはん,tea and rice,everyday occurrence,commonplace matter
 下品,げぼん,lowest of the three grades of rebirth in the Pure Land,low rank,inferior quality
@@ -212053,6 +212057,7 @@
 踏み砕く,ふみくだく,to crush underfoot,to trample to pieces
 くるりくるり,,in circles,repeatedly
 無感,むかん,being too weak to be felt,going unfelt,numbness
+詰め込み,詰込み,詰めこみ,つめ込み,つめこみ,cramming,rote learning,packing in,stuffing
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
 かちゃん,カチャン,with a clink,with a click
 キャラ作り,キャラづくり,character creation,cultivating a persona
@@ -212110,6 +212115,7 @@
 山向こう,やまむこう,far side of a mountain,beyond the mountains
 アンティークショップ,アンティーク・ショップ,antique shop
 泥汚れ,どろよごれ,mud stain,dirt stain
+こそり,with a faint rustle,with almost no noise
 駆け入る,駈け入る,かけ入る,かけいる,to run into,to rush into,to charge in on horseback
 桂皮油,けいひゆ,cinnamon oil
 堅果油,けんかゆ,nut oil
@@ -212120,7 +212126,9 @@
 閃光現象,せんこうげんしょう,phosphene
 扼腕,搤腕,やくわん,clenching one's fists,being enraged,being indignant
 衆寡敵せず,しゅうかてきせず,being hopelessly outnumbered,being unable to win against overwhelming odds
+地方公演,ちほうこうえん,performance on the road,performance in the provinces,whistle-stop tour
 処,どころ,restaurant,eatery,shop
+特採,とくさい,waiver,special acceptance,concession
 伊達や酔狂で,だてや酔狂で,だてや酔興で,伊達や酔興で,だてやすいきょうで,just for show,just for fun,as a joke
 にべ無い,にべない,curt,blunt,point-blank
 膝蓋靭帯,しつがいじんたい,patellar ligament
@@ -212139,6 +212147,7 @@
 生き埋め恐怖症,いきうめきょうふしょう,taphephobia,taphophobia
 四の字,しのじ,tetraphobia,considering the numeral 4 unlucky
 疼痛恐怖症,とうつうきょうふしょう,algophobia
+アルゴフォビア,algophobia
 花恐怖症,はなきょうふしょう,anthophobia
 無限恐怖症,むげんきょうふしょう,apeirophobia
 アペイロフォビア,apeirophobia
@@ -212174,7 +212183,7 @@
 セロガキ,serotonin junkie,
 河郎,河伯,かわろう,kappa,mythical water-dwelling creature
 だろうが,だろうと,だろが,だろと,even if,whether  or,no matter
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
