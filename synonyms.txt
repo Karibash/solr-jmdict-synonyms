@@ -72,7 +72,7 @@
 居らっしゃる,いらっしゃる,to come,to go,to be,to be
 うじうじ,ウジウジ,indecisively,hesitantly,irresolutely,wishy-washily
 うじゃうじゃ,ウジャウジャ,in swarms,in clusters,tediously,slowly
-うずうず,ウズウズ,itching to do something,impatient,sorely tempted,eager
+うずうず,ウズウズ,itching to do something,impatient,sorely tempted,eager,itching and aching
 うぞうぞ,irrepressibly aroused,stimulated
 うだうだ,ウダウダ,going on and on,talking nonsense,idling away the time,dawdling
 うっかり,ウッカリ,carelessly,thoughtlessly,inadvertently
@@ -25852,7 +25852,7 @@
 荒立てる,あらだてる,to aggravate,to complicate matters,to stir things up,to make a scene,to roughen,to agitate
 荒涼,荒寥,こうりょう,desolate,dreary,bleak
 行,ぎょう,line,row,verse,carya,samskara,semi-cursive style,running style
-行き交う,行交う,行きかう,ゆきかう,いきかう,to come and go,to go back and forth
+行き交う,行きかう,行交う,ゆきかう,いきかう,to come and go,to go back and forth,to visit each other
 行き合わせる,行き合せる,いきあわせる,ゆきあわせる,to happen upon,to happen to meet
 行き先,行先,いきさき,ゆきさき,destination,whereabouts,future,prospects
 行き着く,行きつく,行着く,いきつく,ゆきつく,to arrive,to reach,to come to a head,to reach a conclusion,to culminate,to end up
@@ -33223,7 +33223,7 @@
 食いつぶす,食い潰す,くいつぶす,to eat oneself out of house and home,to eat up completely
 食い倒す,くいたおす,to bilk,to eat up one's fortune
 食い逃げ,くいにげ,leaving a restaurant without paying,dine and dash,bilking
-食い入る,食入る,くいいる,to eat into
+食い入る,食入る,くいいる,to eat into,to wear into,to gaze intently,to stare
 食らいつく,喰らいつく,食らい付く,喰らい付く,くらいつく,to bite at,to snap at,to nibble,to get one's teeth into,to get to grips with,to really get into
 食えない,くえない,shrewd,smart,cunning,crafty,inedible,uneatable,unable to support oneself,unable to keep body and soul together
 食べる,喰べる,たべる,to eat,to live on,to live off,to subsist on
@@ -38065,7 +38065,7 @@
 打ち上げ,打上げ,打ち揚げ,打揚げ,うちあげ,launch,lift-off,shooting off,display,end,close,completion,party to celebrate the successful completion of a project,wrap party
 打ち上げる,打ち揚げる,打上げる,打揚げる,撃ち上げる,撃ちあげる,うちあげる,to launch,to shoot up,to hit  high,to dash,to wash up,to finish,to close,to report
 打ち据える,打ちすえる,打据える,うちすえる,to strike  down,to knock down,to thrash,to beat severely,to place firmly
-打ち切る,打切る,うちきる,to stop,to abort,to discontinue,to close
+打ち切る,打切る,打ちきる,うち切る,うちきる,to stop,to abort,to discontinue,to close,to cut through with a blow,to chop off,to sever,to play  to the end
 打ち破る,討ち破る,打破る,撃ち破る,うち破る,うちやぶる,to break,to smash,to defeat,to destroy,to eliminate
 打ち抜く,打ち貫く,打ちぬく,打抜く,うち抜く,うちぬく,to go through,to penetrate,to pierce,to perforate,to bore into,to punch,to stamp out,to remove,to join  into one,to carry out
 打ち返す,撃ち返す,打ちかえす,うち返す,打返す,うちかえす,to return a punch,to strike back,to hit  straight back,to plow up,to plough up,to renovate,to fluff up,to break and recede
@@ -55233,7 +55233,7 @@
 偉物,豪物,えら物,えらぶつ,えらもの,talented person,great man,great woman
 襟,衿,領,えり,collar,lapel,neckband,neck,nape of the neck,scruff of the neck
 得る,獲る,える,to get,to earn,to acquire,to procure,to gain,to secure,to attain,to obtain,to win,to understand,to comprehend,to receive something undesirable,to get,to be able to , can
-延々,延延,蜿蜒,蜿蜿,蜿々,蜒々,えんえん,endlessly,continuously,on and on,meandering,winding,sinuous,serpentine
+延々,蜿蜒,蜿蜿,延延,蜿々,蜒々,えんえん,endlessly,continuously,on and on,meandering,winding,sinuous,serpentine
 縁組,縁組み,えんぐみ,forming a familial relationship,adoption
 援護,掩護,えんご,support,help,backing,covering,protection
 追い風,追風,おいかぜ,おいて,tailwind,fair wind,favorable wind,favorable condition,advantageous situation
@@ -65240,7 +65240,7 @@
 祖廟,そびょう,mausoleum containing the remains of one's ancestors
 租借権,そしゃくけん,lease
 疽腫,そしょう,swelling,boil
-組み上げる,組上げる,組みあげる,くみあげる,to compose,to put together
+組み上げる,組上げる,組みあげる,くみあげる,to finish assembling,to put together,to build up,to finish setting
 組み下,くみした,subordinate
 組み天井,くみてんじょう,lattice ceiling
 組み手,組手,くみて,wooden joint,wood joinery,kumite,sparring,paired sparring kata,yotsu-gumi clinch,mutual grappling hold,grip,hold,underhand pass with clasped hands,grappler,wrestler,braider,person who braids cord
@@ -170254,7 +170254,7 @@
 安め,安目,やすめ,relatively cheap,relatively inexpensive,on the cheap side,lowish,wait tile which produces a winning hand with a lower score
 シュガークラフト,シュガー・クラフト,sugar craft,sugarcraft
 筆札,ひっさつ,writing brush and paper,pen and paper,handwriting
-叩く,はたく,to dust,to remove dust,to slap,to hit,to use up money
+叩く,はたく,to dust,to remove dust,to slap,to hit,to swat,to use up,to empty,to spend all of,to slap down
 金糸瓜,錦糸瓜,きんしうり,キンシウリ,spaghetti squash
 へちま水,ヘチマ水,糸瓜水,へちますい,liquid cosmetic made from loofah extract
 ばら積み,ばら積,散積,散積み,ばらづみ,bulk
@@ -212008,6 +212008,7 @@
 仕業,しぎょう,operating machinery,operating a vehicle
 頭石,かしらいし,cornerstone
 酢締め,すじめ,fish marinated in vinegar
+手当たり,手あたり,手当り,てあたり,contact with the hand,feel,clue,lead
 触り心地,さわり心地,触りごこち,さわりごこち,feel,texture
 揺られる,ゆられる,to be rocked,to be jolted,to be tossed
 心置き,心おき,こころおき,reserve,hesitation,lingering concern,anxiety,worry
@@ -212054,11 +212055,14 @@
 ちびり,a little,little by little,bit by bit
 名代,なしろ,group of households assigned to support a member of the Imperial family
 髪色,かみいろ,hair colour
+男ウケ,男受け,男うけ,おとこうけ,appeal to men,popularity with men
 踏み砕く,ふみくだく,to crush underfoot,to trample to pieces
 くるりくるり,,in circles,repeatedly
+語り聞かせる,かたりきかせる,to tell a story,to recount an experience
 無感,むかん,being too weak to be felt,going unfelt,numbness
 詰め込み,詰込み,詰めこみ,つめ込み,つめこみ,cramming,rote learning,packing in,stuffing
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
+帳面,帳づら,ちょうづら,balance of accounts,book balance
 かちゃん,カチャン,with a clink,with a click
 キャラ作り,キャラづくり,character creation,cultivating a persona
 流れ去る,流れさる,ながれさる,to flow away,to drift away,to pass,to slip away
@@ -212078,6 +212082,7 @@
 さくり,cleanly and easily,with a light crunch
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
+おます,to be,to exist,to be
 場景,じょうけい,scene,sight
 はためかす,to make flutter,to flap
 地頭,じがしら,chorus leader,drum pattern used to quicken a dance tempo
@@ -212092,6 +212097,7 @@
 煮崩れる,にくずれる,to boil down,to be cooked to a pulp,to fall apart during cooking
 回しかける,回し掛ける,まわしかける,to pour evenly over food in a circular motion
 押し曲げる,おしまげる,to bend by force,to distort,to twist
+決め事,決めごと,きめごと,agreed-upon rule,agreement,decision
 ばしゃん,バシャン,with a splash
 くちい,stuffed,full to bursting
 攻め上がる,攻めあがる,せめあがる,to attack uphill,to push upfield,to encroach upon
@@ -212100,6 +212106,7 @@
 愛戯,あいぎ,lovemaking,sexual play
 べたつき,ベタつき,stickiness,tackiness,gooiness,clinging to someone,fawning
 ぷくん,プクン,puffed up,swollen into a small bulge
+女ウケ,女受け,女うけ,おんなうけ,appeal to women,popularity with women
 かんらかんら,カンラカンラ,かんらから,カンラカラ,with a loud, hearty laugh,heartily
 淡々しい,淡淡しい,あわあわしい,faint,light,frivolous,flighty
 書き置く,書きおく,かきおく,to leave  in writing,to leave behind
@@ -212183,7 +212190,8 @@
 セロガキ,serotonin junkie,
 河郎,河伯,かわろう,kappa,mythical water-dwelling creature
 だろうが,だろうと,だろが,だろと,even if,whether  or,no matter
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10
+みけぽ,woman weighing over 100kg
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
