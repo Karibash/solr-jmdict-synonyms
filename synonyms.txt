@@ -7853,7 +7853,7 @@
 ドラマチスト,dramatist
 ドラマチック,ドラマティック,dramatic
 ドラミング,drumming
-ドラム,drum,drums,drum kit
+ドラム,drum,drums,drum kit,drum,drum
 ドラムセット,ドラム・セット,drum set,drum kit
 ドラムソロ,ドラム・ソロ,drum solo
 ドラムマシーン,ドラム・マシーン,drum machine
@@ -41742,7 +41742,7 @@
 悼辞,とうじ,funeral address,message of condolence,words of condolence
 投げる,なげる,to throw,to hurl,to fling,to toss,to cast,to give up,to abandon,to throw away,to cast
 投げかける,投げ掛ける,なげかける,to throw at,to turn,to raise
-投げ込む,投げこむ,なげこむ,to throw into
+投げ込む,投げこむ,投込む,なげこむ,to throw into,to throw a large number of pitches
 投げ捨てる,投げ棄てる,投捨てる,なげすてる,to throw away,to toss away,to abandon
 投げ出す,なげだす,to throw down,to throw out,to stretch out,to abandon,to resign,to give freely,to give generously,to sacrifice,to start to throw
 投げ上げる,なげあげる,to throw up
@@ -46272,7 +46272,7 @@
 不道理,ふどうり,unreasonableness,absurdity,irrationality
 不得意,ふとくい,one's weak point
 不得策,ふとくさく,unwise plan,bad policy,inexpediency
-不得手,ふえて,weak point,unskillfulness
+不得手,ふえて,unskillful,unskilled,inexpert,poor,weak,bad,disliked,not to one's liking,distasteful
 不得要領,ふとくようりょう,vague,ambiguous,noncommittal,off-point
 不徳,ふとく,lack of virtue,immorality,vice,depravity,unworthiness
 不徳漢,ふとくかん,crook,swindler
@@ -63239,7 +63239,7 @@
 江戸前,えどまえ,Tokyo style
 江村,こうそん,village along a  river
 江湖,ごうこ,Zen disciples
-攻め上る,攻めのぼる,攻上る,せめ上る,せめのぼる,to march on the capital
+攻め上る,攻めのぼる,攻上る,せめ上る,せめのぼる,to march on the capital,to climb to attack
 攻め太鼓,せめだいこ,drum used in ancient warfare to signal an attack
 攻め手,せめて,offense,offence,method of attack
 攻守同盟,こうしゅどうめい,offensive and defensive alliance
@@ -67293,7 +67293,7 @@
 狂句,きょうく,type of comic haiku
 狂死,きょうし,dying insane
 狂言自殺,きょうげんじさつ,faked suicide,sham suicide,pseudocide
-狂言回し,狂言廻し,きょうげんまわし,supporting, but indispensable role,major supporting role
+狂言回し,狂言廻し,きょうげんまわし,supporting character who moves the plot along,person who directs events behind the scenes
 狂者,きょうしゃ,insane person,a fanatic
 狂信的,きょうしんてき,fanatic
 狂風,きょうふう,raging wind
@@ -211941,7 +211941,7 @@
 浸礼派,しんれいは,Baptists
 だけ弁当,だけべんとう,simple bento
 小梅,こうめ,small variety of Japanese apricot,small Japanese plum,pickled small Japanese apricot,small umeboshi
-突っ,突ん,つっ,つん,adds force or emphasis to a following verb
+突っ,突ん,つっ,つん,adds force or emphasis to the following verb
 バレ,ばれ,being found out,exposure
 客将,かくしょう,きゃくしょう,guest military commander,second-in-command
 鬼謀,きぼう,extraordinarily ingenious stratagem,exceptionally clever scheme
@@ -211994,6 +211994,7 @@
 悪形,あくけい,bad shape
 眼閃,がんせん,phosphene
 眼内閃光,がんないせんこう,phosphene
+宜しき,よろしき,the proper degree of,what is appropriate for,the right amount of,being just right,just like
 大手門,おおてもん,main gate,front gate
 初伝,しょでん,first level of licensure,elementary instruction
 行内,こうない,within a bank,internal
@@ -212004,6 +212005,7 @@
 売り上げる,売上げる,うりあげる,to sell out,to sell the entire stock off,to take in
 妖星,ようせい,ominous celestial object,ominous star,sinister star,comet
 菜花,なばな,edible rapeseed shoots and flower buds
+止め,やめ,stopping,calling off,cancellation,stop!,that's enough!
 途轍,とてつ,reason,logic
 仕業,しぎょう,operating machinery,operating a vehicle
 頭石,かしらいし,cornerstone
@@ -212014,6 +212016,7 @@
 心置き,心おき,こころおき,reserve,hesitation,lingering concern,anxiety,worry
 寮内,りょうない,inside a dormitory
 再来,さらい,the  after the next
+見取り,みどり,picking out what one likes,staging selected scenes from different plays
 キュッキュッ,きゅっきゅっ,squeaking repeatedly,vigorously and repeatedly,with a stifled giggle
 縊れる,くびれる,to hang oneself
 すーはー,スーハー,deeply,heavily
@@ -212024,6 +212027,7 @@
 歩み出る,あゆみでる,to step forward,to step out,to walk out
 縦筋,たてすじ,vertical line,lengthwise stripe
 不貞る,ふてる,to become sulky,to turn defiant
+探り合う,さぐりあう,to sound each other out,to probe each other's intentions
 開き直り,開きなおり,ひらきなおり,turning defiant,defiance
 盗み聞く,ぬすみきく,to listen in on  secretly,to eavesdrop on
 着姿,きすがた,appearance in a kimono
@@ -212061,6 +212065,7 @@
 語り聞かせる,かたりきかせる,to tell a story,to recount an experience
 無感,むかん,being too weak to be felt,going unfelt,numbness
 詰め込み,詰込み,詰めこみ,つめ込み,つめこみ,cramming,rote learning,packing in,stuffing
+ざわめき立つ,ざわめきたつ,to break into a commotion,to grow noisy,to become restless
 舞い上げる,舞いあげる,まいあげる,to send  flying,to kick up
 帳面,帳づら,ちょうづら,balance of accounts,book balance
 かちゃん,カチャン,with a clink,with a click
@@ -212102,6 +212107,7 @@
 くちい,stuffed,full to bursting
 攻め上がる,攻めあがる,せめあがる,to attack uphill,to push upfield,to encroach upon
 湯温,ゆおん,temperature of hot water
+踏み折る,ふみおる,to break  by stepping on it,to crush underfoot,to break one's leg in a fall
 一投,いっとう,single throw,single pitch,single toss
 愛戯,あいぎ,lovemaking,sexual play
 べたつき,ベタつき,stickiness,tackiness,gooiness,clinging to someone,fawning
@@ -212145,6 +212151,7 @@
 三番,さんば,traditional prelude
 泣き疲れる,泣きつかれる,なきつかれる,to cry until exhaustion,to get tired from crying
 蛇不登,ヘビノボラズ,へびのぼらず,Siebold's barberry
+式三番,しきさんば,しきさんばん,the three celebratory plays
 ポストオフ,leaving a managerial position
 碾茶,てんちゃ,tencha,steamed and dried green tea leaves, later ground to make matcha
 恐眠症,きょうみんしょう,hypnophobia
@@ -212187,11 +212194,15 @@
 抗血液凝固薬,こうけつえきぎょうこやく,anticoagulant agent,anticoagulant
 小荷駄馬,こにだうま,packhorse
 蹄跡,ていせき,path horses follow in an arena or in horse racing,hoofprints
+情張り,情っ張り,じょっぱり,stubborn,obstinate,hardheaded,recalcitrant,stubborn person,hardhead
 セロガキ,serotonin junkie,
 河郎,河伯,かわろう,kappa,mythical water-dwelling creature
 だろうが,だろうと,だろが,だろと,even if,whether  or,no matter
 みけぽ,woman weighing over 100kg
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11
+場ゲロ,ばゲロ,vomiting right where one is
+で御座す,でおます,be,is
+渋皮煮,しぶかわに,unpeeled candied chestnuts
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-12
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
