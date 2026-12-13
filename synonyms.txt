@@ -693,7 +693,7 @@
 っ放し,っぱなし,leaving,continuously,constantly,keep -ing
 つい,just,quite,unintentionally,subconsciously,by mistake,against one's better judgement
 序でに,序に,ついでに,while,when,on the occasion of,at the same time,on one's way,by the way,incidentally,in passing
-つかつか,walking briskly,determinedly
+つかつか,walking briskly,determinedly,bluntly,without reserve
 掴み取る,つかみ取る,摑み取る,つかみとる,to grasp,to get
 つくつく法師,つくつくぼうし,ツクツクボウシ,Meimuna opalifera
 熟,熟熟,熟々,つくづく,つくつく,つくずく,deeply,keenly,severely,completely,utterly,intently,carefully,closely,attentively
@@ -863,7 +863,7 @@
 のに,although,despite,even though,and yet,whereas,while,if only,I wish,in order to
 のみ,only,nothing but
 のみならず,not only,not merely,as well as,furthermore,besides,moreover,what's more
-のめり込む,のめりこむ,to be completely absorbed in,to fall for
+のめり込む,のめりこむ,to be completely absorbed in,to fall for,to sink into,to get stuck in,to pitch forward
 のめる,to fall forward,to tumble forward
 の様に,のように,like,similar to,as with,in the same way
 のろのろ,slowly,sluggishly
@@ -958,7 +958,7 @@
 吹っ切れる,ふっ切れる,吹っきれる,ふっきれる,to be dispelled,to disappear,to be put behind one,to burst
 太々しい,太太しい,不貞不貞しい,不敵不敵しい,ふてぶてしい,impudent,brazen,shameless,bold
 ふにゃふにゃ,フニャフニャ,limpness,soft,limp,flabby,mumbling,talking with food in one's mouth
-ふらっと,aimlessly,by chance,accidentally,casually,suddenly,unexpectedly
+ふらっと,aimlessly,by chance,accidentally,casually,suddenly,unexpectedly,slowly swaying,staggering,moving feebly
 ふらふら,フラフラ,unsteadily,shakily,staggering,tottering,reeling,dizzily,giddily,wavering,unsteadily,indecisively,aimlessly,unconsciously,whimsically,without thinking
 ふらり,aimlessly,unexpectedly,slowly swaying,staggering,moving feebly
 ふわっと,フワッと,ふわーっと,フワーっと,フワーと,floatingly,driftingly,with a sense of weightlessness,softly,gently,lightly,restlessly,uncertainly,unconfidently,nervously
@@ -16097,7 +16097,7 @@
 応急渡河,おうきゅうとか,hasty crossing
 応酬,おうしゅう,exchange,give-and-take,reply,answer,response,reciprocation,retort,riposte,tit for tat
 応召,おうしょう,responding to a call-up for military service,answering a call-up
-応接,おうせつ,reception,dealing with
+応接,おうせつ,reception,attending to,dealing with,reception office
 応接セット,おうせつセット,lounge suite
 応接間,おうせつま,reception room,parlor,parlour
 応接室,おうせつしつ,drawing room,parlour,parlor,reception office
@@ -41746,7 +41746,7 @@
 投げ捨てる,投げ棄てる,投捨てる,なげすてる,to throw away,to toss away,to abandon
 投げ出す,なげだす,to throw down,to throw out,to stretch out,to abandon,to resign,to give freely,to give generously,to sacrifice,to start to throw
 投げ上げる,なげあげる,to throw up
-投げ入れる,なげいれる,to throw into,to dump in together
+投げ入れる,投げいれる,なげいれる,to throw into,to dump in together
 投げ飛ばす,なげとばす,to fling,to hurl
 投げ返す,なげかえす,to throw back
 投げ落とす,なげおとす,to throw down
@@ -75743,7 +75743,7 @@
 櫓太鼓,やぐら太鼓,やぐらだいこ,drums which announce the opening of a stage performance or commencement of bouts,the sound produced by such drums
 更生会社,こうせいがいしゃ,company needing reorganization
 更生品,こうせいひん,recycled goods
-更生施設,こうせいしせつ,rehabilitation facilities,halfway house
+更生施設,更正施設,こうせいしせつ,rehabilitation facilities,halfway house
 更年期障害,こうねんきしょうがい,menopausal disorders
 硬口蓋,こうこうがい,hard palate
 硬化油,こうかゆ,hydrogenated oil,hardened oil
@@ -90742,7 +90742,6 @@
 抗精神病薬,こうせいしんびょうやく,antipsychotic drug
 攻撃型潜水艦,こうげきがたせんすいかん,attack submarine
 攻撃成果評価,こうげきせいかひょうか,damage assessment
-更正施設,こうせいしせつ,correctional facility
 構造化問い合わせ言語,こうぞうかといあわせげんご,structured query language,SQL
 構造改革,こうぞうかいかく,structural reform,restructuring
 構造改革論,こうぞうかいかくろん,structural reform theory
@@ -94585,7 +94584,7 @@
 骨盤底筋,こつばんていきん,pelvic floor muscle,pubococcygeal muscle,Kegel muscle
 ケーゲル,pubococcygeal muscle,Kegel muscle
 東署,ひがししょ,eastern office,eastern department
-むっちり,ムッチリ,plump,chubby,voluptuous
+むっちり,ムッチリ,plump,chubby,voluptuous,dense and chewy
 口無し,くちなし,something unspoken,non-functional mouth
 タラップ,gangway,ramp
 たらの木,楤の木,楤木,タラの木,たらのき,タラのき,タラノキ,devil's walking stick,Japanese angelica tree
@@ -97535,7 +97534,7 @@
 濾水タンク,ろ水タンク,ろすいタンク,filter bed
 濾水器,ろ水器,ろすいき,water filter
 ニュースサイト,ニュース・サイト,news website,news site
-推して知るべし,おしてしるべし,can be easily guessed
+推して知るべし,押して知るべし,おしてしるべし,can be easily guessed
 押しも押されもしない,おしもおされもしない,of established reputation,fully established,recognized,acknowledged,leading
 おしゃま,おしゃまさん,precocity,acting grown up,precocious young girl
 おしろい花,白粉花,おしろいばな,オシロイバナ,marvel-of-Peru,four-o'clock plant
@@ -212087,7 +212086,7 @@
 さくり,cleanly and easily,with a light crunch
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
-おます,to be,to exist,to be
+御座す,おます,to be,to exist,expresses politeness towards the listener
 場景,じょうけい,scene,sight
 はためかす,to make flutter,to flap
 地頭,じがしら,chorus leader,drum pattern used to quicken a dance tempo
@@ -212107,6 +212106,7 @@
 くちい,stuffed,full to bursting
 攻め上がる,攻めあがる,せめあがる,to attack uphill,to push upfield,to encroach upon
 湯温,ゆおん,temperature of hot water
+由ない,由無い,よしない,groundless,unjustified,unavoidable,inevitable,pointless,fruitless
 踏み折る,ふみおる,to break  by stepping on it,to crush underfoot,to break one's leg in a fall
 一投,いっとう,single throw,single pitch,single toss
 愛戯,あいぎ,lovemaking,sexual play
@@ -212192,6 +212192,7 @@
 ジフェニルメタン,diphenylmethane
 ダビガトラン,dabigatran
 抗血液凝固薬,こうけつえきぎょうこやく,anticoagulant agent,anticoagulant
+ザウルス,-saurus,is
 小荷駄馬,こにだうま,packhorse
 蹄跡,ていせき,path horses follow in an arena or in horse racing,hoofprints
 情張り,情っ張り,じょっぱり,stubborn,obstinate,hardheaded,recalcitrant,stubborn person,hardhead
@@ -212201,8 +212202,14 @@
 みけぽ,woman weighing over 100kg
 場ゲロ,ばゲロ,vomiting right where one is
 で御座す,でおます,be,is
+舛誤,せんご,mistake,error
 渋皮煮,しぶかわに,unpeeled candied chestnuts
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-12
+丸葉,円葉,まるば,rounded leaf,circular leaf
+シンデレラ,Cinderella,previously unknown girl who becomes famous overnight
+油皿,あぶらざら,dish-type oil lamp
+チプカシ,cheap Casio watch
+蕗味噌,ふきみそ,butterbur shoot miso,fukinoto miso
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-13
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
