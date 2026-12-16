@@ -825,7 +825,7 @@
 に於いて,に於て,において,at,in,on,in,on,when it comes to,regarding,with respect to,in,as to,as for,on the part of,under the authority of,in the name of
 に於ける,における,in,at,on,as for,regarding,with regards to
 和やか,柔やか,にこやか,smiling,beaming,radiant,bright,cheerful
-にちゃにちゃ,slimy
+にちゃにちゃ,sticky,gummy,viscous,slimy,smacking,with wet chewing sounds
 に取って,にとって,to,for,from the standpoint of,as far as  is concerned
 にも,also,too,not  either,as well,even,no matter what,although one might wish otherwise
 ニヤニヤ,にやにや,grinning,smirking
@@ -31659,7 +31659,7 @@
 純然,じゅんぜん,absolute,complete,utter,pure,sheer
 純度,じゅんど,purity
 純日本風,じゅんにほんふう,classical Japanese style
-純文学,じゅんぶんがく,pure literature,belles-lettres
+純文学,じゅんぶんがく,literary writing,serious literature,pure literature,belles-lettres
 純米酒,じゅんまいしゅ,junmai sake
 純毛,じゅんもう,all-wool
 めぐり合う,巡り会う,巡り合う,巡り逢う,廻り合う,回り合う,めぐり逢う,めぐり会う,巡りあう,めぐりあう,to meet fortuitously,to meet by chance,to happen across
@@ -34924,7 +34924,7 @@
 政治家,せいじか,politician,statesman
 政治改革,せいじかいかく,political reform
 政治学,せいじがく,political science
-政治的,せいじてき,political
+政治的,せいじてき,political,pragmatic,practical,realistic,shrewd,politic,strategical
 政治力,せいじりょく,political strength
 政情,せいじょう,political situation,political affairs
 政体,せいたい,form of government,system of government,polity
@@ -53366,7 +53366,7 @@
 ろ紙,濾紙,沪紙,ろし,filter paper
 瀟洒,瀟灑,瀟酒,蕭洒,しょうしゃ,stylish,smart,elegant,chic,refined,trim,neat
 あぶり出し,炙り出し,焙り出し,あぶりだし,invisible writing revealed by applying heat,writing done in invisible ink
-あぶり出す,炙り出す,焙り出す,炙りだす,焙りだす,あぶりだす,to bring into the open,to reveal,to uncover,to bring to light
+あぶり出す,炙り出す,焙り出す,炙りだす,焙りだす,あぶりだす,to bring into the open,to reveal,to uncover,to bring to light,to reveal  by heating
 炙る,焙る,烘る,あぶる,to warm,to dry,to toast,to grill,to broil,to roast,to scorch
 炒める,煠める,いためる,to fry,to saute,to stir-fry
 炒め物,炒めもの,炒物,いため物,いためもの,stir-fry,stir-fried food
@@ -79404,7 +79404,7 @@
 こき落とす,扱き落とす,こきおとす,to thresh
 耳慣れる,耳馴れる,耳なれる,みみなれる,to become familiar
 餌付く,餌づく,えづく,to begin to eat or feed
-仕立て上げる,したてあげる,to make out to be,to set someone up,to prepare,to make,to frame
+仕立て上げる,仕立てあげる,したて上げる,したてあげる,to make out to be,to set someone up,to prepare,to make,to frame,to finish making,to make
 息巻く,息まく,意気まく,意気巻く,いきまく,to rage,to storm,to be furious,to enthuse,to speak enthusiastically,to speak with vigour,to get worked up
 息せき切る,息急き切る,いきせききる,to pant,to gasp,to puff and blow
 息張る,いきばる,to strain,to bear down
@@ -107339,7 +107339,7 @@
 性的倒錯,せいてきとうさく,paraphilia,sexual deviancy
 ミーム,meme,meme
 金属音,きんぞくおん,metallic sound,metallic clank
-形だけ,かたちだけ,merely for form's sake
+形だけ,かたちだけ,merely for form's sake,just for show,token,perfunctory
 帙,ちつ,protective covering for a book,counter for book covers
 慈悲殺,じひさつ,mercy killing
 カルーセル,carousel
@@ -127927,7 +127927,7 @@
 事実上不可能,じじつじょうふかのう,effectively impossible
 自慢じゃないが,じまんじゃないが,I don't want to boast but
 クラフティ,クラフティー,clafoutis
-もちもち,springy,doughy,elastic
+もちもち,モチモチ,springy,doughy,elastic,plump,fleshy
 世界自然遺産,せかいしぜんいさん,world natural heritage site
 社会福祉事業,しゃかいふくしじぎょう,social welfare service,social services,social work
 社会保障制度,しゃかいほしょうせいど,social security system
@@ -212087,6 +212087,7 @@
 こつり,コツリ,with a light tap,with a clack
 さくり,cleanly and easily,with a light crunch
 尻尾切り,しっぽ切り,しっぽきり,sacrificing  to evade responsibility,evading blame by pinning it on a subordinate and abandoning them,a skink lizard's shedding of its tail
+飛び上がり,とびあがり,jumping up,rapid rise from a lowly position,outlandish behaviour,person given to outlandish behaviour
 攻めかかる,攻め掛かる,せめかかる,to launch an attack,to fall
 御座す,おます,to be,to exist,expresses politeness towards the listener
 場景,じょうけい,scene,sight
@@ -212216,7 +212217,10 @@
 鬼決め,鬼きめ,おにきめ,おにぎめ,deciding who is it
 智識,ちしき,spiritual teacher,monk who guides others in the Buddhist faith
 再帰的自己改善,さいきてきじこかいぜん,recursive self-improvement,RSI
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-15
+防御壁,ぼうぎょへき,defensive wall
+カラント,currant
+星蜂雀,ホシホウジャク,ほしほうじゃく,burnt-spot hummingbird hawkmoth
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-16
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
