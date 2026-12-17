@@ -3995,7 +3995,7 @@
 クローズドスタンス,クローズド・スタンス,closed stance
 クローゼット,クロゼット,closet
 クロール,crawl,front crawl,forward crawl,crawling
-クローン,クロン,clone
+クローン,クロン,clone,replica,functional copy,clone
 クローン技術,クローンぎじゅつ,cloning technology
 クローン人間,クローンにんげん,clone
 クローン動物,クローンどうぶつ,cloned animal
@@ -5134,7 +5134,7 @@
 サロゲートペア,サロゲート・ペア,surrogate pair
 サロゲートマザー,サロゲート・マザー,surrogate mother
 サロペット,overall,overalls
-サロン,salon,saloon,reception room
+サロン,salon,saloon,reception room,salon,art exhibition
 サロンエプロン,サロン・エプロン,sarong apron,waist-down apron
 サロンミュージック,サロン・ミュージック,salon music
 サワー,sour cocktail,sour
@@ -14804,7 +14804,7 @@
 一分別,ひとふんべつ,careful consideration
 一文,いちぶん,a sentence,one sentence,piece of writing
 一文,いちもん,tiny amount of money,a penny,a cent,a farthing,one letter,one character,one mon
-一文字,いちもんじ,straight line,beeline
+一文字,いちもんじ,straight line,beeline,single written character,narrow strip of decorative fabric on a hanging scroll,border curtain
 一文商い,いちもんあきない,penny store,business on a small scale
 一文惜しみ,一文惜み,いちもんおしみ,stinginess,miserliness
 一文無し,一文なし,いちもんなし,penniless,broke
@@ -16596,7 +16596,7 @@
 下手の横好き,へたの横好き,へたのよこずき,loving something but being very bad at it
 下手人,げしゅにん,offender,criminal
 下手投げ,したてなげ,underhand throw,underarm throw
-下手物,ゲテ物,ゲテモノ,げてもの,low-quality products,strange thing,strange combination
+下手物,ゲテ物,ゲテモノ,げてもの,low-quality products,cheap, mass-produced item,strange thing,out-of-the-ordinary thing,peculiar object,bizarre curio
 下手くそ,下手糞,へたくそ,ヘタクソ,unskilled,clumsy,lousy,poor,awkward,shitty
 下種根性,げすこんじょう,mean feelings
 下種女,げすおんな,woman of low rank
@@ -23482,7 +23482,7 @@
 剣璽,けんじ,sacred sword and jewels
 剣術,けんじゅつ,fencing,swordsmanship
 剣状,けんじょう,sword-shaped
-剣先,けんさき,point of a sword
+剣先,けんさき,point of a sword,pointed tip,pointed upper end of a kimono panel
 剣帯,けんたい,sword belt
 剣道,けんどう,kendo,Japanese martial art using bamboo swords
 剣突く,剣突,けんつく,rough scolding,upbraiding,tongue-lashing,dressing-down
@@ -30138,7 +30138,7 @@
 首脳者,主脳者,しゅのうしゃ,head,leading spirit
 主馬,しゅめ,equerry
 主帆,しゅはん,main sail
-主犯,しゅはん,principal offence,principal offense,principal offender
+主犯,しゅはん,principal offender,chief culprit,ringleader
 主犯者,しゅはんしゃ,principal offender
 主班,しゅはん,head position
 主筆,しゅひつ,editor-in-chief
@@ -35093,7 +35093,7 @@
 正統派,せいとうは,orthodox school
 正南,せいなん,due south
 正反対,せいはんたい,exactly the opposite,completely opposite,quite contrary
-正犯,せいはん,principal offense,principal offence,principal offender
+正犯,せいはん,principal offender,principal offense,principal offence
 正犯者,せいはんしゃ,principal offender
 正否,せいひ,right and wrong
 正比例,せいひれい,direct proportion,direct ratio
@@ -35693,7 +35693,7 @@
 切りまくる,斬りまくる,切り捲る,斬り捲る,きりまくる,to attack and scatter,to argue vehemently
 切り戸,きりど,low gate,side gate
 切り枯らす,きりからす,to destroy,to kill off
-切り口,切口,截り口,きりくち,cut end,section,opening,slit,point of view,perspective,new approach
+切り口,切口,截り口,きりくち,cut end,section,opening,slit,point of view,perspective,new approach,tear notch
 切り口上,きりこうじょう,stiff formality,set terms
 切り杭,きりくい,stump
 斬り合い,切り合い,切合い,斬合い,きりあい,crossing swords,fighting with swords,cutting each other
@@ -42995,7 +42995,7 @@
 南京米,ナンキンまい,Chinese rice,foreign rice
 南京木綿,ナンキンもめん,nankeen
 南京繻子,ナンキンじゅす,nankeen satin
-南極,なんきょく,South Pole,the Antarctic,Antarctica
+南極,なんきょく,South Pole,the Antarctic,Antarctica,south celestial pole,south magnetic pole
 南極海,なんきょくかい,Southern Ocean,Antarctic Ocean
 南極圏,なんきょくけん,Antarctic Circle,the Antarctic
 南極光,なんきょくこう,aurora australis,southern lights
@@ -43327,7 +43327,7 @@
 肉桂,にっけい,にっき,ニッケイ,cinnamon,cinnamon tree
 肉刺,荳,まめ,マメ,blister,corn
 肉腫,にくしゅ,sarcoma
-肉汁,にくじゅう,にくじる,meat soup,bouillon,juices,gravy
+肉汁,にくじゅう,にくじる,meat soup,bouillon,meat juice,gravy
 肉色,にくいろ,flesh-color,flesh-colour
 肉食,にくしょく,にくじき,meat eating,eating of meat,meat diet,carnivorous
 肉親,にくしん,blood relationship,blood relative
@@ -50871,7 +50871,7 @@
 遊び人,あそび人,あそびにん,playboy,libertine,profligate,debauchee,gambler,person without a steady job,idler,freeloader
 遊び相手,あそび相手,あそびあいて,playmate,playfellow
 遊び道具,あそびどうぐ,plaything,toy
-遊び半分,あそびはんぶん,half in fun
+遊び半分,あそびはんぶん,half-joking,half in fun,not serious
 遊び歩く,あそびあるく,to walk about,to go out,to gad about
 遊ぶ,あそぶ,あすぶ,to play,to enjoy oneself,to have a good time,to mess about,to be idle,to do nothing,to be unused,to meet up,to hang out,to give oneself up,to go to,to tease,to play,to intentionally throw a ball to lower the batter's concentration
 遊園地,ゆうえんち,amusement park
@@ -67220,7 +67220,7 @@
 家系図,かけいず,family tree
 家持ち,いえもち,homeowner,head of a household
 家庭用品,かていようひん,household articles
-家庭的,かていてき,family-oriented,familial
+家庭的,かていてき,family-oriented,familial,family,homelike,homey,warm and welcoming
 家庭着,かていぎ,housedress
 家屋台帳,かおくだいちょう,house or housing registry
 家屋税,かおくぜい,house tax
@@ -92188,7 +92188,7 @@
 此れ迄に,此れまでに,これまでに,before now,hitherto
 こんがり,コンガリ,well-cooked,well-done,browned
 こんな風に,こんなふうに,in this way,like this
-こんもり,thickly,densely,luxuriantly
+こんもり,thickly,densely,luxuriantly,in a rounded mound,heaped up
 ご機嫌よう,御機嫌好う,御機嫌よう,御機嫌良う,ご機嫌様,ごきげんよう,nice to see you,good morning,good evening,adieu,farewell,bon voyage
 ゴシゴシ,ごしごし,scrubbing hard,scrubbing clean
 ごみごみ,squalid,messy
@@ -94899,7 +94899,7 @@
 船舶登録証,せんぱくとうろくしょう,ship's certificate,ship's registration
 平和協議,へいわきょうぎ,peace conference
 逃げ馬,逃馬,にげうま,front runner
-まったり,マッタリ,マターリ,またーり,rich,full-bodied,mellow,laid-back,relaxed,comfortable
+まったり,マッタリ,rich,full-bodied,mellow,laid-back,relaxed,comfortably,leisurely
 なりに,in one's own way or style
 酷がある,濃がある,こくがある,コクがある,to be full-bodied,to be rich,to be robust,to be full-flavored
 酷のある,濃のある,こくのある,コクのある,full-bodied,rich,robust,full-flavored
@@ -131163,7 +131163,7 @@
 灰匙,はいさじ,ash scoop
 後炭,ごずみ,のちすみ,second adding of charcoal to the fire
 後の炭,のちのすみ,second adding of charcoal to the fire
-正炭,しょうすみ,first adding of charcoal to the fire
+初炭,しょずみ,first adding of charcoal to the fire
 Ｐタイル,ピータイル,vinyl floor tile
 出てくる,出て来る,でてくる,to come out,to appear,to turn up,to emerge,to go out for a while
 小鬼,こおに,imp,elf,pixie,goblin,devilkin
@@ -139035,7 +139035,7 @@
 Ｕ字溝,ユーじこう,U-shaped gutter
 恨みがましい,うらみがましい,reproachful,resentful,spiteful
 ねとねと,stickily,gooily,syrupily
-ぴしり,with a click,with a snap
+ぴしり,with a click,with a snap,curtly,sharply,abruptly
 阿弥陀如来,あみだにょらい,Amitabha Tathagata,Amithaba
 新聞受け,しんぶんうけ,newspaper slot,newspaper box
 如実に物語る,にょじつにものがたる,to give a true account,to give a graphic account
@@ -177758,7 +177758,7 @@
 大外,おおそと,far out wide,far outside
 旗指,旗差,はたさし,samurai who carries his general's banner while riding into battle,small war flag attached to the back of one's armour during battle
 指小旗,さしこばた,small standard worn on the back of armour during battle
-余裕のよっちゃん,よゆうのよっちゃん,no problem,piece of cake
+余裕のよっちゃん,余裕のヨッチャン,よゆうのよっちゃん,no problem,piece of cake
 縦倍角,たてばいかく,double-height size
 ニューカレドニア,ニュー・カレドニア,New Caledonia
 徴用工,ちょうようこう,drafted  worker,conscripted worker,forced laborer
@@ -212220,7 +212220,12 @@
 防御壁,ぼうぎょへき,defensive wall
 カラント,currant
 星蜂雀,ホシホウジャク,ほしほうじゃく,burnt-spot hummingbird hawkmoth
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-16
+リバエン,reverse engineering
+赤絨毯,あかじゅうたん,red carpet
+マターリ,またーり,laid-back,relaxed,comfortably,leisurely
+アンヘドニア,アネドニア,anhedonia
+神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-17
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
