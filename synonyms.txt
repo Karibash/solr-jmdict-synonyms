@@ -339,7 +339,7 @@
 くわ入れ式,鍬入れ式,くわいれしき,ground-breaking ceremony
 クンクン鳴く,くんくん鳴く,クンクンなく,くんくんなく,to whine
 ぐいぐい,グイグイ,without hesitation,with great optimism,vigorously,with great vigor,positively,strongly,heavily
-ぐうぐう,fast,snoring or grumbling sound
+ぐうぐう,fast,snoring loudly,growling,rumbling
 愚図愚図,ぐずぐず,グズグズ,slowly,tardily,dawdling,lingering,hesitantly,complaining,grumbling,unsettled,loose,slackened,sniffling,snuffling
 ぐちゃぐちゃ,グチャグチャ,ぐっちゃぐちゃ,pulpy,soppy,sloppy,untidy,in a disarray,chaotic
 ぐっすり,グッスリ,soundly,fast
@@ -499,7 +499,7 @@
 じっと見る,じっとみる,to watch steadily,to stare
 じめじめ,ジメジメ,damp,humid,wet,clammy,muggy,soggy,gloomy,melancholy,depressing
 じゃ,じゃあ,then,well,so,well then,bye then,see you
-じゃあじゃあ,noisily
+ジャージャー,じゃあじゃあ,じゃーじゃー,ジャアジャア,noisily,with a sizzle
 また明日,またあした,see you tomorrow
 じゃが芋,ジャガ芋,ジャガ薯,じゃが薯,じゃがいも,ジャガイモ,potato
 じゃじゃ馬,じゃじゃうま,restive horse,unmanageable person,shrew,stubborn tomboy
@@ -1350,7 +1350,7 @@
 アクチュアル,アクチャル,actual
 アクチュアルタイム,アクチュアル・タイム,actual time
 アクティビティ,アクティビティー,アクティヴィティ,アクテビティ,アクティヴィティー,アクテビティー,activity
-アクティブ,アクティヴ,アクチブ,active
+アクティブ,アクティヴ,アクチブ,active,active voice
 アクティブソーラーハウス,アクティブ・ソーラー・ハウス,active solar house
 アクティブホーミング,アクティブ・ホーミング,active homing
 アクティベーション,アクチベーション,activation,product activation
@@ -5897,7 +5897,7 @@
 スーパーインポーズ,subtitles,telop
 スーパーウーファー,スーパー・ウーファー,super woofer
 スーパーウーマン,superwoman
-スーパーカー,supercar
+スーパーカー,supercar,hypercar,exotic car
 スーパーコンピュータ,スーパーコンピューター,supercomputer
 スーパーサイズ,super-size
 スーパーショットキーダイオード,スーパー・ショットキー・ダイオード,super-Schottky diode
@@ -11442,7 +11442,7 @@
 マニピュレーション,manipulation
 マニピュレータ,マニピュレーター,manipulator
 マニピュレイト,manipulate
-マニフェスト,マニュフェスト,manifesto
+マニフェスト,マニュフェスト,manifesto,election manifesto,election platform
 マニュアル,マニアル,manual,operations manual,basic rules,standards,manual transmission
 マニュアルマニピュレーター,マニュアル・マニピュレーター,manual manipulator
 マニュスクリプト,manuscript
@@ -48833,7 +48833,7 @@
 北京,ペキン,ペイチン,Beijing,Peking
 北京語,ペキンご,Beijing dialect,Pekingese
 北境,ほっきょう,northern boundary
-北極,ほっきょく,North Pole,the Arctic
+北極,ほっきょく,North Pole,the Arctic,north celestial pole,north magnetic pole
 北極海,ほっきょくかい,Arctic Ocean
 北極熊,ほっきょくぐま,ホッキョクグマ,polar bear
 北極圏,ほっきょくけん,Arctic Circle,the Arctic
@@ -49171,7 +49171,7 @@
 麻酔薬,ますいやく,anesthetic,anaesthetic,narcotic
 麻雀,麻将,マージャン,まーじゃん,まあじゃん,mahjong,mah-jongg
 麻雀屋,マージャン屋,マージャンや,mahjong parlour,mahjong parlor
-麻袋,あさぶくろ,jute bag
+麻袋,あさぶくろ,またい,jute bag,gunny sack,burlap sack
 麻縄,あさなわ,hemp rope
 麻婆豆腐,マーボー豆腐,マーボ豆腐,マーボーどうふ,マーボどうふ,マーボードーフ,mapo tofu,mabo tofu
 麻布,あさぬの,まふ,hemp cloth,linen
@@ -55351,7 +55351,7 @@
 書き添える,書添える,かきそえる,to add,to write a postscript
 書き初め,書初め,書初,かきぞめ,first calligraphy of the year
 書留,書き留め,書留め,かきとめ,registered mail,registered post,registration,record,writing down,noting down,registry
-書き取り,書取,かきとり,writing down from other written material,writing kanji text from hiragana,transcription,dictation
+書き取り,書取,かきとり,transcription,dictation,writing  in kanji,kanji writing test
 かき混ぜる,掻き混ぜる,掻き雑ぜる,掻き交ぜる,掻きまぜる,かき交ぜる,搔き混ぜる,搔き交ぜる,搔き雑ぜる,搔きまぜる,かきまぜる,to mix,to stir,to scramble,to churn
 画一,劃一,畫一,かくいつ,uniformity,standardization,standardisation
 赫々,赫赫,嚇嚇,嚇々,かくかく,かっかく,brilliant,bright,glorious
@@ -94778,7 +94778,7 @@
 船饅頭,ふなまんじゅう,low-grade prostitute,prostitute working from boats on the Sumida River
 朝風,ちょうふう,period style
 ギンッ,sharply,piercingly,stinging,clashing
-ポーション,portion
+ポーション,portion,share,serving
 トウインクル,twinkle
 ユーズド,used
 フェティッシュ,フェティシュ,fetish
@@ -212218,6 +212218,7 @@
 智識,ちしき,spiritual teacher,monk who guides others in the Buddhist faith
 再帰的自己改善,さいきてきじこかいぜん,recursive self-improvement,RSI
 防御壁,ぼうぎょへき,defensive wall
+得宗,徳宗,とくそう,Tokusō,head of the main line of the Kamakura Shogunate's ruling Hōjō clan
 カラント,currant
 星蜂雀,ホシホウジャク,ほしほうじゃく,burnt-spot hummingbird hawkmoth
 リバエン,reverse engineering
@@ -212225,7 +212226,8 @@
 マターリ,またーり,laid-back,relaxed,comfortably,leisurely
 アンヘドニア,アネドニア,anhedonia
 神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-17
+箱下,ハコ下,はこした,having negative points
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-18
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
