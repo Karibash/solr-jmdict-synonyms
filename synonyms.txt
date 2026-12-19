@@ -1838,7 +1838,7 @@
 イースト,east
 イーストコースト,イースト・コースト,east coast
 イーゼル,easel
-イーブン,even
+イーブン,even,level,equal,tie,draw,even par
 イーブンパー,イーブン・パー,even par
 イエス,エス,イエースース,Jesus
 イエスキリスト,イエス・キリスト,Jesus Christ
@@ -2506,7 +2506,7 @@
 エスパー,ESPer,one who has ESP
 エスプリ,spirit,esprit,wit
 エスプリヌーボー,エスプリ・ヌーボー,esprit nouveau
-エスプレッソ,espresso,expresso
+エスプレッソ,espresso,espresso machine
 エスペラント,Esperanto
 エスポワール,hope
 エソロジー,ethology
@@ -8578,7 +8578,7 @@
 バージョンアップ,バージョン・アップ,ヴァージョンアップ,ヴァージョン・アップ,update,upgrade,upgrade,improvement
 バージン,ヴァージン,virgin,virginity,virgin,unspoiled,pure
 バージンロード,ヴァージンロード,バージン・ロード,ヴァージン・ロード,aisle
-バース,berth
+バース,berth,mooring place,sleeping berth,bay
 バースコントロール,バスコントロール,バース・コントロール,バス・コントロール,birth control
 バースデー,バースディ,バースデイ,birthday
 バースト,burst,rupture,blowout,burst
@@ -12975,7 +12975,7 @@
 ロータリー,rotary,roundabout,traffic circle,rotary,rotating
 ロータリーエンジン,ロータリー・エンジン,rotary engine
 ローダー,ローダ,loader,loader
-ローテーション,rotation
+ローテーション,rotation,pitching rotation
 ローティーン,ロー・ティーン,early teens
 ロード,road
 ロードアイランド,ロード・アイランド,Rhode Island
@@ -14639,7 +14639,7 @@
 １対１,一対一,いちたいいち,いったいいち,one-to-one,one-on-one
 一帯,いったい,whole area,whole region,stretch,tract,belt,zone
 一隊,いったい,party,gang,company,squad
-一代,いちだい,generation,lifetime,age
+一代,いちだい,generation,lifetime,age,reign,tenure,first generation
 一代記,いちだいき,biography
 一台,１台,いちだい,one machine,one vehicle
 一大,いちだい,one large,a great
@@ -14909,7 +14909,7 @@
 一例,いちれい,example,an instance
 一礼,いちれい,one bow,one salute,one greeting
 一列,１列,いちれつ,row,line
-一蓮托生,一連托生,一蓮託生,いちれんたくしょう,sharing one's lot with another,being in the same boat
+一蓮托生,一連托生,一蓮託生,いちれんたくしょう,sharing one's lot with another,being in the same boat,being reborn together on the same lotus in the Pure Land
 一連,一嗹,いちれん,series,chain,sequence,two reams,verse,stanza
 一路,いちろ,straight,directly,voyage,journey,straight road
 一六銀行,いちろくぎんこう,pawnshop
@@ -24329,7 +24329,7 @@
 古戦場,こせんじょう,ancient battlefield
 古銭,古泉,こせん,old coin
 古銭学,古泉学,こせんがく,numismatics
-古巣,ふるす,old haunts,former homes
+古巣,ふるす,old haunts,former home,former workplace,old nest,former nest
 古草,ふるくさ,last year's grass,dead grass
 古俗,こぞく,old custom
 古体,こたい,old custom,old style
@@ -45391,7 +45391,7 @@
 飛ばす,とばす,to let fly,to make fly,to send flying,to blow off,to launch,to fire,to hurl,to shoot,to skip over,to leave out,to omit,to drop,to fast-forward,to run fast,to drive fast,to gallop,to spray,to splash,to spatter,to say without reservation,to call out,to rattle off,to spread,to circulate,to send out,to issue,to transfer,to send away,to demote,to dispatch quickly,to get rid of,to burn off,to attack,to do vigorously,to do roughly,to do energetically
 飛び移る,跳び移る,とびうつる,to jump from one thing to another
 飛び越える,跳び越える,飛越える,とびこえる,to jump over,to leap over,to clear,to fly over,to fly across,to jump ahead,to skip over,to leapfrog
-飛び越す,跳び越す,飛越す,跳越す,とびこす,to leap over
+飛び越す,跳び越す,飛越す,跳越す,とびこす,to leap over,to skip,to leapfrog
 飛び回る,跳び回る,飛びまわる,跳びまわる,飛回る,跳回る,とびまわる,to fly about,to jump about,to bustle about
 飛びかかる,飛び掛る,飛び掛かる,跳びかかる,跳び掛かる,跳び掛る,飛掛る,跳掛る,とびかかる,to spring at,to leap upon,to swoop down on,to throw oneself upon
 飛び起きる,とびおきる,to jump up to one's feet
@@ -57654,7 +57654,7 @@
 改良種,かいりょうしゅ,improved strain,improved breed
 海上自衛隊,かいじょうじえいたい,Maritime Self Defense Forces
 海戦,かいせん,naval battle
-海道,かいどう,sea route
+海道,かいどう,sea route,coastal highway,Tōkaidō
 絵筆,えふで,paintbrush
 開国,かいこく,founding a country,opening of a country  to the world,ending  national seclusion
 開発部,かいはつぶ,development department
@@ -61132,7 +61132,7 @@
 通用門,つうようもん,side gate,side door,service entrance
 通巻,つうかん,consecutive number of volumes,total number of volumes
 通牒,つうちょう,notice,notification,memorandum,circular
-痛打,つうだ,hard blow,crushing blow,severe attack
+痛打,つうだ,hard blow,crushing blow,severe attack,hitting  hard,hard hit
 痛言,つうげん,cutting remark,biting  criticism,harsh words
 痛覚,つうかく,sense of pain
 痛棒,つうぼう,severe attack,bitter  criticism,stick used to strike inattentive Zen meditators
@@ -72835,7 +72835,7 @@
 拙稿,せっこう,my manuscript
 退庁,たいちょう,leaving one's office
 退廷,たいてい,leaving a court
-退行,たいこう,retrogression,regression
+退行,たいこう,retrogression,regression,retrograde motion,regression,finishing work for the day at a bank,leaving a banking job
 退団,たいだん,leaving
 退学処分,たいがくしょぶん,expulsion
 退京,たいきょう,leaving the capital,leaving Tokyo
@@ -115020,7 +115020,7 @@
 侵襲,しんしゅう,invasion,infestation,damage
 侵襲的,しんしゅうてき,invasive
 甘噛み,あま噛み,甘咬み,甘がみ,あま咬み,あまがみ,あまかみ,play-biting,mouthing,nipping
-すっぽ抜ける,すっぽぬける,to slip out,to cleanly forget
+すっぽ抜ける,すっぽぬける,to slip out,to fall out,to slip off,to completely forget,to totally slip,to get away from the pitcher,to fly out of control
 気前がいい,気前が良い,気前がよい,きまえがいい,きまえがよい,generous,magnanimous,open-handed,liberal
 ついさっき,just now,a little while back,a short time ago
 冪単,巾単,べき単,べきたん,unipotent
@@ -212226,8 +212226,9 @@
 マターリ,またーり,laid-back,relaxed,comfortably,leisurely
 アンヘドニア,アネドニア,anhedonia
 神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
+社交的陰キャ,しゃこうてきいんキャ,sociable introvert
 箱下,ハコ下,はこした,having negative points
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-18
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-19
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
