@@ -1669,7 +1669,7 @@
 アラブ,Arab,Arab countries,Arab,Arabian
 アラベスク,arabesque
 アラモード,ア・ラ・モード,a la mode
-アリーナ,arena
+アリーナ,arena,floor seating
 アリア,aria
 アリゲーター,alligator
 アリストクラシー,aristocracy,aristocracy
@@ -2741,7 +2741,7 @@
 オークション,auction
 オークス,oaks
 ＯＫ,オッケー,オーケー,おっけー,オッケイ,オッケ,おっけい,おーけー,オーケイ,オッケィ,おっけ,OK,okay,fine,not needed,unnecessary,all right
-オーケストラ,orchestra
+オーケストラ,orchestra,orchestral music
 オーケストラボックス,オーケストラ・ボックス,orchestra pit
 オーシャノート,oceanaut
 オーシャン,ocean
@@ -14360,7 +14360,7 @@
 一眼レフ,いちがんレフ,single-lens reflex camera,SLR
 一喜一憂,いっきいちゆう,alternating between happiness and anxiety,swinging between joy and sorrow,being glad and sad by turns,oscillating between optimism and pessimism
 一旗,ひとはた,flag
-一期,いちご,one's whole life,one's lifetime
+一期,いちご,one's whole life,one's lifetime,hour of death,final moments,once-in-a-lifetime
 一期,いっき,one term,one period,first term,first period
 一期一会,いちごいちえ,once-in-a-lifetime encounter,uniquely precious experience,one lifetime, one meeting
 一機軸,いちきじく,new method
@@ -20726,7 +20726,7 @@
 及第点,きゅうだいてん,passing mark
 及落,きゅうらく,success or failure
 吸い込む,吸込む,吸いこむ,すいこむ,to inhale,to breathe in,to suck up,to soak up,to absorb,to swallow up,to suck in
-吸い取る,吸取る,吸いとる,すいとる,to suck up,to absorb,to squeeze
+吸い取る,吸いとる,吸取る,すいとる,to suck up,to absorb,to squeeze
 吸い付く,吸いつく,吸付く,すいつく,to stick to,to cling to
 吸う,喫う,すう,to breathe in,to inhale,to smoke,to suck,to sip,to slurp,to absorb,to soak up,to kiss
 吸引,きゅういん,absorption,suction,aspiration,attraction,draw
@@ -33911,7 +33911,7 @@
 親密感,しんみつかん,feeling of affinity,friendship
 親友,しんゆう,close friend,bosom friend,buddy,crony,chum
 親類,しんるい,relative,relation,kin
-親和,しんわ,friendship,fellowship
+親和,しんわ,friendship,fellowship,chemical affinity,tendency  to combine
 親和性,しんわせい,affinity
 診る,みる,to examine,to have a look at,to check
 診察,しんさつ,medical examination,checkup,consultation
@@ -56006,7 +56006,7 @@
 袖付,袖付け,そでつけ,attaching a sleeve to the body of a shirt,sleeve seam
 卒塔婆,卒都婆,率塔婆,そとば,そとうば,stupa,dagoba,wooden grave tablet
 備え付け,備付,そなえつけ,equipment,provision
-備わる,具わる,そなわる,to be furnished with,to be provided with,to be equipped with,to be possessed of,to be endowed with,to be gifted with,to be among,to be one of
+備わる,具わる,そなわる,to be equipped with,to be furnished with,to have the necessary facilities,to be endowed with,to possess,to be gifted with,to be among,to be one of
 その代わり,その代り,そのかわり,instead,but
 側杖,傍杖,そば杖,そばづえ,blow received by a bystander,getting dragged in to someone else's fight
 空々しい,空空しい,そらぞらしい,false,hypocritical
@@ -150303,8 +150303,8 @@
 ナイフ投げ,ナイフなげ,knife thrower,knife throwing
 に向けて,にむけて,towards,for the purpose of,with the goal of,targeting
 てんから,from the start,not at all
-１００円均一ショップ,ひゃくえんきんいちショップ,hundred-yen store,100 yen store
-１００円均一,ひゃくえんきんいち,hundred-yen store,100 yen store
+１００円均一ショップ,ひゃくえんきんいつショップ,hundred-yen store,100 yen store
+１００円均一,ひゃくえんきんいつ,hundred-yen store,100 yen store
 鯔,名吉,いな,なよし,young striped mullet
 挑戦権,ちょうせんけん,right to challenge,right to make a challenge
 鯔,とど,トド,adult striped mullet,in the end,after all is said and done
@@ -212228,7 +212228,8 @@
 神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
 社交的陰キャ,しゃこうてきいんキャ,sociable introvert
 箱下,ハコ下,はこした,having negative points
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-19
+葦海老,ヨシエビ,よしえび,greasyback shrimp,sand shrimp
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-20
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
