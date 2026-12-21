@@ -7443,7 +7443,7 @@
 デリケート,デリケイト,sensitive,delicate,sensitive,fragile,delicate,sensitive,delicate,subtle
 デリゲーション,delegation
 デリシャス,delicious
-デリバリー,delivery
+デリバリー,delivery,food delivery,delivered food
 デリミタ,delimiter
 デリンジャー,derringer
 Δ,δ,デルタ,delta
@@ -8072,7 +8072,7 @@
 ニヒリスティック,nihilistic
 ニヒリスト,nihilist
 ニヒリズム,nihilism
-ニヒル,nihilistic
+ニヒル,nihilistic,cold,detached,hard-hearted
 ニモニック,Nimonic
 ニュー,new
 ニューアカデミズム,ニュー・アカデミズム,new academism
@@ -19310,7 +19310,7 @@
 甘栗,甘ぐり,あまぐり,broiled sweet chestnuts
 甘言,かんげん,sweet words,smooth talk,cajolery,flattery,sycophancy
 甘言は偶人を喜ばす,かんげんはぐうじんをよろこばす,sweet words only please a fool,flattery works on puppets and fools
-甘口,あまくち,sweet flavour,sweet flavor,mildness,flattery,stupidity
+甘口,あまくち,sweet flavour,sweet flavor,mildness,flattery,stupidity,sweet tooth,person with a sweet tooth,lenient,mild
 甘酒,醴,あまざけ,amazake,sweet drink made from fermented rice or sake lees
 甘受,かんじゅ,submitting to,putting up with,resigning oneself to,accepting
 甘酢,あまず,sweet vinegar
@@ -35782,7 +35782,7 @@
 切歯,せっし,incisor,grinding one's teeth,bruxism,gnashing of teeth
 切歯扼腕,せっしやくわん,being enraged,gnashing the teeth and clenching the arms on the breast
 切実,せつじつ,earnest,sincere,acute,keen,fervent,pressing,urgent,serious,severe,pertinent,appropriate
-切手,きって,stamp,merchandise certificate
+切手,きって,postage stamp,merchandise certificate,pass
 切除,せつじょ,cut off,cut out,ablation,resection,surgical removal
 切情,せつじょう,ardent love
 接線,切線,せっせん,tangent line,tangential line
@@ -36828,7 +36828,7 @@
 全島,ぜんとう,the whole island,all the islands
 全道,ぜんどう,all Hokkaido
 全二重,ぜんにじゅう,full duplex,FDX
-全日,ぜんじつ,all days
+全日,ぜんじつ,all days,whole day,all day
 全日制,ぜんにちせい,the full-day
 全乳,ぜんにゅう,whole milk
 全納,ぜんのう,full payment
@@ -38074,7 +38074,7 @@
 ぶっ飛ばす,打っ飛ばす,ぶっとばす,to knock  off their feet,to knock down,to send flying,to strike,to fling,to fire,to drive away,to dispel,to drive at terrific speed,to barrel along
 打つ,拍つ,搏つ,撲つ,擣つ,うつ,to hit,to strike,to knock,to beat,to punch,to slap,to tap,to bang,to clap,to pound,to strike,to sound,to beat,to beat,to move,to impress,to touch,to drive in,to hammer in,to put in,to inject,to vaccinate,to type,to send,to transmit,to insert,to write in,to mark,to make,to prepare,to till,to sprinkle,to throw,to cast,to do,to carry out,to play,to perform,to engage in,to pay,to visit,to line,to bind,to drop,to play a move,to play a game
 打つ,撃つ,撲つ,ぶつ,to hit,to strike,to beat,to make,to give,to gamble
-打つ手,うつて,way to do
+打つ手,うつて,course of action,measure,way,means
 打つ手がない,打つ手が無い,うつてがない,no way to do,nothing can be done
 ぶん殴る,打ん殴る,ブン殴る,ぶんなぐる,ブンなぐる,to hit hard,to punch hard,to give a hard blow,to wallop,to sock
 打開,だかい,break in the deadlock
@@ -55438,7 +55438,7 @@
 代わりに,代りに,かわりに,instead of,in place of,as a substitute for,in exchange for,in return for,to make up for
 代わり番,代り番,かわりばん,alternating,taking turns
 替わる,代わる,換わる,替る,代る,換る,かわる,to succeed,to relieve,to replace,to take the place of,to substitute for,to take over for,to represent,to hand over,to be exchanged,to change,to switch
-代わる代わる,代る代る,かわるがわる,alternately,by turns
+代わる代わる,代る代る,かわるがわる,alternately,by turns,one after another
 考えつく,考え付く,かんがえつく,to think of,to come up with
 乾季,乾期,かんき,dry season
 監査,鑑査,かんさ,inspection,audit,judgement,judgment
@@ -55625,7 +55625,7 @@
 絹糸,繭糸,きぬいと,けんし,silk thread,silk yarn,corn silk
 堅実,健実,けんじつ,steady,sound,stable,safe,reliable,trustworthy,solid
 研磨,研摩,けんま,grinding,polishing,refining,applying oneself,disciplining oneself
-激震,劇震,げきしん,severe earthquake,violent tremor
+激震,劇震,げきしん,severe earthquake,violent tremor,major shock,upheaval
 激甚,劇甚,げきじん,intense,violent,severe,vehement
 激痛,劇痛,げきつう,sharp pain,acute pain,intense pain
 激務,劇務,げきむ,exhausting work,hard work,severe duty
@@ -56006,7 +56006,7 @@
 袖付,袖付け,そでつけ,attaching a sleeve to the body of a shirt,sleeve seam
 卒塔婆,卒都婆,率塔婆,そとば,そとうば,stupa,dagoba,wooden grave tablet
 備え付け,備付,そなえつけ,equipment,provision
-備わる,具わる,そなわる,to be equipped with,to be furnished with,to have the necessary facilities,to be endowed with,to possess,to be gifted with,to be among,to be one of
+備わる,具わる,そなわる,to be equipped with,to be furnished with,to have the necessary facilities,to be endowed with,to possess,to be gifted with,to attain,to be numbered among,to be raised to
 その代わり,その代り,そのかわり,instead,but
 側杖,傍杖,そば杖,そばづえ,blow received by a bystander,getting dragged in to someone else's fight
 空々しい,空空しい,そらぞらしい,false,hypocritical
@@ -61518,7 +61518,7 @@
 宿無し,宿なし,やどなし,homeless person,vagabond,tramp
 宿賃,やどちん,accommodation fees,hotel charges,room charges,rent
 宿駅,しゅくえき,relay station,post station,stage
-宿願,しゅくがん,longstanding desire
+宿願,しゅくがん,longstanding desire,ambition,aspiration,dream,vow made in a previous life
 秀歌,しゅうか,splendid tanka,splendid waka
 酒色,しゅしょく,wine and women,sensual pleasures,dissipation
 酒保,しゅほ,canteen,post exchange,PX
@@ -67785,7 +67785,7 @@
 火炉,かろ,furnace,boiler
 火あぶり,火炙り,火焙り,ひあぶり,burning at the stake,burning to death
 火灯し頃,火点し頃,灯ともし頃,燈ともし頃,灯ともしごろ,灯点し頃,火ともしごろ,火ともし頃,ひともしごろ,ひとぼしごろ,early evening,dusk,lamp-lighting time,lighting-up time
-火消し,火消,ひけし,extinguishing a fire,fireman
+火消し,火消,ひけし,extinguishing a fire,firefighter,fireman,fire brigade,defusing,person who smooths over trouble
 火除け,火よけ,ひよけ,protection against fire
 火桶,火おけ,ひおけ,wooden brazier
 火責め,ひぜめ,torture by fire
@@ -73555,7 +73555,7 @@
 大衆運動,たいしゅううんどう,mass movement,popular movement
 大筒,おおづつ,cannon
 大間違い,大まちがい,おおまちがい,great mistake,serious error,blunder,complete misunderstanding
-大道,だいどう,たいどう,main street,avenue
+大道,だいどう,たいどう,main street,avenue,fundamental moral principle,right path
 大道具,おおどうぐ,stage setting,scenery,stagehand,sceneshifter
 大過去,だいかこ,past perfect tense,pluperfect
 大業物,おおわざもの,first-rate sword
@@ -97788,7 +97788,7 @@
 責付く,責っ付く,せっつく,to pester someone
 大事をとる,大事を取る,だいじをとる,to take care doing something,to be prudent,to take no chances,to play it safe
 ガシガシ,がしがし,boisterously,roughly,briskly
-食い繋ぐ,食いつなぐ,くいつなぐ,to ration out and survive on,to eke out a living
+食いつなぐ,食い繋ぐ,くいつなぐ,to ration out and survive on,to eke out a living
 ツンケン,つんけん,to be crabby,to be unsociable,to be snippy,to be irritable
 ばっちい,ばっちー,ばっちぃ,バッチい,dirty,unclean
 ソムリエ,sommelier,wine steward,wine expert at a restaurant who advises guests on a choice of wines
@@ -104291,7 +104291,7 @@
 激戦地,げきせんち,site of a bloody battle
 脱走者,だっそうしゃ,escapee,fugitive
 四つ葉,よつば,plant having four leaves on one stalk
-夜目遠目笠の内,夜目遠目傘の内,夜目遠目笠のうち,夜目遠目傘のうち,よめとおめかさのうち,women appear the most beautiful when viewed from afar, in the dark, or when wearing a bamboo hat,seeing less is more
+夜目、遠目、笠の内,夜目、遠目、傘の内,夜目遠目笠の内,夜目遠目傘の内,夜目遠目傘のうち,夜目、遠目、傘のうち,夜目遠目笠のうち,夜目、遠目、笠のうち,よめ、とおめ、かさのうち,women appear the most beautiful when viewed from afar, in the dark, or when wearing a bamboo hat,seeing less is more
 前捌き,前さばき,まえさばき,battling to knock away the hands of one's opponent, in order to achieve an advantageous position
 年寄名跡,としよりみょうせき,としよりめいせき,official names associated with coaching licenses
 捧げ持つ,ささげ持つ,捧げもつ,ささげもつ,to hold  reverently with both hands
@@ -133505,7 +133505,7 @@
 慣手段,かんしゅだん,conventional means,usual means
 まとめ上げる,纏め上げる,まとめあげる,to compile,to bring together,to weave,to put together,to bring to a conclusion,to wrap up
 拭い去る,ぬぐい去る,ぬぐいさる,to rub out,to clean off,to clear away,to efface,to erase
-囲い込む,囲いこむ,かこいこむ,to enclose,to corral,to fence in,to pen in
+囲い込む,囲いこむ,かこいこむ,to enclose,to corral,to fence in,to pen in,to secure for oneself,to retain
 剽げる,剽軽る,ひょうげる,to jest,to joke
 撓める,ためる,to bend,to train
 燻べる,くすべる,ふすべる,to smoke,to fumigate
@@ -134535,7 +134535,7 @@
 サザンソウル,サザン・ソウル,southern soul
 スパンデックス,spandex
 スペアミント,spearmint
-スピンオフ,spin-off,spinoff
+スピンオフ,corporate spin-off,spin-off,by-product,secondary benefit
 スポークンタイトル,スポークン・タイトル,spoken title
 スポット広告,スポットこうこく,spot advertisement,spot advertising,spot ad
 スポット溶接,スポットようせつ,spot welding
@@ -150303,8 +150303,8 @@
 ナイフ投げ,ナイフなげ,knife thrower,knife throwing
 に向けて,にむけて,towards,for the purpose of,with the goal of,targeting
 てんから,from the start,not at all
-１００円均一ショップ,ひゃくえんきんいつショップ,hundred-yen store,100 yen store
-１００円均一,ひゃくえんきんいつ,hundred-yen store,100 yen store
+１００円均一ショップ,百円均一ショップ,ひゃくえんきんいつショップ,hundred-yen store,100 yen store
+１００円均一,百円均一,ひゃくえんきんいつ,hundred-yen store,100 yen store
 鯔,名吉,いな,なよし,young striped mullet
 挑戦権,ちょうせんけん,right to challenge,right to make a challenge
 鯔,とど,トド,adult striped mullet,in the end,after all is said and done
@@ -174808,7 +174808,7 @@
 寄主,きしゅ,host
 刷く,はく,to daub,to brush,to touch up
 娯遊,ごゆう,amusement,pleasure,recreation,leisure
-着崩す,着くずす,きくずす,to wear  in a casual fashion
+着崩す,着くずす,きくずす,to wear  in a casual fashion,to wear out
 愛のムチ,愛の鞭,愛のむち,あいのむち,tough love
 王手をかける,王手を掛ける,おうてをかける,to check,to threaten,to close in
 尾ひれがつく,尾鰭が付く,尾ひれが付く,おひれがつく,to become exaggerated,to become embellished
@@ -212162,7 +212162,7 @@
 火恐怖症,ひきょうふしょう,pyrophobia
 放射線恐怖症,ほうしゃせんきょうふしょう,radiophobia
 生き埋め恐怖症,いきうめきょうふしょう,taphephobia,taphophobia
-四の字,しのじ,tetraphobia,considering the numeral 4 unlucky
+四の字,しのじ,the number four
 疼痛恐怖症,とうつうきょうふしょう,algophobia
 アルゴフォビア,algophobia
 花恐怖症,はなきょうふしょう,anthophobia
@@ -212228,8 +212228,15 @@
 神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
 社交的陰キャ,しゃこうてきいんキャ,sociable introvert
 箱下,ハコ下,はこした,having negative points
+レアキャラ,レア・キャラ,rare character,character that appears infrequently
+赤丸,あかまる,red circle
 葦海老,ヨシエビ,よしえび,greasyback shrimp,sand shrimp
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-20
+もうは未だなり、未だはもうなり,もうはまだなり、まだはもうなり,モウはマダなり、マダはモウなり,when you think it's time to act, it may be too soon, and when you think it's too soon, it may already be time to act,things don't always go as expected
+艶,あで,glamorous,alluring,elegantly beautiful
+三途,三塗,さんず,three evil realms of rebirth,Sanzu River
+枯れ落ちる,かれおちる,to wither and fall off
+大道,おおみち,main street,avenue,boulevard
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-21
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
