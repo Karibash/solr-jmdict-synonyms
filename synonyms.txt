@@ -586,7 +586,7 @@
 その上で,其の上で,そのうえで,moreover,in addition
 その為,其の為,其のため,そのため,hence,for that reason
 その後,其の後,其後,そのあと,そのご,そののち,after that,afterwards,thereafter
-その実,其の実,そのじつ,in fact
+その実,其の実,そのじつ,in fact,actually
 その上,其の上,そのうえ,in addition,furthermore,above,on top of
 その場合には,そのばあいには,in that case
 その他,その外,其の他,其の外,其他,そのほか,そのた,the rest,the others,in addition,besides that,other than that,and other,and so forth,and the like,and what have you,et cetera
@@ -1173,7 +1173,7 @@
 アーギュメント,argument,discussion,dispute,argument
 アーク,arc,arc
 アーク灯,アーク燈,アークとう,arc light
-アーケード,アーケイド,arcade
+アーケード,アーケイド,arcade,covered street
 アーケイックスマイル,アルカイックスマイル,アーケイック・スマイル,アルカイック・スマイル,archaic smile
 アース,earth,ground,earthing,grounding,Earth
 アースカラー,アース・カラー,earth color,earth colour
@@ -2013,7 +2013,7 @@
 インターネットワーキング,internetworking
 インターネットワーク,internetwork
 インターハイ,インタハイ,inter-scholastic athletics competition
-インターバル,インターヴァル,インタバル,インタヴァル,interval
+インターバル,インターヴァル,インタバル,インタヴァル,interval,intermission,break,interval,step
 インターバルトレーニング,インターバル・トレーニング,interval training
 インタフェース,インターフェース,インターフェイス,インタフェイス,インターフェス,インタフェス,interface
 インターフェア,インタフェア,interference
@@ -8392,7 +8392,7 @@
 ハイアライ,ハイ・アライ,jai alai
 ハイウェイ,ハイウェー,ハイウエー,ハイウエイ,highway
 ハイウェーパトロール,ハイウェー・パトロール,highway patrol
-ハイエナ,hyena
+ハイエナ,hyena,vulture,predatory opportunist
 ハイエンド,ハイ・エンド,high-end,high end,high level
 ハイオク,high octane,high octane gasoline,high-octane petrol
 ハイオクタン,ハイ・オクタン,high octane
@@ -18628,7 +18628,7 @@
 閣僚,かくりょう,cabinet ministers
 閣僚レベル,かくりょうレベル,cabinet-level
 隔たり,隔り,へだたり,distance,difference,gap,disparity,gulf,chasm,estrangement
-隔たる,距たる,へだたる,to be distant
+隔たる,距たる,へだたる,to be distant,to differ widely,to be far apart
 隔て,へだて,partition,division,barrier,separation,discrimination,partiality,distinction,reserve,distance,estrangement
 隔てる,距てる,へだてる,to separate,to isolate,to partition,to divide,to interpose,to have between,to alienate,to estrange
 隔靴掻痒,隔靴搔痒,かっかそうよう,かくかそうよう,being frustrated because something is not quite as hoped,having an itch that one cannot scratch
@@ -39738,7 +39738,7 @@
 抽象的,ちゅうしょうてき,abstract
 抽象美術,ちゅうしょうびじゅつ,abstract art
 抽選,抽籤,抽せん,ちゅうせん,lottery,raffle,drawing,balloting
-抽籤券,抽せん券,抽選券,ちゅうせんけん,lottery ticket
+抽選券,抽籤券,抽せん券,ちゅうせんけん,lottery ticket
 昼,午,晝,ひる,noon,midday,daytime,lunch
 昼も夜も,ひるもよるも,day and night
 昼下がり,昼下り,ひるさがり,early afternoon
@@ -51328,7 +51328,7 @@
 謡曲,ようきょく,noh song
 踊り,躍り,おどり,dancing,dance,iteration mark,Bon Festival dance,Lantern Festival dance,eating live seafood  while it is still moving,soft spot,fontanelle,fontanel,live shrimp,doubling of loan interest upon bill renewal if failed to repay,double interest
 踊り狂う,おどりくるう,to dance in ecstasy
-踊り子,踊子,おどりこ,dancer
+踊り子,踊子,おどりこ,dancer,fontanelle,soft spot
 踊り場,踊場,おどりば,place for dancing,dance floor,landing,leveling off,cooling off,stagnation,lull,plateau
 遥か,遙か,はるか,far away,far off,far,distant,in the distance,long ago,long before
 遥かに,遙かに,はるかに,by far,far and away,much,far,far away,far off,in the distance,long ago,long before
@@ -67384,7 +67384,7 @@
 犀利,さいり,sharp,keen
 新人王,しんじんおう,rookie-of-the-year
 新刀,しんとう,newly forged sword,newly forged katana,shintō,new sword,katana forged after the advent of the Keichō era
-新月,しんげつ,new moon,first day of the lunar month,crescent moon
+新月,しんげつ,new moon,first day of the lunar month,crescent moon,newly risen moon
 新生児,しんせいじ,newborn baby
 新生面,しんせいめん,new phase,new aspect,new field
 新左翼,しんさよく,the new left
@@ -92220,7 +92220,7 @@
 働きすぎ,働き過ぎ,はたらきすぎ,overactivity,overwork
 損気,そんき,disadvantage
 尽くめ,ずくめ,づくめ,entirely,completely,all,nothing but
-ズバズバ,ずばずば,straightforwardly,in an outspoken manner
+ズバズバ,ずばずば,straightforwardly,in an outspoken manner,in quick succession,without hesitation
 ずぼら,ズボラ,ずべら,ズベラ,sloppy,slovenly,slipshod,negligent,loose,unkempt
 ずらり,ズラリ,in a row,in a line
 急かせる,せかせる,to hurry,to urge on,to press,to rush
@@ -100932,7 +100932,7 @@
 お後がよろしいようで,おあとがよろしいようで,that's all from me, and now the next speaker
 素知らぬ振り,素知らぬふり,そ知らぬふり,そ知らぬ振り,そしらぬ振り,そしらぬふり,pretending not to know,pretending not to recognize someone,feigning ignorance,playing innocent
 主要因,しゅよういん,primary factor,main cause
-発破をかける,発破を掛ける,ハッパを掛ける,ハッパをかける,はっぱをかける,to set off an explosive,to start a fire under someone,to motivate someone with rough words
+発破をかける,発破を掛ける,ハッパを掛ける,発破かける,ハッパ掛ける,発破掛ける,ハッパをかける,はっぱをかける,ハッパかける,to set off an explosive,to start a fire under someone,to motivate someone with rough words
 手数をかける,手数を掛ける,てすうをかける,to be a burden,to make trouble for someone
 手間をかける,手間を掛ける,てまをかける,to take pains,to take time for someone,to do work for someone,to go to trouble for someone
 手塩に掛ける,手塩にかける,てしおにかける,to bring up under one's personal care
@@ -159095,7 +159095,7 @@
 見てろよ,みてろよ,just you wait and see
 ２９日,二十九日,二九日,にじゅうくにち,にじゅうきゅうにち,29th day of the month,29 days
 ３１日,三十一日,三一日,さんじゅういちにち,31st day of the month,31 days
-練り込む,練込む,練りこむ,ねりこむ,to knead into
+練り込む,練りこむ,練込む,ねりこむ,to knead into
 落橋,らっきょう,bridge collapse
 メイヤーレモン,メイヤー・レモン,Meyer lemon
 ベーキングソーダ,ベーキング・ソーダ,baking soda,sodium bicarbonate
@@ -212236,7 +212236,12 @@
 三途,三塗,さんず,three evil realms of rebirth,Sanzu River
 枯れ落ちる,かれおちる,to wither and fall off
 大道,おおみち,main street,avenue,boulevard
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-21
+偽らざる,いつわらざる,candid,straightforward,truthful,honest
+藤波,藤浪,ふじなみ,wisteria blossoms,branch of the Fujiwara clan
+どんちゃん,ドンチャン,with a clanging of gongs and beating of drums,noisy revelry with music and singing
+魚,いお,fish
+成り立て,なりたて,having just become
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-22
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
