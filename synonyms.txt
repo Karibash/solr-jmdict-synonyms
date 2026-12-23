@@ -6290,7 +6290,7 @@
 士篤恒,ストックホルム,Stockholm
 ストックホルム症候群,ストックホルムしょうこうぐん,Stockholm syndrome
 ストックポイント,ストック・ポイント,stock point
-ストッパー,stopper
+ストッパー,stopper,relief pitcher brought in to stop a rally
 ストップ,stop
 ストップウォッチ,ストップウオッチ,stopwatch
 ストップビット,ストップ・ビット,stop bit
@@ -7165,7 +7165,7 @@
 テンナイン,テン・ナイン,ten nines
 テンパー,temper,distemper
 テンプテーション,temptation
-テンプレート,template
+テンプレート,template,pattern,drafting stencil,template,keyboard overlay
 テンペラ,tempera
 テンペラメント,temperament
 テンポ,tempo
@@ -8172,7 +8172,7 @@
 ネームサーバ,ネームサーバー,ネーム・サーバ,ネーム・サーバー,name server
 ネームスペース,namespace
 ネームバリュー,ネームヴァリュー,ネーム・バリュー,ネーム・ヴァリュー,name recognition,established reputation
-ネームプレート,nameplate
+ネームプレート,nameplate,name tag
 ネイルエナメル,ネールエナメル,ネイル・エナメル,ネール・エナメル,nail enamel,nail polish,nail varnish
 ネイルファイル,ネールファイル,ネイル・ファイル,ネール・ファイル,nail file
 ネイルポリッシュ,ネールポリッシュ,ネイル・ポリッシュ,ネール・ポリッシュ,nail polish
@@ -8967,7 +8967,7 @@
 巴基斯担,パキスタン,Pakistan
 パケット,packet,packet,parcel,package
 パゴダ,pagoda
-パサパサ,ぱさぱさ,dried-out,dry,stale
+パサパサ,ぱさぱさ,dried-out,dry,stale,lifeless,drab,devoid of charm
 パシフィック,Pacific
 パシフィックリーグ,パシフィック・リーグ,Pacific League
 パジャマ,pajamas,pyjamas
@@ -11430,7 +11430,7 @@
 マドリガル,マドリガーレ,madrigal
 マドレーヌ,madeleine
 マドロス,sailor
-マドンナ,madonna
+マドンナ,the Virgin Mary,Madonna,belle,much-admired woman
 マナー,manners,etiquette,polite behaviour
 マニア,マニヤ,enthusiast,mania,enthusiasm
 マニアック,maniacal,fanatical,obsessive,esoteric,niche,appealing only to enthusiasts
@@ -31834,7 +31834,7 @@
 書き写す,書写す,描き写す,描写す,書きうつす,かきうつす,to copy,to transcribe
 書き捨てる,かきすてる,to write and throw away,to write carelessly,to begin writing then stop part-way through
 書き取る,書取る,かきとる,to write down,to take down dictation,to take notes,to copy out
-書き出し,書出し,書きだし,かきだし,beginning,opening passage,written claim,bill
+書き出し,書出し,書きだし,かきだし,beginning,opening passage,written claim,bill,actor listed first on a playbill
 書き出す,書出す,書きだす,かきだす,to begin to write,to start writing,to write out,to extract,to write down,to export,to write
 書き順,かきじゅん,stroke order
 書き送る,書きおくる,書送る,かきおくる,to write
@@ -44727,7 +44727,7 @@
 抜糸,ばっし,removal of stitches,removal of sutures
 抜歯,ばっし,tooth extraction
 抜擢,抜てき,ばってき,ばったく,selection,exceptional promotion
-抜刀,ばっとう,drawing a sword,drawn sword
+抜刀,ばっとう,drawing a sword,unsheathing a sword,drawn sword,unsheathed sword
 抜本的,ばっぽんてき,drastic,radical
 閥,ばつ,clique,clan,faction
 閥族,ばつぞく,clan,clique
@@ -52017,7 +52017,7 @@
 両洋,りょうよう,Orient and Occident,Atlantic and Pacific
 両用,りょうよう,dual use
 両用機,りょうようき,amphibian plane
-両翼,りょうよく,both wings,both flanks
+両翼,りょうよく,both wings,both flanks,left and right field
 両立,りょうりつ,compatibility,coexistence,standing together,balancing
 両輪,りょうりん,two wheels,two complementary parts of a whole,closely-connected people, roles, etc.
 両隣,両隣り,りょうどなり,both sides,both neighbours
@@ -55130,7 +55130,7 @@
 愈,愈々,弥々,愈愈,弥弥,いよいよ,more and more,all the more,increasingly,at last,finally,beyond doubt,last moment,worst possible time
 威容,偉容,いよう,dignified appearance,majestic appearance,imposing appearance
 意欲,意慾,いよく,will,desire,eagerness,interest,drive,motivation,urge,ambition
-苛々,苛苛,刺々,刺刺,いらいら,イライラ,to get irritated,to get annoyed,to be on the edge,to fret,to lose patience
+苛々,苛苛,刺々,刺刺,いらいら,イライラ,to get irritated,to get annoyed,to be on edge,to fret,to lose patience,to prickle,to sting
 入相,入り相,いりあい,sunset,evening bell,vespers bell
 入り海,入海,いりうみ,bay,inlet,gulf,creek
 入り江,入江,いりえ,inlet,cove,creek,bay
@@ -86967,7 +86967,7 @@
 泣く泣く,なくなく,tearfully,in tears,weeping,crying,reluctantly,unwillingly,with a heavy heart
 球速,きゅうそく,speed of a pitch,velocity
 旧館,きゅうかん,old building,older building
-居合い,居合,いあい,iai,art of drawing one's sword, cutting down one's opponent and sheathing the sword afterwards
+居合い,居合,いあい,iai,art of drawing one's sword from a sitting position, cutting down one's opponent and sheathing the sword afterwards
 鋸草,のこぎり草,のこぎりそう,ノコギリソウ,Siberian yarrow,achillea
 魚籠,魚籃,びく,fish basket,creel
 共起,きょうき,co-occurrence
@@ -98825,7 +98825,7 @@
 ノー,ノウ,no,no,without,not needed,not allowed
 ノルマン征服,ノルマンせいふく,Norman Conquest
 ピシャッと,ぴしゃっと,ピシャっと,ビシャッと,slapping,splatting
-ピリッと,ピリっと,ぴりっと,tingling,stinging,pungently
+ピリッと,ピリっと,ぴりっと,tingling,stinging,pungently,tense,alert,sharply focused,with a sharp ripping sound
 腹ペコ,腹ぺこ,はらぺこ,ハラペコ,はらペコ,hungry,starving
 ベロベロ,べろべろ,licking,dead drunk,blind drunk
 ボロ勝ち,ぼろ勝ち,ぼろがち,decisive win,winning hands down
@@ -212229,8 +212229,12 @@
 社交的陰キャ,しゃこうてきいんキャ,sociable introvert
 箱下,ハコ下,はこした,having negative points
 レアキャラ,レア・キャラ,rare character,character that appears infrequently
+ブブー,ブブーッ,beep-beep,honk,buzz,boo
 赤丸,あかまる,red circle
+太陽王,たいようおう,the Sun King,le Roi Soleil
 葦海老,ヨシエビ,よしえび,greasyback shrimp,sand shrimp
+刀法,とうほう,sword techniques
+ニューワールド,ニュー・ワールド,the New World,new world
 もうは未だなり、未だはもうなり,もうはまだなり、まだはもうなり,モウはマダなり、マダはモウなり,when you think it's time to act, it may be too soon, and when you think it's too soon, it may already be time to act,things don't always go as expected
 艶,あで,glamorous,alluring,elegantly beautiful
 三途,三塗,さんず,three evil realms of rebirth,Sanzu River
@@ -212239,9 +212243,16 @@
 偽らざる,いつわらざる,candid,straightforward,truthful,honest
 藤波,藤浪,ふじなみ,wisteria blossoms,branch of the Fujiwara clan
 どんちゃん,ドンチャン,with a clanging of gongs and beating of drums,noisy revelry with music and singing
+ドラキュラ,vampire
 魚,いお,fish
-成り立て,なりたて,having just become
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-22
+成り立て,成りたて,なり立て,なりたて,having just become
+大火災,だいかさい,conflagration,large fire,great fire
+ひと煮立ち,一煮立ち,ひとにたち,bringing to the boil,coming to a boil
+新バージョン,しんバージョン,new version,updated version
+マイクロミニ,micromini,micromini skirt
+鞘離れ,さや離れ,鞘ばなれ,さやばなれ,instant of a blade having fully left its sheath,sword clearing its scabbard
+チョコミント,choco-mint,mint chocolate
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-23
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
