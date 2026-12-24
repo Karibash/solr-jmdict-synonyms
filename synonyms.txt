@@ -957,7 +957,7 @@
 ふしだら,loose,immoral,dissolute,dissipated,licentious,fast,slovenly,untidy,messy
 吹っ切れる,ふっ切れる,吹っきれる,ふっきれる,to be dispelled,to disappear,to be put behind one,to burst
 太々しい,太太しい,不貞不貞しい,不敵不敵しい,ふてぶてしい,impudent,brazen,shameless,bold
-ふにゃふにゃ,フニャフニャ,limpness,soft,limp,flabby,mumbling,talking with food in one's mouth
+ふにゃふにゃ,フニャフニャ,soft,limp,flabby,weak-willed,spineless,unreliable
 ふらっと,aimlessly,by chance,accidentally,casually,suddenly,unexpectedly,slowly swaying,staggering,moving feebly
 ふらふら,フラフラ,unsteadily,shakily,staggering,tottering,reeling,dizzily,giddily,wavering,unsteadily,indecisively,aimlessly,unconsciously,whimsically,without thinking
 ふらり,aimlessly,unexpectedly,slowly swaying,staggering,moving feebly
@@ -4201,7 +4201,7 @@
 グロリア,グローリア,Gloria
 ＫＯ,ケー・オー,ケーオー,KO,knock-out
 ケーキ,cake
-ケージ,cage
+ケージ,cage,elevator car,lift car,batting cage
 ケース,case,case,case
 ケースアース,ケース・アース,chassis ground,frame ground
 ケーススタディ,ケーススタディー,ケース・スタディ,ケース・スタディー,case study
@@ -7667,7 +7667,7 @@
 トリマー,トリマ,pet groomer,animal groomer,laminate trimmer,trimmer,hair clipper
 トリミング,cropping,trimming,trimmings,trimming,trimming
 トリム,trim
-トリュフ,truffle
+トリュフ,truffle,chocolate truffle
 トリル,trill
 トリレンマ,trilemma
 トルエン,toluene,toluol
@@ -8467,7 +8467,7 @@
 ハウスホールド,household
 ハウスマヌカン,ハウス・マヌカン,saleswoman at a boutique who wears the clothing sold in that shop
 ハウスワイフ,housewife
-ハウツー,ハウトゥー,ハウ・ツー,ハウ・トゥー,how-to
+ハウツー,ハウ・ツー,ハウツウ,ハウトゥー,ハウ・トゥー,ハウ・ツウ,how-to
 ハウリング,audio feedback,acoustic feedback,howl
 ハザード,hazard,hazard flashers,hazard warning lights
 ハザードランプ,ハザード・ランプ,hazard flashers,hazard warning lights,emergency lights
@@ -43287,7 +43287,7 @@
 二枚貝,にまいがい,bivalve
 二枚折り,にまいおり,folio
 二枚舌,にまいじた,double-dealing,duplicity,equivocation,double-tongued
-二枚目,にまいめ,handsome man,actor in a love scene
+二枚目,にまいめ,handsome man,handsome romantic lead,actor who plays such a role,second position,wrestler holding that position
 二毛作,にもうさく,double cropping,two-crop system,operating in one style at day and in another at night
 二目,ふため,for a second time
 二役,ふたやく,dual role,double role
@@ -50288,7 +50288,7 @@
 門外漢,もんがいかん,outsider,layman,amateur
 門外不出,もんがいふしゅつ,off the premises
 門限,もんげん,closing time,lockup,curfew
-門戸,もんこ,door
+門戸,もんこ,door,entrance,gate,access,school,household
 門口,かどぐち,door,entrance,gateway
 門歯,もんし,incisor
 門松,かどまつ,New Year's pine decoration
@@ -55130,7 +55130,7 @@
 愈,愈々,弥々,愈愈,弥弥,いよいよ,more and more,all the more,increasingly,at last,finally,beyond doubt,last moment,worst possible time
 威容,偉容,いよう,dignified appearance,majestic appearance,imposing appearance
 意欲,意慾,いよく,will,desire,eagerness,interest,drive,motivation,urge,ambition
-苛々,苛苛,刺々,刺刺,いらいら,イライラ,to get irritated,to get annoyed,to be on edge,to fret,to lose patience,to prickle,to sting
+苛々,刺々,苛苛,刺刺,イライラ,いらいら,to get irritated,to get annoyed,to be on edge,to fret,to lose patience,to prickle,to sting
 入相,入り相,いりあい,sunset,evening bell,vespers bell
 入り海,入海,いりうみ,bay,inlet,gulf,creek
 入り江,入江,いりえ,inlet,cove,creek,bay
@@ -73450,7 +73450,7 @@
 大回り,大廻り,おおまわり,wide turn,detour,the long way around
 大回転,だいかいてん,giant slalom,big rotation
 大団円,だいだんえん,denouement,ending,conclusion,finale
-大成,たいせい,completion,accomplishment,attainment of greatness or success
+大成,たいせい,completion,accomplishment,attainment of greatness or success,compiling  into a systematic whole
 大自然,だいしぜん,nature,Mother Nature
 大身,たいしん,person of high rank or income
 大身,おおみ,long blade
@@ -96980,7 +96980,7 @@
 置き違える,おきちがえる,to put something in the wrong place,to misplace
 置きっぱなし,置きっ放し,おきっぱなし,leaving something where it is,abandoning something
 お侠,御侠,おきゃん,pert,tomboyish,impudent,lively,boisterous
-熾きる,おきる,to be kindled,to be made
+熾きる,おきる,to catch fire,to start burning,to burn away,to burn merrily​
 オギャー,おぎゃー,おぎゃあ,whaaa,wah-wah,crying,mewling,wailing
 袵,衽,おくみ,gusset,gore
 送り人,おくりにん,sender,remitter,consignor
@@ -98114,7 +98114,7 @@
 ノルディック種目,ノルディックしゅもく,Nordic event
 ノルマン人,ノルマンじん,Norman,the Normans
 ハイポリマー,ハイ・ポリマー,high polymer
-ハウツー物,ハウツーもの,how-to book
+ハウツー物,ハウツウ物,ハウツーもの,ハウツウもの,how-to book
 ハンザ同盟,ハンザどうめい,Hanseatic League
 ハンドクリーム,ハンド・クリーム,hand cream
 バセドウ病,バセドー病,バセドウびょう,バセドーびょう,Graves' disease,Basedow's disease,exophthalmic goiter,toxic diffuse goiter
@@ -102542,7 +102542,7 @@
 空気ギター,くうきギター,air guitar
 カード破産,カードはさん,personal bankruptcy caused by excessive card-loan borrowing
 インド亜大陸,インドあたいりく,Indian subcontinent
-しゃりしゃり,シャリシャリ,sound of two hard thin objects rubbing together,crunch crunch
+シャリシャリ,しゃりしゃり,sound of two hard thin objects rubbing together,crunch crunch,crisp to the touch
 ちょこん,ちょこなん,slightly,small and quiet
 ちょんちょん,チョンチョン,with a clap-clap,lightly and repeatedly,repeatedly,punctuation marks such as the dakuten
 はたはた,ハタハタ,flutter,flap,sound of something light moving in the wind
@@ -135610,7 +135610,7 @@
 ギルトトップ,gilt-top
 ギルト,gilt,guilt,gilt-edged security,gilt
 ジョコーソ,giocoso
-グラッセ,glacé
+グラッセ,confection simmered in syrup,glazed vegetables
 グレーシャー,glacier
 グラッシ,グラシ,glaze
 グラスゲージ,グラス・ゲージ,glass gauge
@@ -169366,7 +169366,7 @@
 預流,よる,sotāpanna,śrotāpanna,stream-winner,stream-entrant
 兀立,こつりつ,ごつりつ,towering,standing motionlessly
 ジカ熱,ジカねつ,Zika fever
-ジカウィルス,ジカ・ウィルス,Zika virus
+ジカウイルス,ジカ・ウイルス,ジカウィルス,ジカ・ウィルス,Zika virus
 無目,むめ,transom,fanlight
 トランサム,transom
 近距離無線通信,きんきょりむせんつうしん,short-range wireless communication,near field communication,NFC
@@ -174623,7 +174623,7 @@
 ひっかき硬さ,引っかき硬さ,引っ掻き硬さ,ひっかきかたさ,scratch hardness
 故実読み,こじつよみ,historic customary reading of a kanji word
 腱板疎部,けんばんそぶ,rotator interval,rotator cuff interval
-ずっぷり,completely submerged,completely soaked
+ずっぷり,completely submerged,completely soaked,completely
 指切りげんまん、嘘ついたら針千本飲ます,指切拳万、嘘ついたら針千本飲ます,指切りげんまん嘘ついたら針千本飲ます,指切拳万嘘ついたら針千本飲ます,ゆびきりげんまん、うそついたらはりせんぼんのます,cross my heart and hope to die, stick a needle in my eye,pinky promise pledge: if you're lying, I'll make you drink a thousand needles
 日常語,にちじょうご,everyday language,common parlance,vernacular
 古人類学,こじんるいがく,paleoanthropology
@@ -211965,6 +211965,7 @@
 うかと,carelessly,inadvertently,without noticing
 ジンタ,じんた,small street brass band,music played by a street band
 ミルキー,milky
+ぱっぱ,パッパ,lavishly,without hesitating,freely,bluntly,without holding back,unwaveringly,in quick succession,continually,in short intervals,flickering,swiftly,quickly,at once,briskly
 取らせる,とらせる,to bestow,to give,to do  for
 胴の間,どうのま,midship compartment
 戦々,戦戦,せんせん,trembling with fear,apprehensively
@@ -212191,6 +212192,7 @@
 オムビタスビル,ombitasvir
 レジパスビル,ledipasvir
 意志主義,いししゅぎ,voluntarism
+中央集権主義,ちゅうおうしゅうけんしゅぎ,centralism
 母指球,ぼしきゅう,thenar eminence,ball of the foot
 ジフェニルメタン,diphenylmethane
 ワホー,わほー,wahoo!
@@ -212227,6 +212229,7 @@
 アンヘドニア,アネドニア,anhedonia
 神経性過食症,しんけいせいかしょくしょう,bulimia nervosa
 社交的陰キャ,しゃこうてきいんキャ,sociable introvert
+金掘り,金掘,かねほり,mining for metal ore,ore miner
 箱下,ハコ下,はこした,having negative points
 レアキャラ,レア・キャラ,rare character,character that appears infrequently
 ブブー,ブブーッ,beep-beep,honk,buzz,boo
@@ -212252,7 +212255,9 @@
 マイクロミニ,micromini,micromini skirt
 鞘離れ,さや離れ,鞘ばなれ,さやばなれ,instant of a blade having fully left its sheath,sword clearing its scabbard
 チョコミント,choco-mint,mint chocolate
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-23
+選択圧,せんたくあつ,selection pressure,selective pressure,evolutionary pressure
+避雷,ひらい,protection against lightning strikes
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-24
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
