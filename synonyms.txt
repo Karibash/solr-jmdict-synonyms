@@ -1056,7 +1056,7 @@
 まあまあ,so-so,passable,not  bad,reasonable,now, now,there, there,there now,my, my,oh my!,dear me!
 まくり上げる,捲り上げる,まくりあげる,to tuck,to roll up
 間誤付く,間誤つく,まごつく,to be confused,to be flustered,to be at a loss,to loiter,to hang around,to wander around,to prowl,to roam
-まごまご,confused,flustered,at a loss
+まごまご,confused,flustered,at a loss,wasting time,dawdling,slow to take action
 まざまざ,vividly,clearly,distinctly,acutely
 まじまじと見る,まじまじとみる,to take a long hard look at,to look  full in the face
 先ず隗より始めよ,まず隗より始めよ,まずかいよりはじめよ,start with the first step,when embarking on a great project, start with immediate steps,he who first suggests it should be the first to do it
@@ -3098,7 +3098,7 @@
 阿蘭陀,和蘭,和蘭陀,オランダ,Netherlands,Holland
 オリエンタリズム,Orientalism
 オリエンタル,Oriental
-オリエンテーション,orientation
+オリエンテーション,orientation,client briefing,orientation
 オリエンテーリング,orienteering
 オリエンテッド,oriented
 オリエント,Orient
@@ -18072,7 +18072,7 @@
 懐ける,なつける,to win over,to win another's heart
 懐疑,かいぎ,doubt,skepticism,scepticism,disbelief
 懐旧,かいきゅう,reminiscence,nostalgia,thinking fondly of the past,recalling the old days
-懐古,かいこ,reminiscence,nostalgia,thinking fondly of the past,recalling the old days
+懐古,かいこ,reminiscence,nostalgia,anemoia,thinking fondly of the past,recalling the old days
 懐柔,かいじゅう,winning over,placation,gentle persuasion
 懐石料理,かいせきりょうり,traditional Japanese meal brought in courses,tea-ceremony dishes
 懐胎,かいたい,conception,becoming pregnant,pregnancy
@@ -18893,7 +18893,7 @@
 兜,冑,甲,胄,かぶと,helmet,headpiece
 蒲公英,たんぽぽ,タンポポ,ほこうえい,dandelion
 蒲焼,蒲焼き,かば焼き,かば焼,かばやき,kabayaki,loach or eel dipped and broiled in soy-based sauce
-蒲鉾,かまぼこ,カマボコ,kamaboko,steamed seasoned fish paste, usu. in a semicylindrical shape on a strip of wood and sliced to go in soup, etc.
+蒲鉾,かまぼこ,カマボコ,kamaboko,steamed seasoned fish paste, usu. in a semicylindrical shape on a strip of wood and sliced to go in soup, etc.,plain rounded ring
 蒲柳,ほりゅう,purple willow,infirmity,delicate constitution
 釜,かま,iron pot,kettle
 かまを掘る,カマを掘る,釜を掘る,かまをほる,to perform anal sex,to bugger,to sodomize,to sodomise,to crash a car into the back of another,to rear-end
@@ -27960,7 +27960,7 @@
 散歩,散步,さんぽ,walk,stroll
 散漫,さんまん,vague,desultory,distracted,loose,half-hearted,diffuse,scattered
 散乱,さんらん,dispersion,scattering,spreading out,diffusion
-桟橋,棧橋,さんばし,さんきょう,wharf,bridge,jetty,pier
+桟橋,棧橋,さんばし,さんきょう,wharf,bridge,jetty,pier,scaffolding ramp,temporary access ramp
 桟道,さんどう,plank path,walkway
 桟敷,棧敷,さじき,さんじき,dress circle,balcony,box,stands
 燦々,燦燦,粲粲,粲々,さんさん,brilliant,bright
@@ -29300,7 +29300,7 @@
 自家撞着,じかどうちゃく,self-contradiction
 自家発電,じかはつでん,private power generation,masturbation
 自我,じが,ego,self,ego
-自画自賛,自画自讃,自我自賛,じがじさん,singing one's own praises,praising one's own wares
+自画自賛,自画自讃,自我自賛,じがじさん,singing one's own praises,praising one's own wares,inscribing a verse or comment on one's own painting
 自画像,じがぞう,self-portrait
 自覚,じかく,self-awareness,awareness,consciousness,realization,perceiving,taking in,sensing,feeling,self-consciousness
 自覚症状,じかくしょうじょう,subjective symptoms,patient's complaints
@@ -38237,7 +38237,7 @@
 待ち遠しい,待ちどうしい,待遠しい,まちどおしい,まちどうしい,longed-for,anxiously awaited
 待ちかねる,待ち兼ねる,まちかねる,to wait impatiently for
 待ち構える,待ちかまえる,待構える,まちかまえる,to lie in wait,to be on the watch,to wait,to watch
-待ち合わせ,待ち合せ,待合せ,待ちあわせ,待合わせ,まちあわせ,appointment
+待ち合わせ,待ち合せ,待合せ,待ちあわせ,待合わせ,まちあわせ,meeting up at an agreed time and place,rendezvous,appointment
 待ち合わせる,待ち合せる,待ちあわせる,まちあわせる,to rendezvous,to meet at a prearranged place and time,to arrange to meet
 待ちぼうけ,待ち惚け,待ちぼけ,まちぼうけ,まちぼけ,waiting in vain
 待ち受ける,待受ける,まちうける,to await,to wait for,to expect
@@ -56939,7 +56939,7 @@
 読み出し,読出し,よみだし,reading,readout
 読み取り,読取り,読取,読み取,よみとり,reading
 黄泉の国,黄泉国,夜見の国,よみの国,黄泉の國,黄泉國,黄泉のくに,夜見国,黄泉之国,夜見の國,よみのくに,Hades,land of the dead,netherworld
-読み物,読物,読みもの,よみもの,reading matter,reading material
+読み物,読物,読みもの,よみもの,reading matter,reading material,story performed by a kōdan storyteller
 夜々,夜夜,よよ,every evening,night after night
 代々,代代,だいだい,for generations,from generation to generation,generation after generation,through the ages
 世々限り無く,世世限り無く,世々限りなく,世世限りなく,よよかぎりなく,forever and ever
@@ -57899,7 +57899,7 @@
 布教,ふきょう,propagation,proselytizing,missionary work
 噴飯,ふんぱん,bursting out laughing
 奮飛,ふんぴ,springing up,flying away
-憤死,ふんし,dying in a fit of anger or indignation
+憤死,ふんし,dying in a fit of anger or indignation,being narrowly put out
 負託,負托,ふたく,charging,entrusting  with,entrusted responsibility,mandate
 慨嘆,慨歎,がいたん,deploring,lamentation,regret,complaint
 鯨飲馬食,げいいんばしょく,drinking like a fish and eating like a horse,eating mountains of food and drinking oceans of liquor
@@ -71541,7 +71541,7 @@
 神国,しんこく,land of the gods,Japan
 神苑,しんえん,shrine gardens
 神信心,かみしんじん,belief in god
-神変,しんぺん,miracle
+神変,しんぺん,じんべん,じんぺん,miracle,wonder
 神前,しんぜん,before god,before an altar
 神前結婚,しんぜんけっこん,Shinto wedding
 神品,しんぴん,inspired work,masterpiece
@@ -96980,7 +96980,7 @@
 置き違える,おきちがえる,to put something in the wrong place,to misplace
 置きっぱなし,置きっ放し,おきっぱなし,leaving something where it is,abandoning something
 お侠,御侠,おきゃん,pert,tomboyish,impudent,lively,boisterous
-熾きる,おきる,to catch fire,to start burning,to burn away,to burn merrily​
+熾きる,おきる,to catch fire,to start burning,to burn away,to burn merrily
 オギャー,おぎゃー,おぎゃあ,whaaa,wah-wah,crying,mewling,wailing
 袵,衽,おくみ,gusset,gore
 送り人,おくりにん,sender,remitter,consignor
@@ -170835,7 +170835,7 @@
 メンタルモデル,メンタル・モデル,mental model
 ネッタイシマ蚊,熱帯縞蚊,ネッタイシマか,ねったいしまか,ネッタイシマカ,yellow fever mosquito
 ヒトスジシマ蚊,一筋縞蚊,一条縞蚊,ヒトスジシマか,ひとすじしまか,ヒトスジシマカ,Asian tiger mosquito
-無茶振り,無茶ぶり,ムチャ振り,むちゃぶり,ムチャぶり,unreasonable request,asking for something unreasonable
+無茶振り,無茶ぶり,ムチャ振り,むちゃ振り,むちゃぶり,unreasonable request,asking for something unreasonable
 二十面体,にじゅうめんたい,icosahedron
 正二十面体,せいにじゅうめんたい,regular icosahedron
 正十二面体,せいじゅうにめんたい,regular dodecahedron
@@ -212237,6 +212237,7 @@
 太陽王,たいようおう,the Sun King,le Roi Soleil
 葦海老,ヨシエビ,よしえび,greasyback shrimp,sand shrimp
 刀法,とうほう,sword techniques
+州鳥,すどり,state bird
 ニューワールド,ニュー・ワールド,the New World,new world
 もうは未だなり、未だはもうなり,もうはまだなり、まだはもうなり,モウはマダなり、マダはモウなり,when you think it's time to act, it may be too soon, and when you think it's too soon, it may already be time to act,things don't always go as expected
 艶,あで,glamorous,alluring,elegantly beautiful
@@ -212257,7 +212258,10 @@
 チョコミント,choco-mint,mint chocolate
 選択圧,せんたくあつ,selection pressure,selective pressure,evolutionary pressure
 避雷,ひらい,protection against lightning strikes
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-24
+誰かしら,だれかしら,someone,somebody
+厠上,しじょう,being on the toilet
+バイオパイラシー,biopiracy
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-25
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
