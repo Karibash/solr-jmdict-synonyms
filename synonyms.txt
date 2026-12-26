@@ -4443,7 +4443,7 @@
 コネクショニスト,connectionist
 コネクショニストモデル,connectionist-model
 コネクショニズム,connectionism
-コネクション,connection
+コネクション,connection,personal contact,drug trafficking network,drug connection
 コネクター,コネクタ,connector
 コネクト,connect
 コネチカット,Connecticut
@@ -16609,7 +16609,7 @@
 下準備,したじゅんび,preparations,preliminary arrangements,spade work,mise en place,groundwork
 下緒,下げ緒,さげお,cord for attaching a sword scabbard tightly to the obi,sword strap,sword knot
 下書,げしょ,draft,rough copy
-下書き,したがき,draft,rough copy
+下書き,したがき,draft,rough copy,preliminary sketch,rough drawing
 下女,げじょ,maidservant
 下女下男,げじょげなん,servants
 下女中,しもじょちゅう,kitchen maid
@@ -20282,7 +20282,7 @@
 貴方,貴女,貴男,あなた,you,dear,honey
 貴様,きさま,you,you bastard,you son of a bitch,you
 貴賤,貴賎,きせん,high and low
-起きる,おきる,to get up,to rise,to blaze up,to wake up,to be awake,to stay awake,to occur,to happen,to take place
+起きる,おきる,to get up,to rise,to blaze up,to wake up,to be awake,to stay awake,to occur,to happen,to take place,to catch fire,to start burning,to burn away,to burn merrily
 起き上がる,起きあがる,起き上る,起上がる,起上る,おきあがる,to rise,to get up,to stand up,to sit up
 起こす,起す,おこす,to raise,to raise up,to set up,to pick up,to stand  up,to wake,to wake up,to waken,to awaken,to cause,to bring about,to lead to,to trigger,to give rise to,to create,to generate,to produce,to start,to begin,to launch,to establish,to found,to set up,to open,to plough,to plow,to till,to feel,to be moved to,to summon up,to muster,to fall ill with,to transcribe,to write down,to turn over
 起こりうる,起こり得る,おこりうる,to be possible to occur
@@ -36380,7 +36380,7 @@
 潜む,潛む,濳む,ひそむ,to lurk,to be hidden,to be concealed,to lie dormant,to be latent
 潜める,濳める,ひそめる,to hide,to conceal,to lower volume  so as not to be heard,to become quiet and inconspicuous
 潜り,もぐり,diving,diver,unlicensed,unregistered,unqualified,outsider,stranger
-潜り戸,くぐり戸,くぐりど,side door,side gate
+潜り戸,くぐり戸,くぐりど,side door,wicket door,side gate
 潜り込む,もぐり込む,潜りこむ,もぐりこむ,to slip into,to crawl into,to conceal oneself,to sneak into,to infiltrate
 潜航,せんこう,submarine voyage,underwater navigation
 潜在,せんざい,potentiality,dormancy,latency
@@ -38536,7 +38536,7 @@
 大言壮語,たいげんそうご,big talk,boasting,bragging
 大虎,おおとら,big tiger,drinker,staggering drunkard
 大鼓,大革,おおつづみ,おおかわ,large hand drum
-大公,たいこう,archduke
+大公,たいこう,archduke,grand duke
 大好き,大ちゅき,だいすき,liking very much,loving,adoring,being very fond of
 大好きになる,だいすきになる,to come to like a lot,to fall in love
 大好物,だいこうぶつ,favourite food,favorite food
@@ -43466,7 +43466,7 @@
 乳児脚気,にゅうじかっけ,infantile beriberi
 乳児死亡率,にゅうじしぼうりつ,infant mortality
 乳臭,にゅうしゅう,boyishness,inexperience
-乳臭い,ちちくさい,green,wet behind the ears,immature,smelling of milk
+乳臭い,ちちくさい,smelling of milk,green,wet behind the ears,immature
 乳臭児,にゅうしゅうじ,greenhorn,fledgling
 乳汁,にゅうじゅう,ちしる,ちちしる,milk,latex
 乳状,にゅうじょう,milky,emulsified
@@ -48525,7 +48525,7 @@
 砲弾,ほうだん,shell,cannonball
 砲兵,ほうへい,artillery,gunner
 縫い,ぬい,embroidery,sewing
-縫い合わせる,縫い合せる,縫合わせる,縫合せる,縫いあわせる,ぬい合わせる,ぬいあわせる,to sew together,to stitch together,to sew up,to switch up
+縫い合わせる,縫い合せる,縫合わせる,縫合せる,縫いあわせる,ぬい合わせる,ぬいあわせる,to sew together,to stitch together,to sew up,to stitch up
 縫い込む,ぬいこむ,to sew in
 縫い付ける,縫いつける,ぬいつける,to sew on
 縫いぐるみ,縫い包み,ぬいぐるみ,ヌイグルミ,stuffed toy,stuffed animal,plush toy,soft toy,cuddly toy,full-body animal or character costume
@@ -57128,7 +57128,7 @@
 新橋,しんばし,Shinbashi
 府中,ふちゅう,provincial capital,provincial office,public place of imperial rule
 平成,㍻,へいせい,Heisei era
-弁天,辨天,辯天,べんてん,Benten
+弁天,辨天,辯天,べんてん,Benzaiten,Saraswati,goddess of music, eloquence, art, wealth and water,beautiful woman,beauty
 難波,浪花,浪速,浪華,なにわ,Naniwa
 食育,しょくいく,dietary education,nutrition education,food education
 粗雑,そざつ,coarse,rough,crude
@@ -60749,7 +60749,7 @@
 にゃんにゃん,ニャンニャン,にゃにゃ,ニャニャ,meow,miaow,cat,sexual intercourse,making out
 ぺちゃくちゃ,ペチャクチャ,chattering,chit-chat,prattle
 ぴゅぴゅ,whistling of wind
-りんりん,bell ringing
+りんりん,ringing,chiming,jingling,tinkling,chirping
 そらそら,look, look!,there, there!
 選り取り,選取り,より取り,よりどり,えりどり,picking and choosing
 ブレス,breath,breathing
@@ -65935,7 +65935,7 @@
 随身,ずいじん,ずいしん,bodyguard,guard,escort,attendant,aide,assistant,statues of guards that flank the gate of a shrine
 随伴者,ずいはんしゃ,attendant,member of an entourage or retinue or party
 随従者,ずいじゅうしゃ,follower
-随喜,ずいき,deep gratitude,overwhelming joy,great happiness
+随喜,ずいき,deep gratitude,overwhelming joy,great happiness,rejoicing in another's good deeds
 随想録,ずいそうろく,essays,collection of miscellaneous thoughts
 随感,ずいかん,random thoughts,occasional impressions
 随意筋,ずいいきん,voluntary muscle
@@ -69758,7 +69758,7 @@
 宥和政策,ゆうわせいさく,appeasement policy,policy of appeasement
 右心房,うしんぼう,right atrium
 右心室,うしんしつ,right ventricle
-右左,みぎひだり,right and left
+右左,みぎひだり,right and left,getting the sides mixed up,being the wrong way around,being reversed
 右巻き,右巻,みぎまき,clockwise
 右党,うとう,right-wing party,person who enjoys sweet things
 右書き,みぎがき,writing from right to left
@@ -127449,7 +127449,7 @@
 小腰をかがめる,小腰を屈める,こごしをかがめる,to bow slightly,to make a slight bow
 こし餡,漉し餡,漉餡,こしあん,strained bean paste,smooth anko,fine-grained sweet bean paste
 轂,こしき,こく,hub,nave
-拵え,こしらえ,make,workmanship,preparation
+拵え,こしらえ,make,workmanship,preparation,dress,appearance,costume,sword mountings
 こじ入れる,抉じ入れる,こじいれる,to force  into,to thrust into
 拗らす,こじらす,to make worse,to aggravate,to complicate
 擦れる,こすれる,to be rubbed
@@ -212261,7 +212261,10 @@
 誰かしら,だれかしら,someone,somebody
 厠上,しじょう,being on the toilet
 バイオパイラシー,biopiracy
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-25
+貝割れ,穎割れ,かいわれ,seedling with its two cotyledons spread apart,radish sprouts
+イスラムヘイト,イスラム・ヘイト,islamophobia
+突きかける,突き掛ける,突掛ける,つきかける,to thrust  at
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-26
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
