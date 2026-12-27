@@ -18628,7 +18628,7 @@
 閣僚,かくりょう,cabinet ministers
 閣僚レベル,かくりょうレベル,cabinet-level
 隔たり,隔り,へだたり,distance,difference,gap,disparity,gulf,chasm,estrangement
-隔たる,距たる,へだたる,to be distant,to differ widely,to be far apart
+隔たる,距たる,へだたる,to be distant,to be apart,to differ widely,to be far apart,to become estranged,to drift apart
 隔て,へだて,partition,division,barrier,separation,discrimination,partiality,distinction,reserve,distance,estrangement
 隔てる,距てる,へだてる,to separate,to isolate,to partition,to divide,to interpose,to have between,to alienate,to estrange
 隔靴掻痒,隔靴搔痒,かっかそうよう,かくかそうよう,being frustrated because something is not quite as hoped,having an itch that one cannot scratch
@@ -22128,7 +22128,7 @@
 金欠,きんけつ,having no money,lack of money
 金券,きんけん,gold certificate,tradeable coupon redeemable for goods or services
 金権政治,きんけんせいじ,money politics,plutocracy
-金言,きんげん,wise saying,maxim
+金言,きんげん,wise saying,maxim,words of the Buddha
 金庫,きんこ,safe,strongbox,cashbox,vault,strongroom,depository,cash office,treasury,provider of funds
 金鉱地,きんこうち,gold field,goldfield
 金高,きんだか,sum
@@ -29473,7 +29473,7 @@
 七曲がり,ななまがり,tortuous or spiral
 ７月,七月,しちがつ,なながつ,July,seventh month of the lunar calendar
 七賢,しちけん,the Seven Wise Men,Seven Sages of the Bamboo Grove
-七五三,７５３,しちごさん,shichi-go-san,7-5-3 day,festival day for children aged 7, 5 and 3 held on or around November 15,lucky numbers 7, 5 and 3
+七五三,７５３,しちごさん,shichi-go-san,7-5-3 day,festival day for children aged 7, 5 and 3 held on or around November 15,lucky numbers 7, 5 and 3,ceremonial banquet with seven, five and three side dishes on successive trays
 七五調,しちごちょう,seven-and-five-syllable meter
 七週の祭,ななまわりのいわい,the Feast of Weeks,Pentecost
 七週の祭り,ななしゅうのまつり,the Feast of Weeks,Pentecost
@@ -47955,7 +47955,7 @@
 片田舎,かたいなか,back country,remote countryside
 片道,かたみち,one-way,one-way ticket
 片付く,片づく,かたづく,to be put in order,to be put to rights,to be disposed of,to be solved,to be finished,to be married
-片付け,片づけ,かたづけ,tidying up,finishing
+片付け,片づけ,かたづけ,tidying up,cleaning up,finishing
 片付ける,片づける,嫁ける,かたづける,to put in order,to tidy up,to clean up,to put away,to clear away,to settle,to solve,to deal with,to dispose of,to finish,to get through,to complete,to get  done,to marry off,to do away with,to bump off,to kill,to eliminate
 片腹痛い,かたはらいたい,ridiculous,absurd
 片方,かたほう,one side,one party,the other side,the other party,one,the other,the mate,the fellow
@@ -76909,7 +76909,7 @@
 聞き上手,聴き上手,聞上手,聞きじょうず,ききじょうず,being a good listener,good listener
 聞き下手,ききべた,poor listener
 聞き方,聴き方,きき方,訊き方,聴きかた,聞きかた,訊きかた,ききかた,way of asking,way of listening,listener
-聞き込み,聞込み,ききこみ,getting information
+聞き込み,聞きこみ,聞込み,ききこみ,getting information
 聞き込み捜査,聞込み捜査,ききこみそうさ,legwork,house-to-house inquiry,canvassing,investigation carried out by questioning neighbours, bystanders, etc.
 聞き伝え,ききづたえ,ききつたえ,hearsay
 聞き合せ,ききあわせ,inquiry,enquiry
@@ -78165,7 +78165,7 @@
 たたき台,叩き台,敲き台,たたきだい,chopping block,springboard for discussion,draft proposal,tentative plan
 叩き売り,たたき売り,たたきうり,sacrifice sale,bargain sale,discount sale,energetically touting goods while reducing price bit by bit
 叩頭,こうとう,kowtow
-紅一点,こういってん,the lone woman  in a group
+紅一点,こういってん,only woman in a group of men,sole standout in a group
 紅毛,こうもう,red hair,Westerner
 紅毛人,こうもうじん,Westerner
 紅しょうが,紅ショウガ,紅生姜,紅生薑,べにしょうが,red pickled ginger
@@ -79736,7 +79736,7 @@
 天網恢恢疎にして漏らさず,てんもうかいかいそにしてもらさず,heaven's net has large meshes, but nothing escapes
 手の者,てのもの,one's subordinate
 鉄扉,てっぴ,iron door
-照り,てり,sunshine,dry weather,luster,lustre
+照り,てり,sunshine,dry weather,luster,lustre,gloss,glaze
 扉絵,とびらえ,frontispiece
 途方に暮れる,途方にくれる,とほうにくれる,to be at a loss,to be puzzled
 徒爾,とじ,uselessness
@@ -94838,7 +94838,7 @@
 アルティメット,ultimate,ultimate,ultimate frisbee
 ハードゲイ,ハード・ゲイ,leatherman,conspicuously gay male who belongs to the leather subculture and engages in bodybuilding
 手本帖,てほんちょう,book of calligraphy samples,copybook,portfolio
-不足分,ふそくぶん,shortage,amount outstanding,deficit
+不足分,ふそくぶん,amount short,shortfall,shortage,amount outstanding,deficit
 遠流,おんる,えんる,banishment,the harshest of the three banishment punishments under the ritsuryō system
 ネブルズ,Kurdish New Year
 チューインガム,チューイングガム,チューイン・ガム,チューイング・ガム,チュウインガム,chewing gum
@@ -206130,8 +206130,8 @@
 売りつなぎ,売り繋ぎ,うりつなぎ,hedging,hedge selling
 浮き球,うきだま,glass float,ball in flight
 強請,虎落,もがり,blackmail,extortion,coercion
-人工超知能,じんこうちょうちのう,artificial super intelligence,ASI
-ＡＳＩ,エー・エス・アイ,エーエスアイ,artificial super intelligence,ASI
+人工超知能,じんこうちょうちのう,artificial superintelligence,ASI
+ＡＳＩ,エー・エス・アイ,エーエスアイ,artificial superintelligence,ASI
 泡石鹸,泡せっけん,泡石けん,あわ石けん,あわせっけん,foam soap
 おいり,oiri
 オイリュトミー,eurythmy
@@ -212264,7 +212264,9 @@
 貝割れ,穎割れ,かいわれ,seedling with its two cotyledons spread apart,radish sprouts
 イスラムヘイト,イスラム・ヘイト,islamophobia
 突きかける,突き掛ける,突掛ける,つきかける,to thrust  at
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-26
+ぞりぞり,sound of shaving head or beard,hair,haircut
+ギュられる,losing one's job to artificial intelligence,being replaced by AI
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-27
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
