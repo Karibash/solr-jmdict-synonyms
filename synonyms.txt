@@ -6443,7 +6443,7 @@
 スプリングキャンプ,スプリング・キャンプ,spring camp
 スプリングコート,スプリング・コート,light overcoat,topcoat
 スプリングボード,springboard
-スプリンター,sprinter
+スプリンター,sprinter,racehorse specializing in sprints
 スプリント,sprint
 スプレー,spray,sprayer,atomizer,sprinkles,hundreds and thousands
 スプレーガン,スプレー・ガン,spray gun
@@ -20282,7 +20282,7 @@
 貴方,貴女,貴男,あなた,you,dear,honey
 貴様,きさま,you,you bastard,you son of a bitch,you
 貴賤,貴賎,きせん,high and low
-起きる,おきる,to get up,to rise,to blaze up,to wake up,to be awake,to stay awake,to occur,to happen,to take place,to catch fire,to start burning,to burn away,to burn merrily
+起きる,おきる,to get up,to rise,to blaze up,to wake up,to be awake,to stay awake,to occur,to happen,to take place
 起き上がる,起きあがる,起き上る,起上がる,起上る,おきあがる,to rise,to get up,to stand up,to sit up
 起こす,起す,おこす,to raise,to raise up,to set up,to pick up,to stand  up,to wake,to wake up,to waken,to awaken,to cause,to bring about,to lead to,to trigger,to give rise to,to create,to generate,to produce,to start,to begin,to launch,to establish,to found,to set up,to open,to plough,to plow,to till,to feel,to be moved to,to summon up,to muster,to fall ill with,to transcribe,to write down,to turn over
 起こりうる,起こり得る,おこりうる,to be possible to occur
@@ -22507,7 +22507,7 @@
 凹み,窪み,くぼみ,へこみ,hollow,cavity,dent,depression
 窪む,凹む,くぼむ,to cave in,to become depressed,to sink
 熊,くま,クマ,bear
-熊手,くまで,rake,fork,bamboo rake
+熊手,くまで,rake,fork,bamboo rake,decorated lucky rake,long-handled grappling hook
 熊本県,熊本縣,くまもとけん,Kumamoto Prefecture
 栗,くり,クリ,Japanese chestnut
 栗鼠,りす,リス,squirrel,Japanese squirrel
@@ -30375,7 +30375,7 @@
 朱色,しゅいろ,しゅしょく,vermilion,cinnabar
 朱唇,朱脣,しゅしん,red lips
 朱点,しゅてん,red mark,red dot
-朱塗り,朱塗,しゅぬり,painting something vermillion,lacquering something vermillion,vermillion-lacquered object
+朱塗り,朱塗,しゅぬり,vermillion-painted,vermillion,vermillion-painted object,item laquered in vermillion
 朱肉,しゅにく,thick red ink,red ink pad,vermillion ink,cinnabar ink
 朱筆,しゅひつ,red-ink brush
 朱文金,しゅぶんきん,Japanese shubunkin goldfish variety
@@ -61025,7 +61025,7 @@
 湾口,わんこう,entrance to a bay,mouth of a bay
 運動靴,うんどうぐつ,sports shoes,sneakers
 君側,くんそく,proximity of a monarch or lord
-骨折り損,ほねおりぞん,waste of labor or energy,waste of labour,vain effort
+骨折り損,ほねおりぞん,fruitless labor,waste of energy,vain effort
 滑り止め,すべり止め,スベリ止め,すべりどめ,non-slip device,non-skid,anti-slip,anti-skid,back-up option,back-up choice,insurance choice,contingency option
 鬼瓦,おにがわら,decorative ridge-end tile,hideous face
 鬼婆,鬼ばば,鬼ばばあ,おにばば,おにばばあ,hag,witch,bitch,penurious or spiteful old woman,termagant,virago
@@ -65837,7 +65837,7 @@
 石鹸入れ,せっけんいれ,soap dish or box
 石鹸置き,せっけんおき,soap dish or box
 石鹸箱,せっけんばこ,soap dish or box
-図工,ずこう,drawing and manual arts,arts and crafts
+図工,ずこう,drawing and manual arts,arts and crafts,drafter,draughtsperson
 図会,ずえ,collection of pictures
 図取り,ずどり,sketching,drawing a plan,sketch
 図案家,ずあんか,designer
@@ -85079,7 +85079,7 @@
 日本国民,にほんこくみん,にっぽんこくみん,Japanese citizen,Japanese
 詩,し,poem,poetry,verse,Chinese poem
 気が弱い,きがよわい,timid,faint of heart
-山側,やまがわ,mountain-side
+山側,やまがわ,side facing the mountains,uphill side,uphill
 山川,やまがわ,mountain river,mountain stream
 ハートフル,heart-warming,kind-hearted,warm-hearted,considerate,kind,heartfelt
 ハートビル法,ハートビルほう,Building Access Act
@@ -137060,7 +137060,7 @@
 コスチュームジュエリー,コスチューム・ジュエリー,costume jewelry
 ブラウンシュガー,ブラウン・シュガー,brown sugar
 シュプレマティスム,シュプレマティズム,suprematism
-シンギュラリティ,シンギュラリティー,singularity
+シンギュラリティ,シンギュラリティー,singularity,technological singularity,singularity
 フューチュリズム,futurism
 コングラチュレーション,congratulations
 インシュレーションボード,インシュレーション・ボード,insulation board
@@ -212253,6 +212253,8 @@
 大火災,だいかさい,conflagration,large fire,great fire
 ひと煮立ち,一煮立ち,ひとにたち,bringing to the boil,coming to a boil
 新バージョン,しんバージョン,new version,updated version
+バターナッツ,バターナット,butternut
+バターナッツ南瓜,ターナッツかぼちゃ,ターナッツカボチャ,バターナットカボチャ,バターナットかぼちゃ,butternut squash
 マイクロミニ,micromini,micromini skirt
 鞘離れ,さや離れ,鞘ばなれ,さやばなれ,instant of a blade having fully left its sheath,sword clearing its scabbard
 チョコミント,choco-mint,mint chocolate
@@ -212265,8 +212267,11 @@
 イスラムヘイト,イスラム・ヘイト,islamophobia
 突きかける,突き掛ける,突掛ける,つきかける,to thrust  at
 ぞりぞり,sound of shaving head or beard,hair,haircut
-ギュられる,losing one's job to artificial intelligence,being replaced by AI
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-27
+ギュられる,to lose one's job to artificial intelligence,to get replaced by AI
+脚線,きゃくせん,contours of the legs
+水通し,みずとおし,spillway,barbican,notch,overflow section,pre-washing
+掻取,かいどり,lifting the hem of a kimono,formal outer robe
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-28
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
