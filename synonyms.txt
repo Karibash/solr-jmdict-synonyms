@@ -9305,7 +9305,7 @@
 ビジュアルランゲージ,ビジュアル・ランゲージ,visual language
 ビジョン,ヴィジョン,vision,foresight,prospect,large display screen,imagination,insight,sight,eyesight,vision,phantom,vision,illusion
 ビス,screw
-ビスク,bisque
+ビスク,bisque,bisque
 ビスケット,cookie,biscuit
 ビスコース,viscose
 ビスタカー,ビスタ・カー,vista car,double-decker observation car operated by Kintetsu Railway
@@ -41320,7 +41320,7 @@
 殿上の間,てんじょうのま,palace floor
 殿上人,てんじょうびと,courtier,court official
 殿達,とのたち,the nobility,visitors
-殿中,でんちゅう,in the palace
+殿中,でんちゅう,in the palace,residence of a shogun or daimyo
 殿堂,でんどう,palace,hall,shrine,temple,sanctuary,hall of fame
 殿方,とのがた,とのかた,gentlemen,men,the men's
 殿様,とのさま,nobleman,dignitary,lord,feudal lord,daimyo,man brought up away from the world,arrogant man with little knowledge of the ways of the world
@@ -53786,7 +53786,7 @@
 輻射点,ふくしゃてん,radiant point
 輻輳,輻湊,ふくそう,congestion,overcrowding,pile-up,convergence
 橇,轌,艝,ソリ,そり,sleigh,sled,sledge
-轆轤,ろくろ,potter's wheel,lathe,pulley,windlass
+轆轤,ろくろ,potter's wheel,lathe,pulley,windlass,umbrella rib attachment hub
 轗軻,坎軻,坎坷,かんか,separation from the world
 ひき殺す,轢き殺す,轢殺す,ひきころす,to kill by running over
 ひき逃げ,轢き逃げ,轢逃げ,ひきにげ,hit-and-run
@@ -70184,7 +70184,7 @@
 情報検索,じょうほうけんさく,information retrieval
 情報網,じょうほうもう,intelligence network,information network
 情意投合,じょういとうごう,mutual sentiment,sharing the same sentiment with someone,finding oneself on the same wavelength as someone,seeing eye to eye
-情話,じょうわ,conversing from the heart,love story
+情話,じょうわ,conversing from the heart,love story,intimate conversation,pillow talk
 情歌,じょうか,love song
 情緒障害児,じょうしょしょうがいじ,じょうちょしょうがいじ,emotionally disturbed child
 情調,じょうちょう,atmosphere,mood,sentiment
@@ -132002,7 +132002,7 @@
 チンチラ,chinchilla
 大巴旦,おおばたん,オオバタン,Moluccan cockatoo,salmon-crested cockatoo
 小巴旦,こばたん,コバタン,yellow-crested cockatoo
-車冠オウム,車冠鸚鵡,くるまさかおうむ,くるまさオウム,かクルマサカオウム,Major Mitchell's cockatoo,Leadbeater's cockatoo
+車冠オウム,車冠鸚鵡,くるまさかおうむ,くるまさかオウム,クルマサカオウム,Major Mitchell's cockatoo,Leadbeater's cockatoo
 巴丹,ばたん,バタン,cockatoo
 ソードテール,swordtail
 ネオンテトラ,ネオン・テトラ,neon tetra
@@ -135029,7 +135029,7 @@
 ボロメーター,bolometer
 ブギ,boogie-woogie
 ブックケース,bookcase
-ボートネックライン,ボート・ネックライン,boot neckline
+ボートネックライン,ボート・ネックライン,boat neckline
 ブートレグ,ブートレッグ,ブーツレッグ,ブーツレグ,bootleg
 ボラン,borane
 ボーダーライト,ボーダー・ライト,border light
@@ -157325,7 +157325,7 @@
 タウンウォッチング,タウン・ウォッチング,observing people, shops, etc. while strolling around town
 フリーアドレス,フリー・アドレス,office system where employees are free to change desk
 フリーアドレス制,フリー・アドレス制,フリーアドレスせい,office system where employees are free to change desk
-わさわさ,ワサワサ,restless,fidgety,lively,busy
+わさわさ,ワサワサ,restless,fidgety,lively,busy,rustling,in abundance,thickly
 ふぐは食いたし命は惜しし,フグは食いたし命は惜しし,河豚は食いたし命は惜しし,ふぐはくいたしいのちはおしし,honey is sweet, but the bee stings,I want to eat fugu,  I value my life
 京官,きょうかん,けいかん,public official stationed in the capital
 外官,げかん,public official stationed outside the capital
@@ -180926,7 +180926,7 @@
 シングルシグ,singlesig,single signature
 マルチシグ,multisig,multisignature
 ＤＮＳスプーフィング,ディーエヌエススプーフィング,DNS spoofing
-GG5求核剤,きゅうかくざい,nucleophile
+求核剤,きゅうかくざい,nucleophile
 に付け,につけ,every time,whenever,as,whether,in
 注目を浴びる,ちゅうもくをあびる,to attract attention,to come into the limelight
 メイズ,maize,corn
@@ -202830,7 +202830,7 @@ GG5求核剤,きゅうかくざい,nucleophile
 腕押し,うでおし,pushing with one's arm,arm wrestling
 生体自己制御,せいたいじこせいぎょ,biofeedback
 華族制度,かぞくせいど,aristocratic class system,system of peerage ranks
-地脈,ちみゃく,mineral vein,underground water channel
+地脈,ちみゃく,mineral vein,underground water channel,course of a geological stratum
 ただ一つ,唯一つ,唯ひとつ,ただひとつ,sole,only,just
 ざます,ざあます,to be
 玦状耳飾り,けつじょうみみかざり,penannular jade earrings
@@ -209783,7 +209783,7 @@ GG5求核剤,きゅうかくざい,nucleophile
 小型機,こがたき,light aircraft,small aircraft
 超速,ちょうそく,extremely high speed,super speed
 初等生,しょとうせい,elementary school student,primary school student
-同相写像,どうしょうしゃぞう,homeomorphism,bicontinuous function,topological mapping
+同相写像,どうそうしゃぞう,homeomorphism,bicontinuous function,topological mapping
 因果的,いんがてき,causal
 ブライダルショップ,ブライダル・ショップ,bridal shop
 自動車メーカー,じどうしゃメーカー,automobile manufacturer,car maker
@@ -212255,7 +212255,7 @@ GG5求核剤,きゅうかくざい,nucleophile
 ひと煮立ち,一煮立ち,ひとにたち,bringing to the boil,coming to a boil
 新バージョン,しんバージョン,new version,updated version
 バターナッツ,バターナット,butternut
-バターナッツ南瓜,ターナッツかぼちゃ,ターナッツカボチャ,バターナットカボチャ,バターナットかぼちゃ,butternut squash
+バターナッツ南瓜,バターナッツかぼちゃ,バターナッツカボチャ,バターナットカボチャ,バターナットかぼちゃ,butternut squash
 マイクロミニ,micromini,micromini skirt
 鞘離れ,さや離れ,鞘ばなれ,さやばなれ,instant of a blade having fully left its sheath,sword clearing its scabbard
 チョコミント,choco-mint,mint chocolate
@@ -212279,7 +212279,10 @@ GG5求核剤,きゅうかくざい,nucleophile
 リフレクションマッピング,リフレクション・マッピング,reflection mapping
 甘え声,甘声,あまえごえ,wheedling voice,coaxing tone
 リフラクション,refraction
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-29
+小児病棟,しょうにびょうとう,children's ward,pediatric ward
+ハーブパック,ハーブ・パック,herb pack
+御衣,おんぞ,おおんぞ,clothes,nightwear,nightclothes
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-30
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
