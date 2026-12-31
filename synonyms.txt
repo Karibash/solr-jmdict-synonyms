@@ -18430,7 +18430,7 @@
 外来語,がいらいご,loanword,word of foreign origin
 外乱,がいらん,noise
 外郎,外良,ういろう,ういろ,sweet rice jelly,Edo-period herbal medicine used as an antitussive and a breath freshener
-外枠,そとわく,border
+外枠,そとわく,outer frame,border,outside starting stall
 咳,せき,しわぶき,cough,coughing,tussis
 咳払い,咳ばらい,せき払い,咳き払い,せきばらい,clearing one's throat,cough
 咳嗽,がいそう,cough,coughing
@@ -25236,7 +25236,7 @@
 効験,こうけん,こうげん,efficacy,effect
 効能,功能,こうのう,くのう,effect,effectiveness,efficacy,virtue,benefit
 効能書き,こうのうがき,statement of the efficacy of a medicine
-効用,こうよう,use,utility,effect,benefit
+効用,こうよう,use,utility,effect,benefit,utility
 効率,こうりつ,efficiency
 効率化,こうりつか,making efficient,optimization
 効率向上,こうりつこうじょう,improvement in efficiency
@@ -62573,7 +62573,7 @@
 骨柄,こつがら,build,physique,appearance
 骨格筋,こっかくきん,skeletal muscle
 骨粉,こっぷん,bone meal,powdered bone
-骨張る,骨ばる,ほねばる,to be bony,to be angular
+骨ばる,骨張る,ほねばる,to be bony,to be angular,to be obstinate,to dig in one's heels,to be unyielding
 骨軟化症,こつなんかしょう,osteomalacia
 骨頂,骨張,こっちょう,height,pinnacle
 骨董趣味,こっとうしゅみ,antiquarianism
@@ -73591,7 +73591,7 @@
 大勲位,だいくんい,supreme order,highest possible order of merit
 大憲章,だいけんしょう,Magna Carta
 大賢,たいけん,great sage
-大観,たいかん,broad overview,general survey
+大観,たいかん,broad overview,general survey,magnificent view,sweeping vista,compendium covering a whole field
 大難,だいなん,たいなん,great disaster,calamity
 大蟻食,大蟻食い,おおありくい,オオアリクイ,giant anteater
 大願,たいがん,ambition,the Buddha's great vow
@@ -78591,7 +78591,7 @@
 白鳥座,はくちょう座,はくちょうざ,Cygnus,the Swan
 白葡萄酒,白ぶどう酒,白ブドウ酒,しろぶどうしゅ,white wine
 白焼き,白焼,しらやき,seafood grilled without seasoning,unglazed ceramic ware
-白無垢,白むく,しろむく,white kimono
+白無垢,白むく,しろむく,all-white kimono ensemble,kimono made entirely of white fabric,undyed white cloth
 白斑,はくはん,しらふ,しろぶち,white spot,bright spot,facula,vitiligo,leukoderma,leukoma
 白装束,しろしょうぞく,white clothing,white robes
 白雲石,はくうんせき,dolomite
@@ -82150,7 +82150,6 @@
 俎豆,そとう,ancient altar of sacrifice
 村翁,そんおう,village elder
 その儀,其の儀,そのぎ,that matter,those matters
-粗末なお菜,そまつなおさい,poor side dish
 粗末に扱う,そまつにあつかう,to handle  carelessly,to mistreat,to waste
 梳綿機,そめんき,carding machine
 租庸調,そようちょう,corvee,taxes in kind or service
@@ -93926,7 +93925,7 @@
 制汗剤,せいかんざい,antiperspirant
 アバンタイトル,アヴァンタイトル,アバン・タイトル,アヴァン・タイトル,material before the opening credits in a film, anime, etc.
 粘液便,ねんえきべん,mucous feces,mucous stool
-吸い寄せる,吸寄せる,すいよせる,to draw in,to attract
+吸い寄せる,吸いよせる,吸寄せる,すいよせる,to draw in,to attract
 杳として,沓として,ようとして,utterly,completely,whatsoever,at all
 大字,だいじ,large character,alternative kanji used for numbers
 恐れがある,おそれがある,to be in danger of,to be liable to,to be at risk of
@@ -98832,7 +98831,7 @@
 マオリ,the Maori
 マザー,mother,motherboard,Mother,Mother Superior
 リッター,litre
-リプレイ,リプレー,replay
+リプレイ,リプレー,replay,playback,replay,rematch
 レーシング,racing
 枝,し,counter for long, thin things
 両,りょう,both,counter for carriages,counter for vehicles,ryō,tael,traditional unit of weight , 4-5 monme, 15-19 g,ryō,pre-Meiji unit of currency, orig. the value of one ryō of gold,ryō,traditional measure of fabric, 2 tan,ryō,tael,unit of weight under the ritsuryō system, 1/16 kin, 42-43 g,counter for suits of clothing, sets of armor, etc.
@@ -159534,7 +159533,7 @@
 経験上,けいけんじょう,empirically,from experience
 低カリウム血症,ていカリウムけつしょう,hypokalemia,hypokalaemia
 ぶらんぶらん,ブランブラン,dangling
-小児脂肪便症,しょうにしぼうびんしょう,celiac disease,coeliac disease
+小児脂肪便症,しょうにしぼうべんしょう,celiac disease,coeliac disease
 薄目,うすめ,half-open eyes,half-closed eyes
 猿,猨,ましら,monkey
 Ｂ級,ビーきゅう,class-B,B class,B grade,second rate
@@ -212282,7 +212281,11 @@
 小児病棟,しょうにびょうとう,children's ward,pediatric ward
 ハーブパック,ハーブ・パック,herb pack
 御衣,おんぞ,おおんぞ,clothes,nightwear,nightclothes
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-30
+とも限らない,ともかぎらない,not necessarily so,is not always true,there is no guarantee that,there is no telling
+サシオフ,in-person meeting between two online acquaintances,one-on-one IRL meetup
+火打ち,燧,ひうち,striking a fire with flint and steel,flint and steel,diagonal brace between horizontal beams,horizontal angle brace,triangular gusset
+縫い合わす,ぬいあわす,to sew together
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-31
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
