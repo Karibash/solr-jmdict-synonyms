@@ -691,7 +691,7 @@
 チンポ,チンボ,ちんぽ,ちんぼ,penis
 ちんぽこ,チンポコ,ちんぼこ,チンボコ,penis
 っ放し,っぱなし,leaving,continuously,constantly,keep -ing
-つい,just,quite,unintentionally,subconsciously,by mistake,against one's better judgement
+つい,just,quite,unintentionally,subconsciously,by mistake,against one's better judgment
 序でに,序に,ついでに,while,when,on the occasion of,at the same time,on one's way,by the way,incidentally,in passing
 つかつか,ツカツカ,briskly,determinedly,bluntly,without reserve
 掴み取る,つかみ取る,摑み取る,つかみとる,to grasp,to get
@@ -941,7 +941,7 @@
 ピカピカ光る,ぴかぴか光る,ピカピカひかる,ぴかぴかひかる,to sparkle,to glitter,to twinkle
 ピクピク動く,ぴくぴく動く,ピクピクうごく,ぴくぴくうごく,to jerk,to wiggle,to twitch
 ピクリ,ぴくり,with a twitch,with a dip,with a bob,with a flutter
-ピシッと,ぴしっと,with a crack,with a snap,with a slam,firmly,sharply,sternly,precisely,properly,neatly,tidily
+ピシッと,ぴしっと,with a crack,with a snap,with a slam,firmly,sharply,sternly,abruptly,precisely,properly,neatly,tidily,crisply,smartly
 ぴしゃり,ピシャリ,slapping,splashing,splatting,banging shut,flat
 ぴちぴち,ピチピチ,ぴっちぴっち,ぴっちぴち,ピッチピッチ,ピッチピチ,bursting with youth and energy,vivaciously young,spunky,energetic,,bursting,tight,splattering
 ぴったり,ピッタリ,ぴたり,ピタリ,ぴったし,ピッタシ,tightly,closely,exactly,precisely,suddenly,perfectly,ideally
@@ -5007,7 +5007,7 @@
 サッシ,サッシュ,sash,sliding window frame
 察,さつ,サツ,cops,police
 サティスファクション,satisfaction
-サテライト,satellite
+サテライト,satellite,satellite facility,branch facility,satellite studio
 サテライトオフィス,サテライト・オフィス,satellite office
 サテライトスタジオ,サテライト・スタジオ,satellite studio
 サテライトステーション,サテライト・ステーション,satellite station
@@ -9128,7 +9128,7 @@
 パワフル,powerful
 パン,bread,pastry,staff of life,one's bread
 パンアメリカニズム,Pan-Americanism
-パンク,puncture,flat tyre,blowout,bursting,overflowing,being jammed,reaching breaking point,collapse,breakdown,going bankrupt
+パンク,puncture,flat tire,blowout,bursting,overflowing,being jammed,reaching breaking point,collapse,breakdown,going bankrupt
 パンクチュアル,punctual
 パンクチュエーション,punctuation
 パンクロック,パンク・ロック,punk rock
@@ -13083,7 +13083,7 @@
 ロビイング,ロビーイング,lobbying
 ロビイスト,lobbyist
 ロビング,lobbing
-ロフト,loft
+ロフト,loft,attic,loft
 ロブ,lob
 ロブスター,ロブスタ,lobster
 ロボット,robot,puppet,pawn,figurehead
@@ -20020,7 +20020,7 @@
 機構,きこう,mechanism,machinery,system,structure,organization,framework
 機甲,きこう,armour,armor
 機材,きざい,machinery and materials,equipment,materials for manufacturing machinery
-機軸,きじく,axis,axle,plan,contrivance
+機軸,きじく,axis,axle,plan,contrivance,center of activity,focal point
 機種,きしゅ,model,model of aircraft,type of aircraft
 機首,きしゅ,nose
 機序,きじょ,mechanism
@@ -25766,7 +25766,7 @@
 紅藻,こうそう,red algae,Rhodophyta
 紅茶,こうちゃ,black tea
 紅梅,こうばい,べにうめ,red-blossomed plum tree,red Japanese apricot
-紅白,こうはく,red and white,colours for festive or auspicious occasions,two teams,two groups,Kōhaku Uta Gassen,annual contest between male and female popular singers on New Year's Eve
+紅白,こうはく,red and white,colors for festive or auspicious occasions,two teams,two groups,Kōhaku Uta Gassen,annual contest between male and female popular singers on New Year's Eve
 紅涙,こうるい,feminine tears,bitter tears,tears of blood
 絞まる,しまる,to be strangled,to be constricted
 絞める,しめる,to strangle,to constrict
@@ -31122,7 +31122,7 @@
 重症例,じゅうしょうれい,serious cases
 重畳,ちょうじょう,じゅうじょう,being placed one upon another,piling up,being atop another,superimposition,superposition,excellent,splendid,satisfactory,exquisite,wonderful
 重職,じゅうしょく,responsible position
-重心,じゅうしん,centre of gravity,centroid,barycenter,balance
+重心,じゅうしん,center of gravity,centroid,barycenter,balance
 重臣,じゅうしん,chief vassal,senior statesman
 重水,じゅうすい,heavy water
 重水素,じゅうすいそ,deuterium,heavy hydrogen
@@ -31288,7 +31288,7 @@
 出し入れ,だしいれ,deposit and withdraw,taking in and out
 出し抜く,出しぬく,だし抜く,だしぬく,to outwit,to outmanoeuvre,to steal a march on,to get the jump on,to anticipate,to forestall
 出し抜け,出しぬけ,だしぬけ,all of a sudden,unexpected,abrupt,sudden
-出し物,演し物,出物,だしもの,program,programme,piece,number,performance,feature
+出し物,演し物,出物,だしもの,program,piece,number,performance,feature
 出し分,だしぶん,one's share
 出し放題,だしほうだい,free flow of water
 出す,だす,to take out,to get out,to put out,to reveal,to show,to submit,to turn in,to publish,to make public,to send,to produce,to start,to serve,to pay,to put up,to provide,to put  through school,to open,to establish,out,to begin,to start to,to burst into
@@ -32222,7 +32222,7 @@
 少尉,しょうい,second lieutenant,sublieutenant,ensign
 小雨,こさめ,しょうう,こあめ,light rain,drizzle
 小液胞,しょうえきほう,vesicle
-小屋,こや,しょうおく,hut,cabin,shed,pen,small theatre,temporary playhouse,circus tent,booth,one's own house
+小屋,こや,しょうおく,hut,cabin,shed,pen,small theater,temporary playhouse,circus tent,booth,one's own house
 小火器,しょうかき,small arms,firearm
 小学,しょうがく,elementary school,primary school,grade school,school for children over eight years old in ancient China,traditional Chinese philology
 小学校,しょうがっこう,primary school,elementary school,grade school
@@ -33165,7 +33165,7 @@
 色鉛筆,色えんぴつ,いろえんぴつ,colored pencil,coloured pencil
 色眼鏡,いろめがね,coloured glasses,tinted glasses,sunglasses,biased view,preconceived view
 色眼鏡で見る,色めがねで見る,いろめがねでみる,to look at from a biased viewpoint,to look at with a prejudiced eye
-色気,いろけ,colouring,coloring,shade of colour,sex appeal,sexiness,sexual allure,seductiveness,interest in the opposite sex,sexual feelings,sexual urge,charm,elegance,romance,graciousness,feminine presence,desire,interest,ambition,inclination
+色気,いろけ,coloring,shade of color,sex appeal,sexiness,sexual allure,seductiveness,interest in the opposite sex,sexual feelings,sexual urge,charm,elegance,romance,graciousness,feminine presence,desire,interest,ambition,inclination
 色狂い,色気違い,色きちがい,色狂,いろきちがい,いろぐるい,erotomania,sexual obsession,sexual maniac
 色よい,色好い,色良い,いろよい,favorable,favourable,friendly,encouraging,vividly colored,vividly coloured
 色香,いろか,loveliness,charm,allure,beauty,colour and scent,color and scent
@@ -42597,7 +42597,7 @@
 独奏,どくそう,solo,recital
 独奏者,どくそうしゃ,soloist
 独走,どくそう,running alone,running solo,having a large lead,being far ahead,having one's own way,ignoring others' opinions and acting as one wishes,arbitrary action
-独断,どくだん,one's own judgement,decision made without consulting others,arbitrary decision,dogmatism
+独断,どくだん,one's own judgment,decision made without consulting others,arbitrary decision,dogmatism
 独特,独得,どくとく,peculiarity,uniqueness,characteristic,understood only by oneself
 独房,どくぼう,single-person cell,isolation cell,solitary cell,solitary confinement cell
 独枕,ひとりまくら,lonely in bed
@@ -53758,7 +53758,7 @@
 齎す,齎らす,持たらす,もたらす,もらたす,to bring,to introduce,to bring about,to cause,to produce
 贔屓,贔負,ひいき,favour,favor,patronage,favouritism,favoritism,partiality,favourite,favorite,patron,supporter,backer
 贔屓にする,ひいきにする,to favor,to favour,to show favor to,to show favour to,to be partial to,to be a regular customer of
-贔屓目,ひいき目,ひいきめ,seeing things in a favourable light
+贔屓目,ひいき目,ひいきめ,seeing things in a favorable light
 贖う,あがなう,to atone for,to expiate,to redeem,to make up for,to compensate for
 贖罪,しょく罪,しょくざい,ぞくざい,とくざい,atonement,the Atonement
 跛,蹇,足萎え,びっこ,ちんば,あしなえ,lameness,cripple,mismatched pair
@@ -69473,7 +69473,7 @@
 焼結,しょうけつ,sintering
 焼き絵,やきえ,pyrograph
 焼き筆,焼筆,やきふで,wooden stick with a burned tip
-焼き飯,焼飯,やきめし,fried rice
+焼き飯,焼飯,やきめし,fried rice,grilled rice ball
 焼き塩,焼塩,やきしお,roasted salt,parched salt,baked salt
 焼き網,焼網,やきあみ,gridiron,griddle,grill
 嘲弄,ちょうろう,scorn,mockery,ridicule
@@ -77501,7 +77501,7 @@
 生色,せいしょく,healthy complexion
 生き地獄,生地獄,いきじごく,hell on earth,living hell
 生い先,おいさき,one's future
-生成り,生形,生成,きなり,unbleached cloth,unbleached colour,unbleached,undyed
+生成り,生形,生成,きなり,unbleached cloth,unbleached color,unbleached,undyed
 生成文法,せいせいぶんぽう,generative grammar
 生血,なまち,fresh blood,lifeblood
 生米,なまごめ,uncooked rice
@@ -79106,7 +79106,7 @@
 開け広げる,あけひろげる,to open wide,to reveal hidden contents
 筋張る,すじばる,to become sinewy,to become stringy,to become stiff,to become stiff,to become formal,to become ceremonial,to become awkward
 付け落とす,つけおとす,to neglect to make an entry in a ledger
-縫い上げる,ぬいあげる,to finish sewing
+縫い上げる,縫いあげる,ぬいあげる,to finish sewing,to sew a tuck
 縫い返す,ぬいかえす,to resew
 縫い直す,縫いなおす,ぬいなおす,to resew,to remake
 忍び入る,しのびいる,to steal or sneak or slip into
@@ -79709,7 +79709,7 @@
 ステンレス鋼,ステンレスこう,stainless steel
 スト破り,ストやぶり,strikebreaker,scab,strikebreaking
 涼み,すずみ,cooling oneself,enjoying the cool air
-涼しい顔,すずしいかお,nonchalant air,unruffled air
+涼しい顔,すずしい顔,すずしいかお,unfazed look,unruffled air,calm expression,unconcerned look,look of feigned indifference
 タバコ銭,煙草銭,タバコせん,tobacco money,money to buy a pack of cigarettes
 旅する,たびする,to travel,to take a trip,to make a journey
 他動,たどう,transitive verb
@@ -80371,7 +80371,7 @@
 鏡を抜く,かがみをぬく,to uncask,to open a barrel
 輝き渡る,かがやきわたる,to shine out far and wide
 書き著す,かきあらわす,to publish
-書き起こす,書き起す,かきおこす,to start writing,to begin
+書き起こす,書きおこす,書き起す,かきおこす,to start writing,to begin,to transcribe
 書き候,かきそうろう,to write
 書き飛ばす,かきとばす,to write  off
 垣根越しに見る,かきねごしにみる,to look over the fence
@@ -84208,7 +84208,7 @@
 交尾む,遊牝む,孳尾む,つるむ,to copulate,to mate
 連む,つるむ,to go with,to hang out with,to do together
 何の,どの,which,what
-何の,なんの,what,what kind of,what sort of,no,any,adds emphasis to the preceding word,no,not at all,oh
+何の,なんの,what,what kind of,what sort of,no,any,no,not at all,oh
 喉の痛み,のどの痛み,のどのいたみ,sore throat
 洗濯カゴ,洗濯かご,洗濯籠,洗濯篭,せんたくかご,laundry basket
 安定状態,あんていじょうたい,steady state,stable state
@@ -93000,7 +93000,7 @@
 ボイン,ぼいん,big breasts,big boobs,boing,sproing,pow
 検収,けんしゅう,acceptance inspection,collating,receipt and inspection
 呼びにやる,呼びに遣る,よびにやる,to send for
-白髪交じり,白髪混じり,白髪まじり,しらがまじり,grizzled,
+白髪交じり,白髪混じり,白髪まじり,しらがまじり,grizzled,streaked with gray
 場合,ばやい,ばわい,バヤイ,バワイ,case,occasion,situation,circumstances
 塗れ,まみれ,まぶれ,covered with,stained,smeared
 転がり落ちる,ころがりおちる,to tumble down,to roll down
@@ -99589,7 +99589,7 @@
 苔庭,こけにわ,moss garden
 道号,どうごう,monk's self-chosen pseudonym
 臨済宗,りんざいしゅう,Rinzai school of Zen Buddhism
-どさっと,ドサッと,ドサっと,with a thud
+どさっと,ドサッと,ドサっと,with a thud,in large quantities all at once,in a heap
 様子見,ようすみ,wait-and-see,waiting to see,watching developments,probe,probing move
 大洪水,だいこうずい,heavy flooding,disastrous flood,deluge,great flood,flood myth
 しないのではないか,ないのではないか,I think,probably
@@ -101002,7 +101002,7 @@
 右証拠として,みぎしょうことして,in witness whereof
 ひっつき虫,引っ付き虫,ひっつきむし,bur,burr
 文字装飾,もじそうしょく,text decoration
-群青色,ぐんじょういろ,ultramarine colour
+群青色,ぐんじょういろ,ultramarine color
 高くつく,高く付く,たかくつく,to be expensive,to be costly
 モコモコ,もこもこ,fluffy,lumpy,uneven,bulging
 それらしい,それっぽい,like that,that sort of,resembling,seemingly authentic,genuine-looking,realistic,convincing
@@ -139033,7 +139033,7 @@
 Ｕ字溝,ユーじこう,U-shaped gutter
 恨みがましい,うらみがましい,reproachful,resentful,spiteful
 ねとねと,stickily,gooily,syrupily
-ぴしり,with a click,with a snap,curtly,sharply,abruptly
+ピシリ,ぴしり,with a crack,with a snap,with a slam,firmly,sharply,sternly,abruptly,precisely,properly,neatly,tidily,crisply,smartly
 阿弥陀如来,あみだにょらい,Amitabha Tathagata,Amithaba
 新聞受け,しんぶんうけ,newspaper slot,newspaper box
 如実に物語る,にょじつにものがたる,to give a true account,to give a graphic account
@@ -157324,7 +157324,7 @@
 タウンウォッチング,タウン・ウォッチング,observing people, shops, etc. while strolling around town
 フリーアドレス,フリー・アドレス,office system where employees are free to change desk
 フリーアドレス制,フリー・アドレス制,フリーアドレスせい,office system where employees are free to change desk
-わさわさ,ワサワサ,restless,fidgety,lively,busy,rustling,in abundance,thickly
+わさわさ,ワサワサ,restless,fidgety,lively,busy,shaking,swaying,trembling,rustling,in abundance,thickly,all over
 ふぐは食いたし命は惜しし,フグは食いたし命は惜しし,河豚は食いたし命は惜しし,ふぐはくいたしいのちはおしし,honey is sweet, but the bee stings,I want to eat fugu,  I value my life
 京官,きょうかん,けいかん,public official stationed in the capital
 外官,げかん,public official stationed outside the capital
@@ -159633,7 +159633,7 @@
 平調,へいちょう,calm condition,normal condition
 弛まぬ,たゆまぬ,steady,sound,trustworthy,assiduous,untiring,diligent
 球状体,きゅうじょうたい,spheroid,spherule
-バタンキュー,ばたんきゅー,バタンキュウ,ばたんきゅう,falling asleep immediately,going out like a light
+バタンキュー,ばたんきゅー,バタンキュウ,ばたんきゅう,falling asleep immediately,going out like a light,collapsing in a faint,passing out
 認証媒体,にんしょうばいたい,authentication device,security token
 きゅう,hard,with a squeal,with a creak,in one sweep
 サティアン,Aum Shinrikyo training facility
@@ -176753,7 +176753,7 @@
 失認,しつにん,agnosia
 珍訳,ちんやく,peculiar translation
 お三,御三,お爨,御爨,おさん,kitchen maid,kitchen duties,cooking
-貸しを作る,かしをつくる,to create a debt in one's favor,to create an obligation in one's favor
+貸しを作る,貸しをつくる,かしをつくる,to create a debt in one's favor,to create an obligation in one's favor
 抱き人形,だきにんぎょう,cuddly doll,hug-me doll,soft-bodied huggable doll
 海洋考古学,かいようこうこがく,marine archaeology,underwater archaeology
 お三どん,御三どん,お爨どん,御爨どん,おさんどん,kitchen maid,kitchen duties,cooking
@@ -212260,6 +212260,7 @@
 チョコミント,choco-mint,mint chocolate
 選択圧,せんたくあつ,selection pressure,selective pressure,evolutionary pressure
 嬉しさ,うれしさ,happiness,joy,delight,gladness,joyousness,joyfulness
+清真,せいしん,purity,innocence,honesty,simplicity
 避雷,ひらい,protection against lightning strikes
 誰かしら,だれかしら,someone,somebody
 厠上,しじょう,being on the toilet
@@ -212268,6 +212269,8 @@
 イスラムヘイト,イスラム・ヘイト,islamophobia
 突きかける,突き掛ける,突掛ける,つきかける,to thrust  at
 ぞりぞり,sound of shaving head or beard,hair,haircut
+不足額,ふそくがく,shortfall,deficiency,balance due,deficit
+の何の,のなんの,like you wouldn't believe,unbelievably,and how!,so  it's unbelievable,beyond words,and whatnot,and such,and stuff like that,or whatever
 ギュられる,to lose one's job to artificial intelligence,to get replaced by AI
 脚線,きゃくせん,contours of the legs
 水通し,みずとおし,spillway,barbican,notch,overflow section,pre-washing
@@ -212283,9 +212286,10 @@
 御衣,おんぞ,おおんぞ,clothes,nightwear,nightclothes
 とも限らない,ともかぎらない,not necessarily so,is not always true,there is no guarantee that,there is no telling
 サシオフ,in-person meeting between two online acquaintances,one-on-one IRL meetup
+ちょいヲタ,ちょいオタ,チョイオタ,チョイヲタ,casual otaku,someone who is a bit of a geek
 火打ち,燧,ひうち,striking a fire with flint and steel,flint and steel,diagonal brace between horizontal beams,horizontal angle brace,triangular gusset
 縫い合わす,ぬいあわす,to sew together
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-31
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2027-01-01
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
