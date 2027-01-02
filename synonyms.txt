@@ -53578,7 +53578,7 @@
 へその緒,臍の緒,へそのお,umbilical cord
 臍下,せいか,lower abdomen
 臍下丹田,せいかたんでん,pit of the stomach
-へそ曲がり,へそ曲り,臍曲がり,臍曲り,へそまがり,perverseness,perversity,perverse person,difficult person,contrary person
+へそ曲がり,臍曲がり,へそ曲り,臍曲り,へそまがり,perverseness,perversity,perverse person,difficult person,contrary person
 臍繰り,綜麻繰,へそ繰り,臍繰,臍くり,へそくり,ヘソクリ,secret savings,secret stash,money hidden away
 臍繰り金,へそくり金,へそくりがね,secret savings
 臙脂,燕脂,燕支,えんじ,dark-red pigment,rouge,dark red,deep red,cochineal
@@ -212289,7 +212289,7 @@
 ちょいヲタ,ちょいオタ,チョイオタ,チョイヲタ,casual otaku,someone who is a bit of a geek
 火打ち,燧,ひうち,striking a fire with flint and steel,flint and steel,diagonal brace between horizontal beams,horizontal angle brace,triangular gusset
 縫い合わす,ぬいあわす,to sew together
-ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2027-01-01
+ＪＭｄｉｃｔ,ジェイエムディクト,Japanese-Multilingual Dictionary Project - Creation Date: 2027-01-02
 ２ちゃんねる,にちゃんねる,2channel
 ３Ｍ,スリーエム,3M
 Ｅテレ,イーテレ,NHK Educational TV
